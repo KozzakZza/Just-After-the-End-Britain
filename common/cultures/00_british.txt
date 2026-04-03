@@ -1,0 +1,623 @@
+###ÄNSI
+
+britannic = {
+	graphical_cultures = { westerngfx }
+	
+	british = {
+		graphical_cultures = { celticgfx englishgfx westerngfx }
+		unit_graphical_cultures = { englishgfx celticgfx }
+
+		#horde = yes
+
+		color = { 0.8 0.2 0.2 }
+
+		male_names = {
+			Arthur_Arthur Alan Albus Ajax Agravain Accolon Angus Attwell Amandil Aulendil Aldarion Anárion Atanamir Ancalimon Alcarin Anducal Adûnakhôr
+			Baldrick Brillig Borogove Bedivere Breunor Brutus Brum Balian Bran Bruin Barnaby Brelan Bartle Belzagar
+			Capald Charles_Charles Colin Carloman Chilperick Constantine Craddock Claudas Cedrick Cynan Catigern Ciryatan Calmacil
+			Dorian Darius Douglas Dagobert Dagonet Dinadan
+			Edward_Edward Edmund Errol Ector Elyan Edern Elros
+			Frederick_Frederick Fry Firmin Fergus Frobisher
+			Gilbert Gyre Gordon Guy Gann Gallahad Gryphon Gareth Geraint Griflet Gringolet Gildas Giles Gimilzôr Gimilkhâd
+			Hiram Horatio Hartnell Harper Hurndall Hector_Hector Hengist Havelock Hallatan
+			Isambard Isilmo Inzilbêth
+			Julian_Julius Joffrey Joseph_Joseph
+			Ludovick Lovarck Lesland Lancelot Lupus Lionel_Lionel Lucan Lucius
+			Manfield Much Meldrick Manxome Malcolm Mercury Maleagant Morgan Marmaduke Meneldur Minastir Míriel
+			Nelson Nennius Neddard Nolondil
+			Oliver Outgrabe Owen Oberon
+			Peter_Peter Percival Pertwee Pepin Phineas Paget Pelleas Pellinore Palantir Pharazôn
+			Ruddigore Richard_Richard Robin Randolph Rubeus Rugbert Rigby Rudyard Rowland
+			Sullivan Scathelock Sylvester Severus Sagramore Soronto Súrion Sakalthôr
+			Thaddeus Tove Tennant Tulgey Theobald_Theobald Theophilus Tarrant Tristan Tiberius Teignmouth Telemmaitë
+			Uriens Uther
+			Vincent Vaisey Victor Vardamir
+			Wilbert Winston
+			Yaffle
+			Zimrathôn
+		}
+		female_names = {
+			Antimony Ada Anne_Anna Alice_Alice Angela_Angela Aphrodite Agresizia Abigale Adella Agnes Almyra Almarian Ailinel Almiel Ancalimë
+			Belle Blanche Brangaine Beatrice
+			Caprice Cleonie Caelia Clara Clementina Constance Cordelia Charity Cynthia
+			Dindrane Dorothy Dahlia
+			Edwina Elizabeth_Elizabeth Eleanor_Eleanor Elspeth Elaine Enide Evaine Elvira Esther Eudora Elys Erendis
+			Fay Felyssa Fidelia Frances Frideswide
+			Georgia Geraldine Gwendoline Guinevere Gloriana
+			Hermione Helen_Helen Hester Hannah Hortense Hazel Honoria
+			Isabelle Irma Igraine Iseult Isilmë
+			Joanne_Joana Jane Judith Jessamine Josephine_Josepha Juliet_Julia Johanne_Joana
+			Lucy_Lucy Laudine Lunete Lynette Lyonesse Lenore Lettice Lorraine
+			Marian Mimsy Mary Miranda Morgause Margaret_Margaret Mathilda Mildred Millicent
+			Nimue Nightingale Nymphadora
+			Orgeluse Olive
+			Petra Parcenet Philomena Permelia Phoebe Preshea Phyllis Prudence
+			Ragnell Rhoda Rowena Rufina
+			Sara Samantha Selina Sophronia Sybil Silmariën
+			Theodosia_Theodora Teresa_Theresa Telperiën
+			Victoria_Victoria Venus Vertiline Viviana Vardilmë Vanimeldë
+			Winnifred
+			Zylphia Zona
+		}
+
+		from_dynasty_prefix = "of "
+		bastard_dynasty_prefix = "Fitz"
+		
+		used_for_random = no
+
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 10
+		father_name_chance = 25
+		
+		pat_grm_name_chance = 20
+		mat_grm_name_chance = 40
+		mother_name_chance = 5
+		
+		modifier = default_culture_modifier
+	}	
+
+	southerner = {
+		graphical_cultures = { englishgfx }
+		unit_graphical_cultures = { englishgfx celticgfx }
+		color = { 0.8 0.5 0.3 }
+		
+		male_names = {
+			Adam Adrian Ahmed Ainsley Ajax Alan Albert Albus Alexander_Alexander Alfred Algernon Ali Almroth Ambrose Andrew Angus Anthony Archibald Arthur Attwell Augustus
+			Baldrick Balian Barlow Barnaby Bedivere Benedict Benjamin Bernard Bertram Bertrand Bickerton Boris Borogove Bracewell Brian Brutus
+			Casimir Cecil Cedric Charles Chilperick Christian Christopher Churchill Claude_Claudius Clement Clive Colin Coningsby Conrad Craddock Cuthbert Cyril
+			Daniel David Dean Denis Derek Dorian Douglas Dudley
+			Ector_Hector Edgar Edmund Edward Elliott Elton Eric Ernest Errol Ewart
+			Fairfax Francis Frederick Frobisher
+			Gallahad Gascoyne Geoffrey George Gerald Gerard Gilbert Giles Gladwyn Godfrey Gordon Graham Gregory Guy
+			Harold Hartnell Havelock Heath Henry Herbert Horatio_Horace Hugh Humphrey Hurndall Hussein
+			Ian Idris Inigo Isambard
+			Jacob James Jay Jeremy John_John Jonathan_Jonathan Joseph Joshua Julian
+			Keith Kenneth Kevin
+			Lancelot Lawrence Leonard Lesland Leslie Lionel Lloyd Louis Lovarck Lucius
+			Malcolm Marcus Marmaduke Martin Marvin Matthew Maurice Maxwell Meldrick Melville Merrick Michael Miles Myecroft
+			Nathaniel Neddard Neil Nelson Nennius Neville Nicholas Nigel Noel
+			Oberon Oliver Osmond Oswald Outgrabe Owen
+			Patrick Paul Pelleas Pepin Percival Philip Phineas Pieter_Peter
+			Ralph Ramsay Raymond Reginald Richard Rigby Robert_Robert Robin Roger Roland Romeo Ronald Royston Ruddigore Rudyard Rugbert Rupert Russell
+			Sadiq Sagramore Samuel Saxton Scathelock Scott Serlo Severus Seymour Sherlock Sidney Slingsby Spencer Stanislaw Stapleton Stephen Stuart_Stewart Sullivan Sylvester
+			Teignmouth Terence Thaddeus Theobald_Theobald Theophilus Thomas Tiberius Timothy_Timothy 
+			Uriens Urban Uther
+			Valentine Vardamir Victor Vincent
+			Wallace Walter Watkin Wellington Wembley William_William Winston Wladyslaw
+		}
+		female_names = { 
+			Abigale Ada Agatha Agnes Alexandra Alice Alison Almyra Anabel Angela Anne Annette Antimony Aphrodite
+			Barbara Beatrice Belinda
+			Camilla Caroline Charity Christine Cicely Claire Clementina_Clementine Cleonie Cordelia Cornelia Cynthia
+			Daisy Danielle Diana Dorothy_Dorothy
+			Edith Edwina Elaine Eleanor Eliza_Elizabeth Elizabeth Elspeth Emily Emma Enid Ethel Eudora Evaine
+			Fay Felicity Fidelia Florence Frances
+			Georgina Geraldine Gladys Gloriana Grace Guinevere Gwyneth
+			Hannah Harriet Hazel Helen Henrietta Hermione Honoria Horatia Hortense
+			Igraine Imogen Isabel Iseult
+			Jacqueline Jane Jennifer Joan Josephine Julie_Julia
+			Kate_Catherine
+			Laudine Laura Lenora Lily_Lillian Linda Lorraine Louise Lucy Lyonesse
+			Margaret Marian Mary Mathilda Meera Melita Mildred Millicent Miranda Morgause Muriel
+			Nancy Nightingale Nimue Nina
+			Patricia Pauline Permelia Petra Philomena Phoebe Phyllis Prudence
+			Samantha Sarah Selina Shireen Sophie_Sophia Stephanie Susan Sybil Sylvia
+			Tara Theodosia Theresa
+			Venus Victoria Virginia Vivienne_Vivian
+			Winnifred
+			Zoe Zylphia
+		}
+			
+		from_dynasty_prefix = "of "
+		bastard_dynasty_prefix = "Fitz"
+		
+		used_for_random = no
+
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 10
+		father_name_chance = 25
+		
+		pat_grm_name_chance = 20
+		mat_grm_name_chance = 40
+		mother_name_chance = 5
+		
+		modifier = default_culture_modifier
+	}
+
+	westerner = {
+		graphical_cultures = { englishgfx }
+		unit_graphical_cultures = { englishgfx celticgfx }
+
+		color = { 0.8 0.2 0.2 }
+
+		male_names = {
+			Adalbert Adalgrim_Adalgrim Adam Adelard Adelgar Alan Albert Alexander Alfred Andio Andrew Anthony Andwise Anson Apodemus Arnold Arthur Aubrey Austell Awen
+			Bandobras Baravorn Basso Benjamin Berilac Bernard Bilbo Bledric Bodger Bounder Bowman Branok Bruno Bryok
+			Cadan Cadoc Cador Callimac Carantoc Carl_Charles Casworan Cedric Christopher Clement Clether Clive Colan Conan Constantine Cotman Cottar
+			Daniel Daucus Daveth_David Dermot Digory Dinodas Doderic Dodinas Dominic Donyarth Drogo Durral 
+			Edgar Edmund Edward Egbert Elfstan Erik_Eric Erling Ernest Ethelbert Eustace Everard 
+			Falco_Falco Faramir Fastolph Fastred Felec_Felix Ferdibrand Ferdinand Ferumbras Filibert_Philbert Flambard Fortinbras Francis Fredegar Frederick Frodo 
+			Gawen Geoffrey Geraint Gerald Gerens Gerontius Gilbert Gorath Gorbadoc Gorbulas Gorhendad Gormadoc Gorron Gregor_Gregory Griffo Gundabald Gundahad Gundahar Gundolph 
+			Halfast Halfred Hamfast Haming Hamson Harding Hardy Hending Henry Heribald Herugar Hildebrand Hildegard Hildifons Hildigrim Hobson Holdwine Holman Horatio_Horace Howel Hugh Humphrey
+			Ilberic Isaac Isembard Isembond Isengar Isengrim 
+			Jabez Jacob Jago_James Jonathan Jory_George Joseph Jowan_John Justin
+			Keneder Kenneth Kenstec Kenver Kenwyn Kevern
+			Lawrence Lewis_Louis Lotho Luke_Luke 
+			Madern Madoc Marcho Margh_Mark Marmaduke Marroc Martin Massen_Maximus Matthias_Matthew Mawgan Melor Meriadoc Meriasek Merimas Milo Mordalfus Mortimer Mungo Myghal_Michael
+			Nicholas
+			Odo_Otto Odovacar Oliver Orgulas
+			Paladin Paul Peder_Peter Percy Peregrin Perran Petrok Philip
+			Ralph Raymond Reginard Rewan Richard Robert_Robert Robin Roger Rollo Rorimac Rudibert Rudigar Rudolph Rufus 
+			Samson Samuel_Samuel Samwise Sancho Saradoc Saxtus Selevan_Solomon Seredic Sigismond_Sigmund Simon Stephen 
+			Talan Talek Theobald_Theobald Theodore Tobald Togo Tolman Tomas_Thomas Tosto Trevor Tristan
+			Uffo 
+			Vigo Vylloc
+			Walter Wilcome Wilibald Wilimar William_William Winwaloe Wiseman
+			Ythel
+		}
+		female_names = {
+			Adaldrida Adamanta_Adamant Adela Alfreda Alis_Alice Amaranth Amethyst Amice Angelica Anne April Arya_Arya Asphodel Augusta Aveline
+			Beatrice Begonia Belba Belladonna Beryan Berylla Blanche Blejan Bryony 
+			Caja Camilla Catherine Cecilia Celosia Chesten_Christine Constance Cora Crewenna Cryda
+			Daisy Dawn Delen Demelza Diamond Dina Donnamira Dora Druda 
+			Edith Eglantine Eleanor Elizabeth Elowen Emma Emmeline Endelienta Eseld_Isolde Esmeralda Estella Eva_Eve
+			Floradine Firiel
+			Garnet Gerda Germaine Gilly Goldilocks Gonetta Gwennol
+			Hanna Hawise Hedra Henrietta Hilda 
+			Irene Isabel Ivy 
+			Jasmine Jenna_Jane Jessamine Jowanet_Joan Julia_Julia Juliana June Juniper 
+			Kensa Keren Kew
+			Lamorna Laura Lavender Lilica Lilith Linda Lobelia Loveday Lowena
+			Mabyn Malva Marcia Margaret Maria_Mary Marigold Marjoram Matilda Maud May Melilot Meliora Mellyn Menegilda Mentha Meraud Meriam Metheven Mimosa Mirabella Morveren Myrtle 
+			Nina Nora Numantia 
+			Pansy Pearl Peony Pervinca Philipa Pimpernel Poppy Primrose Primula Prisca 
+			Quartz 
+			Rosa_Rose Rosamund Rosemary Ruby 
+			Sage Salvia Sapphira Senara Sowena Spinel Steren Sunflower Susan Sybilla_Sybil
+			Talwyn Tamara Tamsyn Tansy Tanta Tasha Tecca Tegen Topaz Tregereth Tryfena
+			Vale
+			Wenna
+		}
+
+		from_dynasty_prefix = "of "
+		bastard_dynasty_prefix = "Fitz"
+		
+		used_for_random = no
+
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 10
+		father_name_chance = 25
+		
+		pat_grm_name_chance = 20
+		mat_grm_name_chance = 40
+		mother_name_chance = 5
+		
+		modifier = default_culture_modifier
+	}
+	
+	northerner = {
+		graphical_cultures = { englishgfx }
+		
+		color = { 0.6 0.2 0.2 }
+		
+		male_names = {
+			Adam Allen_Alan Alec_Alexander Alfie_Alfred Alfred Andy_Andrew Archie Arnie_Arnold Arthur
+			Barry Bart_Bartholomew Ben_Benjamin Bernie_Bernard Bertie_Albert Billy_William Brad Brian 
+			Calvin Charlie_Charles Chris_Christian Christopher Clayton Clifford Cooper Curtis 
+			Dan_Daniel Darren Dave_David David Dennis_Dionysus Dominic Doug_Douglas Dwight 
+			Edmund Edward Edwin Eric 
+			Ferd_Ferdinand Frank_Francis Freddie_Frederick 
+			Gabe_Gabriel Gavin Georgie_George Gerry_Gerald Gilbert Godfrey Gordon Greg_Gregory Gus_Angus 
+			Hank Harrison Harry Henry Howie_Howard Hugh Humphrey Hunter 
+			Isaac_Isaac 
+			Jack_James Jacob_James Jason Jerry Jimmy_James Joe John_John Jonny_Jonathan Jordan Joseph_Joseph Julian Jules_Julius 
+			Kenneth Kerry 
+			Larry_Lawrence Lenny_Leonard Leo Lester Lewis_Louis Lincoln Lionel Logan Lucas_Luke 
+			Mark_Mark Marshall Martin Marvin Matthew Melvin Michael Mike_Michael Montgomery Morris_Maurice 
+			Nate_Nathan Nicholas_Nicholas Nigel Noah_Noah Norman 
+			Oliver Oscar Oswald Owen_Eugene 
+			Patrick_Patrick Paul Percy_Percival Pete_Peter Philip 
+			Ralph_Ralph Randy_Randolph Ray_Raymond Reg_Reginald Richard Robert_Robert Rod_Roderick Roger Ron_Ronald 
+			Seb_Sebastian Simon Stan Stephen Stuart 
+			Ted_Theodore Terry_Terence Theo_Theodore Thomas Timothy_Timothy Tommy_Thomas Tony_Anthony Trent Trevor Tristan Tyler Tyson 
+			Victor_Victor Vincent 
+			Wallace Walter Wesley William 
+			Zack_Zachary 
+		}
+		female_names = {
+			Adela_Adela Adelaide_Adelaide Alice_Alice Amelia Amice Anne_Anna Annie_Anna Ash_Ashley Ava Aveline_Avelina 
+			Barbie_Barbara Beatrice_Beatrice Berry Blanche_Blanche Bonnie 
+			Catherine_Catherine Cassie_Cassandra Cecilia_Cecilia Christy_Christina Cindy Constance_Constance 
+			Danniella Debbie_Deborah Dottie_Dorothy 
+			Edith_Edith Ela Eleanor_Eleanor Elizabeth_Elizabeth Emily_Emily Emma_Emma Erin Evie 
+			Fiona Frances_Frances Freya 
+			Gabby_Gabriella Grace Gwen 
+			Harper Harriet Hawise Helen Hilary 
+			Ingrid Isabel_Elizabeth Isabella_Elizabeth Isla Ivy 
+			Jane_Joan Jennifer Jessica Joan_Joan Joanna_Joan Josephine_Josepha Judy_Judith Juliana_Juliana 
+			Kate_Catherine Kimberly 
+			Laura Leanna Lexi_Alexandra Lillian Lily Linda Liz_Elizabeth Louisa_Louise Lucy_Lucy 
+			Mahaut_Matilda Margaret_Margaret Mary_Maria Matilda_Matilda Maud_Matilda Meg_Megan Mia 
+			Natasha Nellie_Eleanor 
+			Olivia 
+			Pamela Peggy_Margaret Penny_Penelope Philippa_Philippa Phoebe Poppy Priscilla 
+			Rachel Roberta Rosie Roxy_Roxanne Ruby 
+			Sally Samantha Sarah Sharon Sophia Sue_Susan Sybilla_Sibylla Sylvia 
+			Tamara Theresa_Theresa Tiana Tiffany 
+			Veronica Victoria_Victoria Viola Virginia Vivian 
+			Xenia 
+			Wendy Willow 
+			Zelda Zoe 
+		}
+		from_dynasty_prefix = "of "
+		bastard_dynasty_prefix = "Fitz"
+
+		modifier = default_culture_modifier
+
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 10
+		father_name_chance = 25
+		
+		pat_grm_name_chance = 20
+		mat_grm_name_chance = 40
+		mother_name_chance = 5
+	}
+	
+	lowlander = {
+		graphical_cultures = { englishgfx }
+		
+		color = { 0.6 0.3 0.2 }
+		
+		male_names = {
+			Adam Alan Alastair_Alexander Alexander Alfie Alpin Alwin Andrew Angus Archibald Arran Arthur Aulay 
+			Barclay Beathan Brian Brice Brodie Bruce 
+			Cailean Calum Cameron Carbrey Cecil Charles Cináed Clive Colban Colin Conall Conan Constantine_Constantine 
+			David Dermid Donald Douglas Duff Dugald Duncan 
+			Edan Edgar Edward Edwin Eric Eugene Evander Ewan Eysteinn 
+			Farquhar Fergus Fingal Finn Findlay Fitzroy Frang_Francis Francis_Francis Fraser 
+			Garry Gavin Gilbride Gilbert Gilchrist Gillespie Gilpatrick Gilroy Giric Glenn Godfrey Gordon Gregor_Gregory Gregory  
+			Hamilton Hamish Harold Hector Henderson Henry Hugh
+			Iain_Ian Ian Ilay Indulf Ingram Ivar Iye 
+			Jacob James John Joseph_Joseph 
+			Kay Keir Keith Kennedy Kenneth Kentigern Kolbein 
+			Lachlan Laurence Lennon Lennox Logan Lucas Lulach 
+			Macbeth Magnus Malcolm Maldoven Maldred Malise Malmure Maoilios Marcus Matad Matthew Merlin Michael_Michael Morgan Muir Mungo Munroe Murdoch Murray 
+			Nechtan Neil Nigel Nicholas Ninian 
+			Olaf Oscar Ossian 
+			Patrick Paul Peregrine Peter Philip 
+			Radulf Ragnvald Ralph Ranald Reginald Richard Robert_Robert Roderick Roland Ronald Rory Ross Roy 
+			Scott Sereld Shaw Sholto Simon Somerled Stephan_Stephen Stephen Sutherland Sweeny 
+			Tadhg Talore Thomas Torquil  
+			Uhtred Uisdean 
+			Valentin 
+			Walan Waldeve Wallace Walter Waltheof William_William
+		}
+		female_names = {
+			Ada Affraic Agnes Aileen Alexandra Alice Amelia_Amelia Anna Annabella Aufrica Ava 
+			Barabal Barbara Beileag Beitris Beathoc Beatrice Bride Brigit 
+			Catriona Catherine Cecilia Christina 
+			Deirdre Derilla Dervorgilla Donada Donella 
+			Edith Edna Effie Eilidh Eilionoir_Eleanor Eimhir Eithne Ela Eleanor Elisabeth_Elizabeth Elspeth_Elizabeth Emer Emily Euna Euphemia Eva 
+			Fenella Fingola Finnguala Flora Forflissa Freya 
+			Galiena Glenna Gormelia Gormflaith Grace Gruoch 
+			Helen 
+			Innes Iona Isabel Isla Isobel 
+			Jean Joan_Joan Julia Juliana 
+			Kenna Kentigerna Kirstin_Christina 
+			Lillias Lorna 
+			Malmure Maisie Malina Margaret_Margaret Mariota Marjory_Margaret Martha Mary Maud_Matilda Matilda Maura Maria_Mary Mia Mirren Morag Mor Morna Moyna Mona Muriel Murron 
+			Nuala  
+			Olivia Orabilia 
+			Peigi  
+			Rhonda Rodina Ronalda Ragnhild Ros 
+			Saundra Sheena Shona_Joan Skye Slaine Sophie_Sophia Sorcha 
+			Una
+		}
+		dukes_called_kings = yes
+		
+		from_dynasty_prefix = "de "
+		prefix = yes
+
+		modifier = default_culture_modifier
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 15
+		father_name_chance = 5
+		
+		pat_grm_name_chance = 30
+		mat_grm_name_chance = 15
+		mother_name_chance = 10
+		
+		tribal_name = "TRIBAL_NAME_PROV_CLAN"
+	}
+	
+	ulsterman = {
+		graphical_cultures = { celticgfx }
+		
+		color = { 0.8 0.4 0.3 }
+		
+		male_names = {
+			Adam Aidan Alan Albert Alexander Alfred Ambrose Andrew Anselm Anthony Archibald Arnold Arthur Aubrey
+			Benjamin Blake Brodie 
+			Callum Caolan Charles Christopher Cillian Conor Cormac 
+			Daithi Daniel Darragh David
+			Edgar Edmund Edward Eoin Eric Erik Ernest Ethan Eustace 
+			Finley Finn Folke Francis_Francis Frederick Fulk
+			Geoffrey George Gerald Gilbert Godfrey Gregory Guy
+			Henry Horatio Hugh Humphrey Hunter 
+			Isaac
+			Jack Jacob James_James Jeremy Jocelyn John_John Jonathan Jordan Joseph Jude 
+			Laurence Lawrence Liam_William Lionel Logan Lorcan 
+			Marcus Mark Martin Mason Matthew Maurice Michael
+			Nathan Nehemiah Nicholas Noah_Noah 
+			Odhran Oisin Oliver 
+			Patrick_Patrick Paul_Paul Peter Philip 
+			Ralph Randolph Reginald Richard Robert_Robert Roger Ronan Ruairi Ryan 
+			Samuel Senan Shea Simon Stephen Sydney 
+			Theo Theobald_Theobald Thomas 
+			Waleran Walter Wentworth William
+		}
+		female_names = {
+			Abigail Ada Adela Adelaide Alice Amice Amy Anna Anne Aoibheann Aoife_Eve Arabella Ava Avelina Aveline
+			Beatrice Blanche Bonnie 
+			Catherine Cecilia Charlotte_Charlotte Chloe Claire_Claire Clodagh Constance 
+			Daisy 
+			Eabha Edith Eimear Ela Eleanor Elisabeth Elizabeth Emily_Emily Emma Erin Esme 
+			Fiadh Fianna 
+			Georgia Grace 
+			Hannah Hawise Holly 
+			Isabel Isabella Isla 
+			Jane Joan Joanne_Joan Juliana Julie_Julia 
+			Katie 
+			Lauren Lisa Lucy 
+			Mahaut Maisie Margaret Maria_Mary Mary Matilda Maud Meabh Megan Michelle Mila Mya 
+			Niamh Nichola 
+			Olivia Orlaith 
+			Penny Philippa Phoebe 
+			Rachel Rebecca Rosie Ruby 
+			Saoirse Sarah Scarlett Shannon Sharon Sienna Sibylla Sophie_Sophia 
+			Thea 
+			Willow 
+		}
+		
+		prefix = yes
+		dukes_called_kings = yes
+
+		modifier = default_culture_modifier
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 15
+		father_name_chance = 5
+		
+		pat_grm_name_chance = 30
+		mat_grm_name_chance = 15
+		mother_name_chance = 10
+		
+		tribal_name = "TRIBAL_NAME_PROV_CLAN"
+	}
+	norner = {
+		graphical_cultures = { celticgfx }
+		
+		color = { 0.7 0.6 0.3 }
+		
+		male_names = {
+			Adam Aidan Alan Albert Alexander Alfred Ambrose Andrew Anselm Anthony Archibald Arnold Arthur Aubrey
+			Benjamin Blake Brodie 
+			Callum Caolan Charles Christopher Cillian Conor Cormac 
+			Daithi Daniel Darragh David
+			Edgar Edmund Edward Eoin Eric Erik Ernest Ethan Eustace 
+			Finley Finn Folke Francis_Francis Frederick Fulk
+			Geoffrey George Gerald Gilbert Godfrey Gregory Guy
+			Henry Horatio Hugh Humphrey Hunter 
+			Isaac
+			Jack Jacob James_James Jeremy Jocelyn John_John Jonathan Jordan Joseph Jude 
+			Laurence Lawrence Liam_William Lionel Logan Lorcan 
+			Marcus Mark Martin Mason Matthew Maurice Michael
+			Nathan Nehemiah Nicholas Noah_Noah 
+			Odhran Oisin Oliver 
+			Patrick_Patrick Paul_Paul Peter Philip 
+			Ralph Randolph Reginald Richard Robert_Robert Roger Ronan Ruairi Ryan 
+			Samuel Senan Shea Simon Stephen Sydney 
+			Theo Theobald_Theobald Thomas 
+			Waleran Walter Wentworth William
+		}
+		female_names = {
+			Abigail Ada Adela Adelaide Alice Amice Amy Anna Anne Aoibheann Aoife_Eve Arabella Ava Avelina Aveline
+			Beatrice Blanche Bonnie 
+			Catherine Cecilia Charlotte_Charlotte Chloe Claire_Claire Clodagh Constance 
+			Daisy 
+			Eabha Edith Eimear Ela Eleanor Elisabeth Elizabeth Emily_Emily Emma Erin Esme 
+			Fiadh Fianna 
+			Georgia Grace 
+			Hannah Hawise Holly 
+			Isabel Isabella Isla 
+			Jane Joan Joanne_Joan Juliana Julie_Julia 
+			Katie 
+			Lauren Lisa Lucy 
+			Mahaut Maisie Margaret Maria_Mary Mary Matilda Maud Meabh Megan Michelle Mila Mya 
+			Niamh Nichola 
+			Olivia Orlaith 
+			Penny Philippa Phoebe 
+			Rachel Rebecca Rosie Ruby 
+			Saoirse Sarah Scarlett Shannon Sharon Sienna Sibylla Sophie_Sophia 
+			Thea 
+			Willow 
+		}
+		
+		prefix = yes
+		dukes_called_kings = yes
+
+		modifier = default_culture_modifier
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 15
+		father_name_chance = 5
+		
+		pat_grm_name_chance = 30
+		mat_grm_name_chance = 15
+		mother_name_chance = 10
+		
+		tribal_name = "TRIBAL_NAME_PROV_CLAN"
+	}
+	
+	midlander = {
+		graphical_cultures = { englishgfx }
+		
+		color = { 0.8 0.4 0.5 }
+		
+		male_names = {
+			Adam Aelred Alan Alban Albert Alexander Alfred Ambrose Andrew Athelstan Anthony Anselm Arnold Archibald Arthur Aubrey
+			Benjamin
+			Cerdic Charles Christopher Cuthbert 
+			Daniel David
+			Edgar_Edgar Edmund Edward Edwin Egbert Erkenbrand Eric Ernest Eustace
+			Francis Fulk
+			Geoffrey George Gerald Gilbert Godfrey Gregory Guy
+			Harold Henry Hereward Horatio_Horace Howard Hugh Humphrey
+			Isaac 
+			Jacob James Jeremy Jocelyn John_John Jonathan_Jonathan Jordan Joseph
+			Lawrence Lionel Louis_Louis Luke_Luke 
+			Mark Martin Matthew Maurice Michael_Michael 
+			Nehemiah Nicholas
+			Oliver Oswald 
+			Patrick Paul Peter Philip_Philip 
+			Ralph Randolph Reginald Richard Robert_Robert Roger Ronald 
+			Samuel Sidney Simon Stephen Swithun 
+			Theobald_Theobald Thomas 
+			Waleran Walter Wilfred William Wulfstan 
+		}
+		female_names = {
+			Adela Adelaide_Adelaide Alexandra_Alexandra Alice Amelia Amice Anne Anna Audrey Aveline Avelina 
+			Beatrice Blanche 
+			Caroline Catherine_Catherine Cecilia Charlotte Columba Constance 
+			Edith Ela Eleanor Elizabeth 
+			Emma 
+			Godiva 
+			Hawise Helena Hilda 
+			Isabel Isabella  
+			Jane Joan Joanna Juliana 
+			Louise_Louise 
+			Mahaut Margaret Mary Maria_Mary Maud_Matilda Matilda Mildred 
+			Philippa 
+			Sibylla Sophia 
+			Victoria_Victoria 
+			Winifred 
+		}
+				
+		prefix = yes
+
+		modifier = default_culture_modifier
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 15
+		father_name_chance = 5
+		
+		pat_grm_name_chance = 30
+		mat_grm_name_chance = 15
+		mother_name_chance = 10
+		
+		tribal_name = "TRIBAL_NAME_PROV_CLAN"
+	}
+	
+	
+	scouse = {
+		graphical_cultures = { englishgfx }
+		color = { 0.7 0.0 0.0 }
+		
+		#Mix of English, Scottish, Welsh 
+		male_names = {
+			Aaron Abiah Adam Adam_Adam Adrian Aeddan Aelred Aelwyn Aeryn Afan Ailpein Alan Alastair_Alexander Alban Albert Albert_Albert Alcwyn Aled Alexander Alexander_Alexander Alfie Alfred Alfred_Alfred Allan_Alan Alpin Alun Alwin Alwyn_Alwin Ambrose Andras_Andrew Andrew Aneurin Angus Anselm Anthony Archibald Arfon Arlo Arnold Arran Arthur Arthur_Arthur Arwel Athelstan Aubrey Aulay Barclay Beathan Bedwyr Ben Benjamin Bleddyn Brian Brice Brodie Bruce Bryan Bryn Cadell Cadfan Cadwaladr Cai_Caius Cailean Calum Cameron Caradog Carbrey Carwyn Cecil Cefin_Kevin Ceidrych Cenydd_Kenneth Cerdic Ceredig Charles Christopher Cináed Clive Colban Colin Conall Conan Constantine_Constantine Cuthbert Cynddylan Cynog Cystennin_Constantine Dafydd_David Dai_David Daniel David Derec_Theoderic Dermid Dewi_David Dewi-Prys Donald Douglas Duff Dugald Duncan Dyfed Dyfnallt Dylan Edan Edgar Edgar_Edgar Edmund Edmwnd_Edmund Ednyfed Edward Edwart_Edward Edwin Egbert Einion Eirwyn Elfyn Elgan Elijah Elisedd Elwyn Elystan Emlyn Emrys_Ambrosius Emyr Eric Erkenbrand Ernest Eugene Eurig_Eric Euros Eustace Evander Ewan Eysteinn Farquhar Ferdina_Ferdinand Fergus Ffinan Ffransis_Francis Ffredrig_Frederick Findlay Fingal Finley Finn Fitzroy Francis Francis_Francis Frang_Francis Fraser Fulk Galahad Gareth Garry Gavin Geoffrey George Geraint_Gerontius Gerald Gerallt_Gerald Gethin Gilbert Gilbride Gilchrist Gillespie Gilpatrick Gilroy Giric Glanmor Glenn Glyn Glyndwr Godfrey Gordon Goronwy Gorwel Gregor_Gregory Gregory Griffith Gruffudd Guy Gwalchmai Gwenan Gwilym_William Gwion Gwyndaf Gwynfor Gwynn Gwynoro Hamilton Hamish Harold Harold_Harold Harri_Henry Hector Hedd Hefin Heini Henderson Henry Hereward Horatio_Horace Howard Hugh Humphrey Huw_Hugh Hywel Iago_James Iain_Ian Ian Ianto Idris Idwal Iestyn_Justin Ieuan_John Ifan_John Ifor Illtyd Indulf Ingram Ioan_John Iolo Iorwerth_Edward Isaac Isaac_Isaac Islwyn Ithel Ivar Ivor Iye Jac Jacob James Jeremy Jocelyn John John_John Jonathan_Jonathan Jordan Joseff_Joseph Joseph Joseph_Joseph Joshua Kay Keir Keith Kennedy Kenneth Kentigern Kolbein Lachlan Laurence Lawnslot Lawrence Lennon Lennox Lewis_Louis Lionel Llewellyn Lloyd Llyr Logan Louis_Louis Lucas Luke_Luke Lulach Lyn Mabon Macbeth Macsen_Maximus Magnus Malcolm Maldoven Maldred Malise Malmure Maoilios Marc_Mark Marcas Marcus Mark Martin Martin_Martin Mason Matad Mathonwy Matthew Maurice Meic Meirion Merfyn Merlin Mesac Meurig Michael Michael_Michael Micheil_Michael Mihangel_Michael Morgan Mostyn Muir Mungo Munroe Murdoch Murray Myrddin_Merlin Nechtan Nehemiah Neil Nicholas Niclas_Nicholas Nigel Ninian Noah_Noah Olaf Oliver Oliver_Oliver Oscar Osian Ossian Oswald Owain_Owen Padrig Patrick Paul Pawl_Paul Pedr_Peter Peredur Peregrine Peter Philip Philip_Philip Prys Radulf Ragnvald Ralph Ranald Randolph Reginald Rhisiart_Richard Rhodri_Roderick Rhun Rhydderch Rhydwen Rhys Richard Robat_Robert Robert_Robert Robyn_Robin Roderick Roger Roland Rolant_Roland Roman Ronald Rory Ross Rowan Rowland_Roland Roy Ryan Samuel Samuel_Samuel Saunders_Alexander Scott Sebastian Seimon_Simon Selwyn Sereld Shaw Sholto Siarl_Charles Sidney Simon Siôn_John Siôr_George Somerled Steffan_Stephen Stephan_Stephen Stephen Sutherland Sweeny Swithun Tadhg Talore Tecwyn Tegai Teilo Theobald_Theobald Thomas Tomos_Thomas Torquil Trebor_Trevor Trystan_Tristan Tudur_Theodore Twm_Tom Uhtred Uisdean Urien Valentin Vaughan Walan Waldeve Waleran Wallace Walter Waltheof Watcyn_Watkin Wilfred William William_William Wulfstan 
+		}
+		female_names = {
+			Ada Adela Adelaide_Adelaide Aeres Aeronwy Affraic Agnes Aileen Alexandra Alexandra_Alexandra Alice Alys_Alice Amanda Amelia Amelia_Amelia Amice Amy Angharad Ann_Anne Anna Annabella Anne Annes_Anne Anwen Arabella Audrey Aufrica Aurora Ava Avelina Aveline Ayla Barabal Barbara Beathoc Beatrice Beca_Rebecca Beileag Beitris Beryl Bethan_Elizabeth Beti Beti-Wyn Betsan Blanche Bonnie Branwen Bride Brigit Bronwen Buddug Cadi Caren_Catherine Carmel Caroline Carolyn_Caroline Caryl Carys Catherine Catherine_Catherine Catrin_Catherine Catriona Cecilia Ceinwen Ceri Ceridwen Cerys Charlotte Chloe Christina Columba Constance Cristin_Christina Daisy Dana Deirdre Delyth Derilla Dervorgilla Deryn Diana Dilys Donada Donella Dyddgu Edith Edna Edwina Efa_Eve Effie Eigra Eilidh Eilionoir_Eleanor Eiluned Eimhir Einir Eira Eirlys Eirwen Eiry Eithne Ela Elain Elan Eldra Eleanor Elena_Helen Eleri Elfyn Elin Elinor_Eleanor Elisabeth_Elizabeth Elizabeth Ella Ellen_Helen Elsie Elspeth_Elizabeth Eluned Emer Emily Emily_Emily Emma Enid Erin Esme Esyllt Ethel Euna Euphemia Eurgain Eva Evelyn Fenella Ffion Fflur Ffraid_Brigid Fictoria_Victoria Fingola Finnguala Fiona Flora Florence Forflissa Freya Galiena Glenna Glenys Glyn Godiva Gormelia Gormflaith Grace Gruoch Gwawr Gwenda Gwendolen Gwenhwyfach Gwenhwyfar Gwenllian Gwenno Gwladys_Claudia Gwyneth Haf Hafina Hallie Hawise Heiddwen Heledd Helen Helena Heulwen Hilda Hilma Ifana_Joan Ilora Imogen Innes Iola Iona Irene_Irene Iris Isabel Isabel_Elizabeth Isabella Isla Isobel Ivy Jane Jasmine_Yasmin Jean Joan Joan_Joan Joanna Julia Juliana Kenna Kentigerna Kirstin_Christina Lillias Lily Lleucu Llin Llinos Lorna Louise_Louise Lowri_Laura Luned Mahaut Mai Mair_Mary Maisie Malina Malmure Margaret Margaret_Margaret Marged_Margaret Mari_Mary Maria_Mary Mariota Marjory_Margaret Marlyn Martha Mary Matilda Matilda_Matilda Maud_Matilda Maura Megan Meinir Meiriona Meleri Menna Mererid Mia Mildred Millie Mirren Mona Mor Morag Morna Moyna Muriel Murron Nansi_Nancy Nerys Nesta Nia Non Nuala Olivia Olwen Orabilia Orla Pegi Peigi Penelope Philippa Phoebe Poppy Ragnhild Rhian Rhianedd Rhiannon Rhoda Rhonda Rodina Ronalda Ros Rosie Ruby Sara Saundra Scarlett Seren Sheena Shona_Joan Siân_Joan Sibylla Sienna Sioned_Joan Siriol Skye Slaine Sophia Sophia_Sophia Sophie_Sophia Sorcha Tangwystl Thea Una Victoria_Victoria Violet Willow Winifred Wyn 
+		}
+		
+			
+		dukes_called_kings = yes
+		
+		from_dynasty_prefix = "de "
+		prefix = yes
+
+		modifier = default_culture_modifier
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 15
+		father_name_chance = 5
+		
+		pat_grm_name_chance = 30
+		mat_grm_name_chance = 15
+		mother_name_chance = 10
+	}
+	
+	nynorn = {
+		graphical_cultures = { celticgfx }
+		color = { 0.6 0.6 0.2 }
+		
+		male_names = { 
+			Adam_Adam Alexander Allan_Alan Anders_Andrew Angus Anthony Archibald Arnfinn Arthur Aulay_Olaf
+			Barnard_Bernard Brandam Bruce
+			Cameron Cecil Charles Christopher_Christopher Criste Cuthbert 
+			Daniell_Daniel David Donald Douglas Duncan 
+			Edward Edwin Einar Eric Erlend Ernest Ethan 
+			Fergus Fynne_Finn 
+			Gawain George Gilbert Gordon Guthorm Gwilym
+			Hakon Haldane Hallad Harald_Harold Henry Herbert Hierome_Jerome Hlodvir Hugh Hucheon
+			Ingvald Irving Ivar
+			Jacob James John Julyan_Julian 
+			Kari Kris 
+			Laurence_Lawrence Leif Liam_William Lewis_Louis
+			Magnus Malcolm Malise Matthew Maxwell Michall_Michael Mungo Murdoch
+			Neill_Nigel Nicoll_Nicholas Ninian Norman
+			Ogmund Oliver Oskar_Oscar 
+			Patrick Paul Peter
+			Richard Robert Rognvald Ronald 
+			Samuel Scott Sigurd Somerled Stanley Steven_Steven Stuart Sutherland Swane Symond_Simon 
+			Tavish Thomas Torbjorn Torfin 
+			Walter Watson William_William 
+		}
+		female_names = {
+			Agnes Amy Anne_Anna Alison Astrid Ava 
+			Barbara Beagis Beatrice
+			Clara Cristiane_Christina 
+			Edane Elinor_Eleanor Elizabeth Elspeth_Elizabeth Erraid Ewat 
+			Florence Freya 
+			Gelis 
+			Hannah Helen_Helen 
+			Ingburgh Ingagarth Isobel_Elizabeth 
+			Janet_Joan 
+			Katherine_Catherine Madie Marie_Mary Margaret_Margaret Marian Maribell Mariota Marion Marjory_Margaret Mary 
+			Laura 
+			Ola 
+			Ragnhild 
+			Sarah Sonneta Sylvia 
+		}
+		
+		dukes_called_kings = yes
+
+		modifier = default_culture_modifier
+		pat_grf_name_chance = 30
+		mat_grf_name_chance = 15
+		father_name_chance = 5
+		
+		pat_grm_name_chance = 30
+		mat_grm_name_chance = 15
+		mother_name_chance = 10
+		
+		tribal_name = "TRIBAL_NAME_PROV_CLAN"
+	}
+}
