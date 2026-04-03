@@ -1,0 +1,80 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+e_england;England;England;England;;England;;;;;;;;;x
+e_england_adj;English;;English;;;;;;;;;;;x
+e_wales;Wales;Wales;Wales;;Wales;;;;;;;;;x
+e_wales_adj;Welsh;;Welsh;;;;;;;;;;;x
+e_scotland;Scotland;Scotland;Scotland;;Scotland;;;;;;;;;x
+e_scotland_adj;Scottish;;Scottish;;;;;;;;;;;x
+e_ireland;Ireland;Ireland;Ireland;;Ireland;;;;;;;;;x
+e_ireland_adj;Irish;;Irish;;;;;;;;;;;x
+######TITULAR KINGDOMS######
+e_gwynedd;Gwynedd;Gwynedd;Gwynedd;;Gwynedd;;;;;;;;;x
+e_gwynedd_adj;Gwynedd;;Gwynedd;;;;;;;;;x
+e_deheubarth;Deheubarth;Deheubarth;Deheubarth;;Deheubarth;;;;;;;;;x
+e_deheubarth_adj;Deheubarth;;Deheubarth;;;;;;;;;x
+k_hwicce;Hwicce;Hwicce;Hwicce;;Hwicce;;;;;;;;;x
+k_hwicce_adj;Hwicce;;Hwicce;;;;;;;;;x
+e_wessex;Wessex;Wessex;Wessex;;Wessex;;;;;;;;;x
+e_wessex_adj;Wessex;;Wessex;;;;;;;;;x
+e_kent;Kent;Kent;Kent;;Kent;;;;;;;;;x
+e_kent_adj;Kenish;;Kentish;;;;;;;;;x
+e_east_saxons;East Saxons;East Saxons;East Saxons;;East Saxons;;;;;;;;;x
+e_east_saxons_adj;East Saxon;;East Saxon;;;;;;;;;x
+e_east_angles;East Angles;East Angles;East Angles;;East Angles;;;;;;;;;x
+e_east_angles_adj;East Angleian;;East Anglian;;;;;;;;;x
+e_mercia;Mercia;Mercia;Mercia;;Mercia;;;;;;;;;x
+e_mercia_adj;Mercian;;Mercian;;;;;;;;;x
+e_northumbria;Northumbria;Northumbria;Northumbria;;Northumbria;;;;;;;;;x
+e_northumbria_adj;Northumbrian;;Northumbrian;;;;;;;;;x
+e_strathclyde;Strathclyde;Strathclyde;Strathclyde;;Strathclyde;;;;;;;;;x
+e_strathclyde_adj;Strathclyde;;Strathclyde;;;;;;;;;x
+e_dal_riata;Dal Riata;Dal Riata;Dal Riata;;Dal Riata;;;;;;;;;x
+e_dal_riata_adj;Dal Riatan;;Dal Riatan;;;;;;;;;x
+e_caledonia;Caledonia;Caledonia;Caledonia;;Caledonia;;;;;;;;;x
+e_caledonia_adj;Caledonian;;Caledonian;;;;;;;;;x
+e_alba;Alba;Alba;Alba;;Alba;;;;;;;;;x
+e_alba_adj;Alban;;Alban;;;;;;;;;x
+e_ulster;Ulster;Ulster;Ulster;;Ulster;;;;;;;;;x
+e_ulster_adj;Ulster;;Ulster;;;;;;;;;x
+e_munster;Munster;Munster;Munster;;Munster;;;;;;;;;x
+e_munster_adj;Munster;;Munster;;;;;;;;;x
+e_connacht;Connacht;Connacht;Connacht;;Connacht;;;;;;;;;x
+e_connacht_adj;Connacht;;Connacht;;;;;;;;;x
+e_leinster;Leinster;Leinster;Leinster;;Leinster;;;;;;;;;x
+e_leinster_adj;Leinster;;Leinster;;;;;;;;;x
+e_danelaw;Danelaw;;Danelaw;;;;;;;;;x
+e_danelaw_adj;Danish;;Danish;;;;;;;;;x
+e_yr_hen_ogledd;Yr Hen Ogledd;;;;;;;;;x
+e_yr_hen_ogledd_adj;Yr Hen Ogledd;;;;;;;;;x
+k_wihtwara;Wihtwara;;;;;;;;;x
+k_wihtwara_adj;Wihtwaran;;;;;;;;;x
+e_mannin;Mannin;;;;;;;;;x
+e_mannin_adj;Manx;;;;;;;;;x
+e_dumnonia;Dumnonia;;;;;;;;;x
+e_dumnonia_adj;Dumnonii;;;;;;;;;x
+k_sussex;Sussex;;;;;;;;;x
+k_sussex_adj;Sussex;;;;;;;;;x
+######JOINED KINGDOMS######
+e_england_and_wales;England and Wales;;;;;;;;;x
+e_england_and_wales_adj;English and Welsh;;;;;;;;;x
+e_england_and_scotland;England and Scotland;;;;;;;;;x
+e_england_and_scotland_adj;English and Scottish;;;;;;;;;x
+e_england_and_ireland;England and Ireland;;;;;;;;;x
+e_england_and_ireland_adj;English and Irish;;;;;;;;;x
+e_scotland_and_wales;Scotland and Wales;;;;;;;;;x
+e_scotland_and_wales_adj;Scottish and Welsh;;;;;;;;;x
+e_scotland_and_ireland;Scotland and Ireland;;;;;;;;;x
+e_scotland_and_ireland_adj;Scottish and Irish;;;;;;;;;x
+e_ireland_and_wales;Ireland and Wales;;;;;;;;;x
+e_ireland_and_wales_adj;Irish and Welsh;;;;;;;;;x
+e_great_britain;Great Britain;;;;;;;;;x
+e_great_britain_adj;Great British;;;;;;;;;x
+e_british_isles;British Isles;;;;;;;;;x
+e_british_isles_adj;British;;;;;;;;;x
+e_celtic_britannia;Celtic Britannia;;;;;;;;;x
+e_celtic_britannia_adj;Celtic British;;;;;;;;;x
+e_calais;Calais;;;;;;;;;x
+e_calais_adj;Calais;;;;;;;;;x
+
+e_orthodox;Orthodox;;;;;;;;;;;x
+e_orthodox_adj;Orthodox;;;;;;;;;;;x

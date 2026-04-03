@@ -1,0 +1,3286 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+c_jersey;Jersey;;;;;;;;;x
+c_jersey_adj;Jersey;;;;;;;;;x
+c_guernsey;Guernsey;;;;;;;;;x
+c_guernsey_adj;Guernsey;;;;;;;;;x
+c_alderney;Alderney;;;;;;;;;x
+c_alderney_adj;Alderney;;;;;;;;;x
+c_herm;Herm;;;;;;;;;x
+c_herm_adj;Herm;;;;;;;;;x
+c_sark;Sark;;;;;;;;;x
+c_sark_adj;Sark;;;;;;;;;x
+c_abdick_and_bulstone;Abdick and Bulstone;Abdick and Bulstone;Abdick and Bulstone;;Abdick and Bulstone;;;;;;;;;x
+c_abdick_and_bulstone_adj;Abdickian;;Abdick and Bulstoner;;;;;;;;;;;x
+c_abergavenny;Abergavenny;Abergavenny;Abergavenny;;Abergavenny;;;;;;;;;x
+c_abergavenny_adj;Abergavennian;;abergavenner;;;;;;;;;;;x
+c_agbrigg;Agbrigg;Agbrigg;Agbrigg;;Agbrigg;;;;;;;;;x
+c_agbrigg_adj;Agbriggian;;agbrigger;;;;;;;;;;;x
+c_alcester;Alcester;Alcester;Alcester;;Alcester;;;;;;;;;x
+c_alcester_adj;Alcesterian;;alcesterer;;;;;;;;;;;x
+c_alciston;Alciston;Alciston;Alciston;;Alciston;;;;;;;;;x
+c_alciston_adj;Alcistonian;;alcistoner;;;;;;;;;;;x
+c_alderbury;Alderbury;Alderbury;Alderbury;;Alderbury;;;;;;;;;x
+c_alderbury_adj;Alderburian;;alderburer;;;;;;;;;;;x
+c_aldwick;Aldwick;Aldwick;Aldwick;;Aldwick;;;;;;;;;x
+c_aldwick_adj;Aldwickian;;aldwicker;;;;;;;;;;;x
+c_allerdale_north;Allerdale North;Allerdale North;Allerdale North;;Allerdale North;;;;;;;;;x
+c_allerdale_north_adj;Allerdale Northian;;Allerdale Norther;;;;;;;;;;;x
+c_allerdale_south;Allerdale South;Allerdale South;Allerdale South;;Allerdale South;;;;;;;;;x
+c_allerdale_south_adj;Allerdale Southian;;Allerdale Souther;;;;;;;;;;;x
+c_allertonshire;Allertonshire;Allertonshire;Allertonshire;;Allertonshire;;;;;;;;;x
+c_allertonshire_adj;Allertonshirean;;allertonshirer;;;;;;;;;;;x
+c_alnodestreu;Alnodestreu;Alnodestreu;Alnodestreu;;Alnodestreu;;;;;;;;;x
+c_alnodestreu_adj;Alnodestrian;;alnodestrer;;;;;;;;;;;x
+c_aloesbridge;Aloesbridge;Aloesbridge;Aloesbridge;;Aloesbridge;;;;;;;;;x
+c_aloesbridge_adj;Aloesbridgean;;aloesbridger;;;;;;;;;;;x
+c_alstoe;Alstoe;Alstoe;Alstoe;;Alstoe;;;;;;;;;x
+c_alstoe_adj;Alstoean;;alster;;;;;;;;;;;x
+c_alton;Alton;Alton;Alton;;Alton;;;;;;;;;x
+c_alton_adj;Altonian;;altoner;;;;;;;;;;;x
+c_amesbury;Amesbury;Amesbury;Amesbury;;Amesbury;;;;;;;;;x
+c_amesbury_adj;Amesburian;;amesburer;;;;;;;;;;;x
+c_amounderness;Amounderness;Amounderness;Amounderness;;Amounderness;;;;;;;;;x
+c_amounderness_adj;Amoundernessian;;amoundernesser;;;;;;;;;;;x
+c_andersfield;Andersfield;Andersfield;Andersfield;;Andersfield;;;;;;;;;x
+c_andersfield_adj;Andersfieldian;;andersfielder;;;;;;;;;;;x
+c_andover;Andover;Andover;Andover;;Andover;;;;;;;;;x
+c_andover_adj;Andoverian;;andoverer;;;;;;;;;;;x
+c_ardudwy;Ardudwy;Ardudwy;Ardudwy;;Ardudwy;;;;;;;;;x
+c_ardudwy_adj;Ardudwian;;ardudwer;;;;;;;;;;;x
+c_armingford;Armingford;Armingford;Armingford;;Armingford;;;;;;;;;x
+c_armingford_adj;Armingfordian;;armingforder;;;;;;;;;;;x
+c_arreton;Arreton;Arreton;Arreton;;Arreton;;;;;;;;;x
+c_arreton_adj;Arretonian;;arretoner;;;;;;;;;;;x
+c_ashenden;Ashenden;Ashenden;Ashenden;;Ashenden;;;;;;;;;x
+c_ashenden_adj;Ashendenian;;ashendener;;;;;;;;;;;x
+c_aslacoe;Aslacoe;Aslacoe;Aslacoe;;Aslacoe;;;;;;;;;x
+c_aslacoe_adj;Aslacoean;;aslacer;;;;;;;;;;;x
+c_aswardhum;Aswardhum;Aswardhum;Aswardhum;;Aswardhum;;;;;;;;;x
+c_aswardhum_adj;Aswardhumian;;aswardhumer;;;;;;;;;;;x
+c_atherstone;Atherstone;Atherstone;Atherstone;;Atherstone;;;;;;;;;x
+c_atherstone_adj;Atherstonean;;atherstoner;;;;;;;;;;;x
+c_aveland;Aveland;Aveland;Aveland;;Aveland;;;;;;;;;x
+c_aveland_adj;Avelandian;;avelander;;;;;;;;;;;x
+c_avisford;Avisford;Avisford;Avisford;;Avisford;;;;;;;;;x
+c_avisford_adj;Avisfordian;;avisforder;;;;;;;;;;;x
+c_axholme;Axholme;Axholme;Axholme;;Axholme;;;;;;;;;x
+c_axholme_adj;Axholmean;;axholmer;;;;;;;;;;;x
+c_axminster;Axminster;Axminster;Axminster;;Axminster;;;;;;;;;x
+c_axminster_adj;Axminsterian;;axminsterer;;;;;;;;;;;x
+c_axtane;Axtane;Axtane;Axtane;;Axtane;;;;;;;;;x
+c_axtane_adj;Axtanean;;axtaner;;;;;;;;;;;x
+c_aylesbury;Aylesbury;Aylesbury;Aylesbury;;Aylesbury;;;;;;;;;x
+c_aylesbury_adj;Aylesburian;;aylesburer;;;;;;;;;;;x
+c_babergh;Babergh;Babergh;Babergh;;Babergh;;;;;;;;;x
+c_babergh_adj;Baberghian;;babergher;;;;;;;;;;;x
+c_badbury;Badbury;Badbury;Badbury;;Badbury;;;;;;;;;x
+c_badbury_adj;Badburian;;badburer;;;;;;;;;;;x
+c_bainton;Bainton;Bainton;Bainton;;Bainton;;;;;;;;;x
+c_bainton_adj;Baintonian;;baintoner;;;;;;;;;;;x
+c_baldslow;Baldslow;Baldslow;Baldslow;;Baldslow;;;;;;;;;x
+c_baldslow_adj;Baldslowian;;baldslower;;;;;;;;;;;x
+c_bamburgh;Bamburgh;Bamburgh;Bamburgh;;Bamburgh;;;;;;;;;x
+c_bamburgh_adj;Bamburghian;;bamburgher;;;;;;;;;;;x
+c_bampton;Bampton;Bampton;Bampton;;Bampton;;;;;;;;;x
+c_bampton_adj;Bamptonian;;bamptoner;;;;;;;;;;;x
+c_bamptonn;Bamptonn;Bamptonn;Bamptonn;;Bamptonn;;;;;;;;;x
+c_bamptonn_adj;Bamptonnian;;bamptonner;;;;;;;;;;;x
+c_banbury;Banbury;Banbury;Banbury;;Banbury;;;;;;;;;x
+c_banbury_adj;Banburian;;banburer;;;;;;;;;;;x
+c_barcombe;Barcombe;Barcombe;Barcombe;;Barcombe;;;;;;;;;x
+c_barcombe_adj;Barcombean;;barcomber;;;;;;;;;;;x
+c_barford;Barford;Barford;Barford;;Barford;;;;;;;;;x
+c_barford_adj;Barfordian;;barforder;;;;;;;;;;;x
+c_barkley;Barkley;Barkley;Barkley;;Barkley;;;;;;;;;x
+c_barkley_adj;Barkleian;;barkleer;;;;;;;;;;;x
+c_barkston_ash;Barkston Ash;Barkston Ash;Barkston Ash;;Barkston Ash;;;;;;;;;x
+c_barkston_ash_adj;Barkston Ashian;;Barkston Asher;;;;;;;;;;;x
+c_barmanstip;Barmanstip;Barmanstip;Barmanstip;;Barmanstip;;;;;;;;;x
+c_barmanstip_adj;Barmanstipian;;barmanstiper;;;;;;;;;;;x
+c_barnfield;Barnfield;Barnfield;Barnfield;;Barnfield;;;;;;;;;x
+c_barnfield_adj;Barnfieldian;;barnfielder;;;;;;;;;;;x
+c_barstable;Barstable;Barstable;Barstable;;Barstable;;;;;;;;;x
+c_barstable_adj;Barstablean;;barstabler;;;;;;;;;;;x
+c_barton_regis;Barton Regis;Barton Regis;Barton Regis;;Barton Regis;;;;;;;;;x
+c_barton_regis_adj;Barton Regisian;;Barton Regiser;;;;;;;;;;;x
+c_barton_stacy;Barton Stacy;Barton Stacy;Barton Stacy;;Barton Stacy;;;;;;;;;x
+c_barton_stacy_adj;Barton Stacian;;Barton Stacer;;;;;;;;;;;x
+c_baschurch;Baschurch;Baschurch;Baschurch;;Baschurch;;;;;;;;;x
+c_baschurch_adj;Baschurchian;;baschurcher;;;;;;;;;;;x
+c_basingstoke;Basingstoke;Basingstoke;Basingstoke;;Basingstoke;;;;;;;;;x
+c_basingstoke_adj;Basingstokean;;basingstoker;;;;;;;;;;;x
+c_bassetlaw;Bassetlaw;Bassetlaw;Bassetlaw;;Bassetlaw;;;;;;;;;x
+c_bassetlaw_adj;Bassetlawian;;bassetlawer;;;;;;;;;;;x
+c_bath;Bath;Bath;Bath;;Bath;;;;;;;;;x
+c_bath_adj;Bathian;;bather;;;;;;;;;;;x
+c_battle;Battle;Battle;Battle;;Battle;;;;;;;;;x
+c_battle_adj;Battlean;;battler;;;;;;;;;;;x
+c_beaminster;Beaminster;Beaminster;Beaminster;;Beaminster;;;;;;;;;x
+c_beaminster_adj;Beaminsterian;;beaminsterer;;;;;;;;;;;x
+c_becontree;Becontree;Becontree;Becontree;;Becontree;;;;;;;;;x
+c_becontree_adj;Becontreean;;becontrer;;;;;;;;;;;x
+c_beltisloe;Beltisloe;Beltisloe;Beltisloe;;Beltisloe;;;;;;;;;x
+c_beltisloe_adj;Beltisloean;;beltisler;;;;;;;;;;;x
+c_bempstone;Bempstone;Bempstone;Bempstone;;Bempstone;;;;;;;;;x
+c_bempstone_adj;Bempstonean;;bempstoner;;;;;;;;;;;x
+c_berden;Berden;Berden;Berden;;Berden;;;;;;;;;x
+c_berden_adj;Berdenian;;berdener;;;;;;;;;;;x
+c_bere_regis;Bere Regis;Bere Regis;Bere Regis;;Bere Regis;;;;;;;;;x
+c_bere_regis_adj;Bere Regisian;;Bere Regiser;;;;;;;;;;;x
+c_bewsborough;Bewsborough;Bewsborough;Bewsborough;;Bewsborough;;;;;;;;;x
+c_bewsborough_adj;Bewsboroughian;;bewsborougher;;;;;;;;;;;x
+c_bexhill;Bexhill;Bexhill;Bexhill;;Bexhill;;;;;;;;;x
+c_bexhill_adj;Bexhillian;;bexhiller;;;;;;;;;;;x
+c_beynhurst;Beynhurst;Beynhurst;Beynhurst;;Beynhurst;;;;;;;;;x
+c_beynhurst_adj;Beynhurstian;;beynhurster;;;;;;;;;;;x
+c_biggleswade;Biggleswade;Biggleswade;Biggleswade;;Biggleswade;;;;;;;;;x
+c_biggleswade_adj;Biggleswadean;;biggleswader;;;;;;;;;;;x
+c_binfield;Binfield;Binfield;Binfield;;Binfield;;;;;;;;;x
+c_binfield_adj;Binfieldian;;binfielder;;;;;;;;;;;x
+c_bingham_north;Bingham North;Bingham North;Bingham North;;Bingham North;;;;;;;;;x
+c_bingham_north_adj;Bingham Northian;;Bingham Norther;;;;;;;;;;;x
+c_bingham_south;Bingham South;Bingham South;Bingham South;;Bingham South;;;;;;;;;x
+c_bingham_south_adj;Bingham Southian;;Bingham Souther;;;;;;;;;;;x
+c_bircholt;Bircholt;Bircholt;Bircholt;;Bircholt;;;;;;;;;x
+c_bircholt_adj;Bircholtian;;bircholter;;;;;;;;;;;x
+c_birdforth;Birdforth;Birdforth;Birdforth;;Birdforth;;;;;;;;;x
+c_birdforth_adj;Birdforthian;;birdforther;;;;;;;;;;;x
+c_birmingham;Birmingham;Birmingham;Birmingham;;Birmingham;;;;;;;;;x
+c_birmingham_adj;Birminghamian;;birminghamer;;;;;;;;;;;x
+c_bisley;Bisley;Bisley;Bisley;;Bisley;;;;;;;;;x
+c_bisley_adj;Bisleian;;bisleer;;;;;;;;;;;x
+c_black_heath;Black Heath;Black Heath;Black Heath;;Black Heath;;;;;;;;;x
+c_black_heath_adj;Black Heathian;;Black Heather;;;;;;;;;;;x
+c_black_torrington;Black Torrington;Black Torrington;Black Torrington;;Black Torrington;;;;;;;;;x
+c_black_torrington_adj;Black Torringtonian;;Black Torringtoner;;;;;;;;;;;x
+c_blackborne;Blackborne;Blackborne;Blackborne;;Blackborne;;;;;;;;;x
+c_blackborne_adj;Blackbornean;;blackborner;;;;;;;;;;;x
+c_blackbourn;Blackbourn;Blackbourn;Blackbourn;;Blackbourn;;;;;;;;;x
+c_blackbourn_adj;Blackbournian;;blackbourner;;;;;;;;;;;x
+c_blackburn;Blackburn;Blackburn;Blackburn;;Blackburn;;;;;;;;;x
+c_blackburn_adj;Blackburnian;;blackburner;;;;;;;;;;;x
+c_blackenhurst;Blackenhurst;Blackenhurst;Blackenhurst;;Blackenhurst;;;;;;;;;x
+c_blackenhurst_adj;Blackenhurstian;;blackenhurster;;;;;;;;;;;x
+c_blackheath;Blackheath;Blackheath;Blackheath;;Blackheath;;;;;;;;;x
+c_blackheath_adj;Blackheathian;;blackheather;;;;;;;;;;;x
+c_bledisloe;Bledisloe;Bledisloe;Bledisloe;;Bledisloe;;;;;;;;;x
+c_bledisloe_adj;Bledisloean;;bledisler;;;;;;;;;;;x
+c_blengate;Blengate;Blengate;Blengate;;Blengate;;;;;;;;;x
+c_blengate_adj;Blengatean;;blengater;;;;;;;;;;;x
+c_blofield;Blofield;Blofield;Blofield;;Blofield;;;;;;;;;x
+c_blofield_adj;Blofieldian;;blofielder;;;;;;;;;;;x
+c_bloxham;Bloxham;Bloxham;Bloxham;;Bloxham;;;;;;;;;x
+c_bloxham_adj;Bloxhamian;;bloxhamer;;;;;;;;;;;x
+c_blything;Blything;Blything;Blything;;Blything;;;;;;;;;x
+c_blything_adj;Blythingian;;blythinger;;;;;;;;;;;x
+c_bochelau;Bochelau;Bochelau;Bochelau;;Bochelau;;;;;;;;;x
+c_bochelau_adj;Bochelian;;bocheler;;;;;;;;;;;x
+c_bolingbroke;Bolingbroke;Bolingbroke;Bolingbroke;;Bolingbroke;;;;;;;;;x
+c_bolingbroke_adj;Bolingbrokean;;bolingbroker;;;;;;;;;;;x
+c_bondsborough;Bondsborough;Bondsborough;Bondsborough;;Bondsborough;;;;;;;;;x
+c_bondsborough_adj;Bondsboroughian;;bondsborougher;;;;;;;;;;;x
+c_bonestou;Bonestou;Bonestou;Bonestou;;Bonestou;;;;;;;;;x
+c_bonestou_adj;Bonestian;;bonester;;;;;;;;;;;x
+c_boothby;Boothby;Boothby;Boothby;;Boothby;;;;;;;;;x
+c_boothby_adj;Boothbian;;boothber;;;;;;;;;;;x
+c_bosham;Bosham;Bosham;Bosham;;Bosham;;;;;;;;;x
+c_bosham_adj;Boshamian;;boshamer;;;;;;;;;;;x
+c_bosmere;Bosmere;Bosmere;Bosmere;;Bosmere;;;;;;;;;x
+c_bosmere_adj;Bosmerean;;bosmerer;;;;;;;;;;;x
+c_bosmere_and_claydon;Bosmere and Claydon;Bosmere and Claydon;Bosmere and Claydon;;Bosmere and Claydon;;;;;;;;;x
+c_bosmere_and_claydon_adj;Bosmerean;;Bosmere and Claydoner;;;;;;;;;;;x
+c_botloe;Botloe;Botloe;Botloe;;Botloe;;;;;;;;;x
+c_botloe_adj;Botloean;;botler;;;;;;;;;;;x
+c_boughton_under_blean;Boughton Under Blean;Boughton Under Blean;Boughton Under Blean;;Boughton Under Blean;;;;;;;;;x
+c_boughton_under_blean_adj;Boughton Under Bleanian;;Boughton Under Bleaner;;;;;;;;;;;x
+c_box_and_stockbridge;Box and Stockbridge;Box and Stockbridge;Box and Stockbridge;;Box and Stockbridge;;;;;;;;;x
+c_box_and_stockbridge_adj;Boxian;;Box and Stockbridger;;;;;;;;;;;x
+c_bradford;Bradford;Bradford;Bradford;;Bradford;;;;;;;;;x
+c_bradford_adj;Bradfordian;;bradforder;;;;;;;;;;;x
+c_bradley;Bradley;Bradley;Bradley;;Bradley;;;;;;;;;x
+c_bradley_adj;Bradleian;;bradleer;;;;;;;;;;;x
+c_bradley_lindsey;Bradley Lindsey;Bradley Lindsey;Bradley Lindsey;;Bradley Lindsey;;;;;;;;;x
+c_bradley_lindsey_adj;Bradley Lindseian;;Bradley Lindseer;;;;;;;;;;;x
+c_brailes;Brailes;Brailes;Brailes;;Brailes;;;;;;;;;x
+c_brailes_adj;Brailesian;;braileser;;;;;;;;;;;x
+c_branch_and_cole;Branch and Cole;Branch and Cole;Branch and Cole;;Branch and Cole;;;;;;;;;x
+c_branch_and_cole_adj;Branchian;;Branch and Coler;;;;;;;;;;;x
+c_brasted;Brasted;Brasted;Brasted;;Brasted;;;;;;;;;x
+c_brasted_adj;Brastedian;;brasteder;;;;;;;;;;;x
+c_braughing;Braughing;Braughing;Braughing;;Braughing;;;;;;;;;x
+c_braughing_adj;Braughingian;;braughinger;;;;;;;;;;;x
+c_braunton;Braunton;Braunton;Braunton;;Braunton;;;;;;;;;x
+c_braunton_adj;Brauntonian;;brauntoner;;;;;;;;;;;x
+c_bray;Bray;Bray;Bray;;Bray;;;;;;;;;x
+c_bray_adj;Braian;;braer;;;;;;;;;;;x
+c_brenchley;Brenchley;Brenchley;Brenchley;;Brenchley;;;;;;;;;x
+c_brenchley_adj;Brenchleian;;brenchleer;;;;;;;;;;;x
+c_brent_wrington;Brent Wrington;Brent Wrington;Brent Wrington;;Brent Wrington;;;;;;;;;x
+c_brent_wrington_adj;Brent Wringtonian;;Brent Wringtoner;;;;;;;;;;;x
+c_bridge_and_petham;Bridge and Petham;Bridge and Petham;Bridge and Petham;;Bridge and Petham;;;;;;;;;x
+c_bridge_and_petham_adj;Bridgean;;Bridge and Pethamer;;;;;;;;;;;x
+c_brighstone;Brighstone;Brighstone;Brighstone;;Brighstone;;;;;;;;;x
+c_brighstone_adj;Brighstonean;;brighstoner;;;;;;;;;;;x
+c_brightford;Brightford;Brightford;Brightford;;Brightford;;;;;;;;;x
+c_brightford_adj;Brightfordian;;brightforder;;;;;;;;;;;x
+c_brightwells_barrow;Brightwells Barrow;Brightwells Barrow;Brightwells Barrow;;Brightwells Barrow;;;;;;;;;x
+c_brightwells_barrow_adj;Brightwells Barrowian;;Brightwells Barrower;;;;;;;;;;;x
+c_brixton;Brixton;Brixton;Brixton;;Brixton;;;;;;;;;x
+c_brixton_adj;Brixtonian;;brixtoner;;;;;;;;;;;x
+c_broadwater;Broadwater;Broadwater;Broadwater;;Broadwater;;;;;;;;;x
+c_broadwater_adj;Broadwaterian;;broadwaterer;;;;;;;;;;;x
+c_bromley_and_breckenham;Bromley and Breckenham;Bromley and Breckenham;Bromley and Breckenham;;Bromley and Breckenham;;;;;;;;;x
+c_bromley_and_breckenham_adj;Bromleian;;Bromley and Breckenhamer;;;;;;;;;;;x
+c_broomfield;Broomfield;Broomfield;Broomfield;;Broomfield;;;;;;;;;x
+c_broomfield_adj;Broomfieldian;;broomfielder;;;;;;;;;;;x
+c_brothercross;Brothercross;Brothercross;Brothercross;;Brothercross;;;;;;;;;x
+c_brothercross_adj;Brothercrossian;;brothercrosser;;;;;;;;;;;x
+c_brownshall;Brownshall;Brownshall;Brownshall;;Brownshall;;;;;;;;;x
+c_brownshall_adj;Brownshallian;;brownshaller;;;;;;;;;;;x
+c_broxash;Broxash;Broxash;Broxash;;Broxash;;;;;;;;;x
+c_broxash_adj;Broxashian;;broxasher;;;;;;;;;;;x
+c_bruton;Bruton;Bruton;Bruton;;Bruton;;;;;;;;;x
+c_bruton_adj;Brutonian;;brutoner;;;;;;;;;;;x
+c_buckland_newton;Buckland Newton;Buckland Newton;Buckland Newton;;Buckland Newton;;;;;;;;;x
+c_buckland_newton_adj;Buckland Newtonian;;Buckland Newtoner;;;;;;;;;;;x
+c_buckrose;Buckrose;Buckrose;Buckrose;;Buckrose;;;;;;;;;x
+c_buckrose_adj;Buckrosean;;buckroser;;;;;;;;;;;x
+c_buddlesgate;Buddlesgate;Buddlesgate;Buddlesgate;;Buddlesgate;;;;;;;;;x
+c_buddlesgate_adj;Buddlesgatean;;buddlesgater;;;;;;;;;;;x
+c_builth;Builth;Builth;Builth;;Builth;;;;;;;;;x
+c_builth_adj;Builthian;;builther;;;;;;;;;;;x
+c_bullingdon;Bullingdon;Bullingdon;Bullingdon;;Bullingdon;;;;;;;;;x
+c_bullingdon_adj;Bullingdonian;;bullingdoner;;;;;;;;;;;x
+c_bulmer;Bulmer;Bulmer;Bulmer;;Bulmer;;;;;;;;;x
+c_bulmer_adj;Bulmerian;;bulmerer;;;;;;;;;;;x
+c_burbeach;Burbeach;Burbeach;Burbeach;;Burbeach;;;;;;;;;x
+c_burbeach_adj;Burbeachian;;burbeacher;;;;;;;;;;;x
+c_burleigh_arches;Burleigh Arches;Burleigh Arches;Burleigh Arches;;Burleigh Arches;;;;;;;;;x
+c_burleigh_arches_adj;Burleigh Archesian;;Burleigh Archeser;;;;;;;;;;;x
+c_burnham;Burnham;Burnham;Burnham;;Burnham;;;;;;;;;x
+c_burnham_adj;Burnhamian;;burnhamer;;;;;;;;;;;x
+c_burton;Burton;Burton;Burton;;Burton;;;;;;;;;x
+c_burton_adj;Burtonian;;burtoner;;;;;;;;;;;x
+c_burton_dassett;Burton Dassett;Burton Dassett;Burton Dassett;;Burton Dassett;;;;;;;;;x
+c_burton_dassett_adj;Burton Dassettian;;Burton Dassetter;;;;;;;;;;;x
+c_bury;Bury;Bury;Bury;;Bury;;;;;;;;;x
+c_bury_adj;Burian;;burer;;;;;;;;;;;x
+c_buttinghill;Buttinghill;Buttinghill;Buttinghill;;Buttinghill;;;;;;;;;x
+c_buttinghill_adj;Buttinghillian;;buttinghiller;;;;;;;;;;;x
+c_caeo;Caeo;Caeo;Caeo;;Caeo;;;;;;;;;x
+c_caeo_adj;Cian;;cer;;;;;;;;;;;x
+c_caerphilly;Caerphilly;Caerphilly;Caerphilly;;Caerphilly;;;;;;;;;x
+c_caerphilly_adj;Caerphillian;;caerphiller;;;;;;;;;;;x
+c_cafflogion;Cafflogion;Cafflogion;Cafflogion;;Cafflogion;;;;;;;;;x
+c_cafflogion_adj;Cafflogionian;;cafflogioner;;;;;;;;;;;x
+c_calais_centre;Calais Centre;Calais Centre;Calais Centre;;Calais Centre;;;;;;;;;x
+c_calais_centre_adj;Calais Centrean;;Calais Centrer;;;;;;;;;;;x
+c_calais_east;Calais East;Calais East;Calais East;;Calais East;;;;;;;;;x
+c_calais_east_adj;Calais Eastian;;Calais Easter;;;;;;;;;;;x
+c_calais_north_west;Calais North West;Calais North West;Calais North West;;Calais North West;;;;;;;;;x
+c_calais_north_west_adj;Calais North Westian;;Calais North Wester;;;;;;;;;;;x
+c_calbourne;Calbourne;Calbourne;Calbourne;;Calbourne;;;;;;;;;x
+c_calbourne_adj;Calbournean;;calbourner;;;;;;;;;;;x
+c_calcewath;Calcewath;Calcewath;Calcewath;;Calcewath;;;;;;;;;x
+c_calcewath_adj;Calcewathian;;calcewather;;;;;;;;;;;x
+c_caldicot;Caldicot;Caldicot;Caldicot;;Caldicot;;;;;;;;;x
+c_caldicot_adj;Caldicotian;;caldicoter;;;;;;;;;;;x
+c_calehill;Calehill;Calehill;Calehill;;Calehill;;;;;;;;;x
+c_calehill_adj;Calehillian;;calehiller;;;;;;;;;;;x
+c_calne;Calne;Calne;Calne;;Calne;;;;;;;;;x
+c_calne_adj;Calnean;;calner;;;;;;;;;;;x
+c_candleshoe;Candleshoe;Candleshoe;Candleshoe;;Candleshoe;;;;;;;;;x
+c_candleshoe_adj;Candleshoean;;candlesher;;;;;;;;;;;x
+c_cannington;Cannington;Cannington;Cannington;;Cannington;;;;;;;;;x
+c_cannington_adj;Canningtonian;;canningtoner;;;;;;;;;;;x
+c_carhampton;Carhampton;Carhampton;Carhampton;;Carhampton;;;;;;;;;x
+c_carhampton_adj;Carhamptonian;;carhamptoner;;;;;;;;;;;x
+c_carlford;Carlford;Carlford;Carlford;;Carlford;;;;;;;;;x
+c_carlford_adj;Carlfordian;;carlforder;;;;;;;;;;;x
+c_carne;Carne;Carne;Carne;;Carne;;;;;;;;;x
+c_carne_adj;Carnean;;carner;;;;;;;;;;;x
+c_carnilo;Carnilo;Carnilo;Carnilo;;Carnilo;;;;;;;;;x
+c_carnilo_adj;Carnilian;;carniler;;;;;;;;;;;x
+c_carnwyllion;Carnwyllion;Carnwyllion;Carnwyllion;;Carnwyllion;;;;;;;;;x
+c_carnwyllion_adj;Carnwyllionian;;carnwyllioner;;;;;;;;;;;x
+c_cartmel;Cartmel;Cartmel;Cartmel;;Cartmel;;;;;;;;;x
+c_cartmel_adj;Cartmelian;;cartmeler;;;;;;;;;;;x
+c_castle;Castle;Castle;Castle;;Castle;;;;;;;;;x
+c_castle_adj;Castlean;;castler;;;;;;;;;;;x
+c_castlemartin;Castlemartin;Castlemartin;Castlemartin;;Castlemartin;;;;;;;;;x
+c_castlemartin_adj;Castlemartinian;;castlemartiner;;;;;;;;;;;x
+c_catheiniog;Catheiniog;Catheiniog;Catheiniog;;Catheiniog;;;;;;;;;x
+c_catheiniog_adj;Catheiniogian;;catheinioger;;;;;;;;;;;x
+c_catsash;Catsash;Catsash;Catsash;;Catsash;;;;;;;;;x
+c_catsash_adj;Catsashian;;catsasher;;;;;;;;;;;x
+c_cawden_and_cadworth;Cawden and Cadworth;Cawden and Cadworth;Cawden and Cadworth;;Cawden and Cadworth;;;;;;;;;x
+c_cawden_and_cadworth_adj;Cawdenian;;Cawden and Cadworther;;;;;;;;;;;x
+c_cawrse;Cawrse;Cawrse;Cawrse;;Cawrse;;;;;;;;;x
+c_cawrse_adj;Cawrsean;;cawrser;;;;;;;;;;;x
+c_cedweli;Cedweli;Cedweli;Cedweli;;Cedweli;;;;;;;;;x
+c_cedweli_adj;Cedwelian;;cedweler;;;;;;;;;;;x
+c_cefnllys;Cefnllys;Cefnllys;Cefnllys;;Cefnllys;;;;;;;;;x
+c_cefnllys_adj;Cefnllysian;;cefnllyser;;;;;;;;;;;x
+c_celfledetorn;Celfledetorn;Celfledetorn;Celfledetorn;;Celfledetorn;;;;;;;;;x
+c_celfledetorn_adj;Celfledetornian;;celfledetorner;;;;;;;;;;;x
+c_cemais;Cemais;Cemais;Cemais;;Cemais;;;;;;;;;x
+c_cemais_adj;Cemaisian;;cemaiser;;;;;;;;;;;x
+c_cerne;Cerne;Cerne;Cerne;;Cerne;;;;;;;;;x
+c_cerne_adj;Cernean;;cerner;;;;;;;;;;;x
+c_chadlington;Chadlington;Chadlington;Chadlington;;Chadlington;;;;;;;;;x
+c_chadlington_adj;Chadlingtonian;;chadlingtoner;;;;;;;;;;;x
+c_chafford;Chafford;Chafford;Chafford;;Chafford;;;;;;;;;x
+c_chafford_adj;Chaffordian;;chafforder;;;;;;;;;;;x
+c_chalke;Chalke;Chalke;Chalke;;Chalke;;;;;;;;;x
+c_chalke_adj;Chalkean;;chalker;;;;;;;;;;;x
+c_charlton;Charlton;Charlton;Charlton;;Charlton;;;;;;;;;x
+c_charlton_adj;Charltonian;;charltoner;;;;;;;;;;;x
+c_chart_and_longbridge;Chart and Longbridge;Chart and Longbridge;Chart and Longbridge;;Chart and Longbridge;;;;;;;;;x
+c_chart_and_longbridge_adj;Chartian;;Chart and Longbridger;;;;;;;;;;;x
+c_chelmsford;Chelmsford;Chelmsford;Chelmsford;;Chelmsford;;;;;;;;;x
+c_chelmsford_adj;Chelmsfordian;;chelmsforder;;;;;;;;;;;x
+c_cheltenham;Cheltenham;Cheltenham;Cheltenham;;Cheltenham;;;;;;;;;x
+c_cheltenham_adj;Cheltenhamian;;cheltenhamer;;;;;;;;;;;x
+c_chester;Chester;Chester;Chester;;Chester;;;;;;;;;x
+c_chester_adj;Chesterian;;chesterer;;;;;;;;;;;x
+c_chester_le_street;Chester le Street;Chester le Street;Chester le Street;;Chester le Street;;;;;;;;;x
+c_chester_le_street_adj;Chester le Streetian;;Chester le Streeter;;;;;;;;;;;x
+c_chesterton;Chesterton;Chesterton;Chesterton;;Chesterton;;;;;;;;;x
+c_chesterton_adj;Chestertonian;;chestertoner;;;;;;;;;;;x
+c_cheveley;Cheveley;Cheveley;Cheveley;;Cheveley;;;;;;;;;x
+c_cheveley_adj;Cheveleian;;cheveleer;;;;;;;;;;;x
+c_chew;Chew;Chew;Chew;;Chew;;;;;;;;;x
+c_chew_adj;Chewian;;chewer;;;;;;;;;;;x
+c_chewton;Chewton;Chewton;Chewton;;Chewton;;;;;;;;;x
+c_chewton_adj;Chewtonian;;chewtoner;;;;;;;;;;;x
+c_chilford;Chilford;Chilford;Chilford;;Chilford;;;;;;;;;x
+c_chilford_adj;Chilfordian;;chilforder;;;;;;;;;;;x
+c_chippenham;Chippenham;Chippenham;Chippenham;;Chippenham;;;;;;;;;x
+c_chippenham_adj;Chippenhamian;;chippenhamer;;;;;;;;;;;x
+c_chipping;Chipping;Chipping;Chipping;;Chipping;;;;;;;;;x
+c_chipping_adj;Chippingian;;chippinger;;;;;;;;;;;x
+c_chipping_warden;Chipping Warden;Chipping Warden;Chipping Warden;;Chipping Warden;;;;;;;;;x
+c_chipping_warden_adj;Chipping Wardenian;;Chipping Wardener;;;;;;;;;;;x
+c_chirk;Chirk;Chirk;Chirk;;Chirk;;;;;;;;;x
+c_chirk_adj;Chirkian;;chirker;;;;;;;;;;;x
+c_christchurch;Christchurch;Christchurch;Christchurch;;Christchurch;;;;;;;;;x
+c_christchurch_adj;Christchurchian;;christchurcher;;;;;;;;;;;x
+c_chutely;Chutely;Chutely;Chutely;;Chutely;;;;;;;;;x
+c_chutely_adj;Chutelian;;chuteler;;;;;;;;;;;x
+c_cilgerran;Cilgerran;Cilgerran;Cilgerran;;Cilgerran;;;;;;;;;x
+c_cilgerran_adj;Cilgerranian;;cilgerraner;;;;;;;;;;;x
+c_clackclose;Clackclose;Clackclose;Clackclose;;Clackclose;;;;;;;;;x
+c_clackclose_adj;Clackclosean;;clackcloser;;;;;;;;;;;x
+c_clavering;Clavering;Clavering;Clavering;;Clavering;;;;;;;;;x
+c_clavering_adj;Claveringian;;claveringer;;;;;;;;;;;x
+c_cleeve;Cleeve;Cleeve;Cleeve;;Cleeve;;;;;;;;;x
+c_cleeve_adj;Cleevean;;cleever;;;;;;;;;;;x
+c_clent;Clent;Clent;Clent;;Clent;;;;;;;;;x
+c_clent_adj;Clentian;;clenter;;;;;;;;;;;x
+c_cleyley;Cleyley;Cleyley;Cleyley;;Cleyley;;;;;;;;;x
+c_cleyley_adj;Cleyleian;;cleyleer;;;;;;;;;;;x
+c_clifton;Clifton;Clifton;Clifton;;Clifton;;;;;;;;;x
+c_clifton_adj;Cliftonian;;cliftoner;;;;;;;;;;;x
+c_cliston;Cliston;Cliston;Cliston;;Cliston;;;;;;;;;x
+c_cliston_adj;Clistonian;;clistoner;;;;;;;;;;;x
+c_clun;Clun;Clun;Clun;;Clun;;;;;;;;;x
+c_clun_adj;Clunian;;cluner;;;;;;;;;;;x
+c_cockerham;Cockerham;Cockerham;Cockerham;;Cockerham;;;;;;;;;x
+c_cockerham_adj;Cockerhamian;;cockerhamer;;;;;;;;;;;x
+c_codsheath;Codsheath;Codsheath;Codsheath;;Codsheath;;;;;;;;;x
+c_codsheath_adj;Codsheathian;;codsheather;;;;;;;;;;;x
+c_cogdean;Cogdean;Cogdean;Cogdean;;Cogdean;;;;;;;;;x
+c_cogdean_adj;Cogdeanian;;cogdeaner;;;;;;;;;;;x
+c_colchester;Colchester;Colchester;Colchester;;Colchester;;;;;;;;;x
+c_colchester_adj;Colchesterian;;colchesterer;;;;;;;;;;;x
+c_coleridge;Coleridge;Coleridge;Coleridge;;Coleridge;;;;;;;;;x
+c_coleridge_adj;Coleridgean;;coleridger;;;;;;;;;;;x
+c_coleshill;Coleshill;Coleshill;Coleshill;;Coleshill;;;;;;;;;x
+c_coleshill_adj;Coleshillian;;coleshiller;;;;;;;;;;;x
+c_colneis;Colneis;Colneis;Colneis;;Colneis;;;;;;;;;x
+c_colneis_adj;Colneisian;;colneiser;;;;;;;;;;;x
+c_colwyn;Colwyn;Colwyn;Colwyn;;Colwyn;;;;;;;;;x
+c_colwyn_adj;Colwynian;;colwyner;;;;;;;;;;;x
+c_colyton;Colyton;Colyton;Colyton;;Colyton;;;;;;;;;x
+c_colyton_adj;Colytonian;;colytoner;;;;;;;;;;;x
+c_commitmaen;Commitmaen;Commitmaen;Commitmaen;;Commitmaen;;;;;;;;;x
+c_commitmaen_adj;Commitmaenian;;commitmaener;;;;;;;;;;;x
+c_compton;Compton;Compton;Compton;;Compton;;;;;;;;;x
+c_compton_adj;Comptonian;;comptoner;;;;;;;;;;;x
+c_conditre;Conditre;Conditre;Conditre;;Conditre;;;;;;;;;x
+c_conditre_adj;Conditrean;;conditrer;;;;;;;;;;;x
+c_condover;Condover;Condover;Condover;;Condover;;;;;;;;;x
+c_condover_adj;Condoverian;;condoverer;;;;;;;;;;;x
+c_cookham;Cookham;Cookham;Cookham;;Cookham;;;;;;;;;x
+c_cookham_adj;Cookhamian;;cookhamer;;;;;;;;;;;x
+c_coombs_ditch;Coombs Ditch;Coombs Ditch;Coombs Ditch;;Coombs Ditch;;;;;;;;;x
+c_coombs_ditch_adj;Coombs Ditchian;;Coombs Ditcher;;;;;;;;;;;x
+c_copthorne;Copthorne;Copthorne;Copthorne;;Copthorne;;;;;;;;;x
+c_copthorne_adj;Copthornean;;copthorner;;;;;;;;;;;x
+c_corby;Corby;Corby;Corby;;Corby;;;;;;;;;x
+c_corby_adj;Corbian;;corber;;;;;;;;;;;x
+c_corringham;Corringham;Corringham;Corringham;;Corringham;;;;;;;;;x
+c_corringham_adj;Corringhamian;;corringhamer;;;;;;;;;;;x
+c_cosford;Cosford;Cosford;Cosford;;Cosford;;;;;;;;;x
+c_cosford_adj;Cosfordian;;cosforder;;;;;;;;;;;x
+c_cottesloe;Cottesloe;Cottesloe;Cottesloe;;Cottesloe;;;;;;;;;x
+c_cottesloe_adj;Cottesloean;;cottesler;;;;;;;;;;;x
+c_cowbridge;Cowbridge;Cowbridge;Cowbridge;;Cowbridge;;;;;;;;;x
+c_cowbridge_adj;Cowbridgean;;cowbridger;;;;;;;;;;;x
+c_cranborne;Cranborne;Cranborne;Cranborne;;Cranborne;;;;;;;;;x
+c_cranborne_adj;Cranbornean;;cranborner;;;;;;;;;;;x
+c_cranbrook;Cranbrook;Cranbrook;Cranbrook;;Cranbrook;;;;;;;;;x
+c_cranbrook_adj;Cranbrookian;;cranbrooker;;;;;;;;;;;x
+c_crediton;Crediton;Crediton;Crediton;;Crediton;;;;;;;;;x
+c_crediton_adj;Creditonian;;creditoner;;;;;;;;;;;x
+c_cresslow;Cresslow;Cresslow;Cresslow;;Cresslow;;;;;;;;;x
+c_cresslow_adj;Cresslowian;;cresslower;;;;;;;;;;;x
+c_creuddyn;Creuddyn;Creuddyn;Creuddyn;;Creuddyn;;;;;;;;;x
+c_creuddyn_adj;Creuddynian;;creuddyner;;;;;;;;;;;x
+c_crewkerne;Crewkerne;Crewkerne;Crewkerne;;Crewkerne;;;;;;;;;x
+c_crewkerne_adj;Crewkernean;;crewkerner;;;;;;;;;;;x
+c_crondall;Crondall;Crondall;Crondall;;Crondall;;;;;;;;;x
+c_crondall_adj;Crondallian;;crondaller;;;;;;;;;;;x
+c_crowthorne_and_minety;Crowthorne and Minety;Crowthorne and Minety;Crowthorne and Minety;;Crowthorne and Minety;;;;;;;;;x
+c_crowthorne_and_minety_adj;Crowthornean;;Crowthorne and Mineter;;;;;;;;;;;x
+c_crucywel;Crucywel;Crucywel;Crucywel;;Crucywel;;;;;;;;;x
+c_crucywel_adj;Crucywelian;;crucyweler;;;;;;;;;;;x
+c_culliford_tree;Culliford Tree;Culliford Tree;Culliford Tree;;Culliford Tree;;;;;;;;;x
+c_culliford_tree_adj;Culliford Treean;;Culliford Trer;;;;;;;;;;;x
+c_culvestan;Culvestan;Culvestan;Culvestan;;Culvestan;;;;;;;;;x
+c_culvestan_adj;Culvestanian;;culvestaner;;;;;;;;;;;x
+c_cumberland;Cumberland;Cumberland;Cumberland;;Cumberland;;;;;;;;;x
+c_cumberland_adj;Cumberlandian;;cumberlander;;;;;;;;;;;x
+c_cutestornes;Cutestornes;Cutestornes;Cutestornes;;Cutestornes;;;;;;;;;x
+c_cutestornes_adj;Cutestornesian;;cutestorneser;;;;;;;;;;;x
+c_cuttleston;Cuttleston;Cuttleston;Cuttleston;;Cuttleston;;;;;;;;;x
+c_cuttleston_adj;Cuttlestonian;;cuttlestoner;;;;;;;;;;;x
+c_dalton_in_furness;Dalton In Furness;Dalton In Furness;Dalton In Furness;;Dalton In Furness;;;;;;;;;x
+c_dalton_in_furness_adj;Dalton In Furnessian;;Dalton In Furnesser;;;;;;;;;;;x
+c_danais;Danais;Danais;Danais;;Danais;;;;;;;;;x
+c_danais_adj;Danaisian;;danaiser;;;;;;;;;;;x
+c_danehill_horsted;Danehill Horsted;Danehill Horsted;Danehill Horsted;;Danehill Horsted;;;;;;;;;x
+c_danehill_horsted_adj;Danehill Horstedian;;Danehill Horsteder;;;;;;;;;;;x
+c_darlington;Darlington;Darlington;Darlington;;Darlington;;;;;;;;;x
+c_darlington_adj;Darlingtonian;;darlingtoner;;;;;;;;;;;x
+c_dartford;Dartford;Dartford;Dartford;;Dartford;;;;;;;;;x
+c_dartford_adj;Dartfordian;;dartforder;;;;;;;;;;;x
+c_dean;Dean;Dean;Dean;;Dean;;;;;;;;;x
+c_dean_adj;Deanian;;deaner;;;;;;;;;;;x
+c_deerhurst;Deerhurst;Deerhurst;Deerhurst;;Deerhurst;;;;;;;;;x
+c_deerhurst_adj;Deerhurstian;;deerhurster;;;;;;;;;;;x
+c_defynnog;Defynnog;Defynnog;Defynnog;;Defynnog;;;;;;;;;x
+c_defynnog_adj;Defynnogian;;defynnoger;;;;;;;;;;;x
+c_dengie;Dengie;Dengie;Dengie;;Dengie;;;;;;;;;x
+c_dengie_adj;Dengiean;;denger;;;;;;;;;;;x
+c_depwade;Depwade;Depwade;Depwade;;Depwade;;;;;;;;;x
+c_depwade_adj;Depwadean;;depwader;;;;;;;;;;;x
+c_derylls;Derylls;Derylls;Derylls;;Derylls;;;;;;;;;x
+c_derylls_adj;Deryllsian;;deryllser;;;;;;;;;;;x
+c_desborough;Desborough;Desborough;Desborough;;Desborough;;;;;;;;;x
+c_desborough_adj;Desboroughian;;desborougher;;;;;;;;;;;x
+c_deuddwr;Deuddwr;Deuddwr;Deuddwr;;Deuddwr;;;;;;;;;x
+c_deuddwr_adj;Deuddwrian;;deuddwrer;;;;;;;;;;;x
+c_dewisland;Dewisland;Dewisland;Dewisland;;Dewisland;;;;;;;;;x
+c_dewisland_adj;Dewislandian;;dewislander;;;;;;;;;;;x
+c_dickering;Dickering;Dickering;Dickering;;Dickering;;;;;;;;;x
+c_dickering_adj;Dickeringian;;dickeringer;;;;;;;;;;;x
+c_dill;Dill;Dill;Dill;;Dill;;;;;;;;;x
+c_dill_adj;Dillian;;diller;;;;;;;;;;;x
+c_dinas_powys;Dinas Powys;Dinas Powys;Dinas Powys;;Dinas Powys;;;;;;;;;x
+c_dinas_powys_adj;Dinas Powysian;;Dinas Powyser;;;;;;;;;;;x
+c_dindaethwy;Dindaethwy;Dindaethwy;Dindaethwy;;Dindaethwy;;;;;;;;;x
+c_dindaethwy_adj;Dindaethwian;;dindaethwer;;;;;;;;;;;x
+c_dinlaen;Dinlaen;Dinlaen;Dinlaen;;Dinlaen;;;;;;;;;x
+c_dinlaen_adj;Dinlaenian;;dinlaener;;;;;;;;;;;x
+c_dinton;Dinton;Dinton;Dinton;;Dinton;;;;;;;;;x
+c_dinton_adj;Dintonian;;dintoner;;;;;;;;;;;x
+c_diss;Diss;Diss;Diss;;Diss;;;;;;;;;x
+c_diss_adj;Dissian;;disser;;;;;;;;;;;x
+c_doddingtree;Doddingtree;Doddingtree;Doddingtree;;Doddingtree;;;;;;;;;x
+c_doddingtree_adj;Doddingtreean;;doddingtrer;;;;;;;;;;;x
+c_dorchester;Dorchester;Dorchester;Dorchester;;Dorchester;;;;;;;;;x
+c_dorchester_adj;Dorchesterian;;dorchesterer;;;;;;;;;;;x
+c_downhamford;Downhamford;Downhamford;Downhamford;;Downhamford;;;;;;;;;x
+c_downhamford_adj;Downhamfordian;;downhamforder;;;;;;;;;;;x
+c_downton;Downton;Downton;Downton;;Downton;;;;;;;;;x
+c_downton_adj;Downtonian;;downtoner;;;;;;;;;;;x
+c_dudestan;Dudestan;Dudestan;Dudestan;;Dudestan;;;;;;;;;x
+c_dudestan_adj;Dudestanian;;dudestaner;;;;;;;;;;;x
+c_dumpford;Dumpford;Dumpford;Dumpford;;Dumpford;;;;;;;;;x
+c_dumpford_adj;Dumpfordian;;dumpforder;;;;;;;;;;;x
+c_dungleddy;Dungleddy;Dungleddy;Dungleddy;;Dungleddy;;;;;;;;;x
+c_dungleddy_adj;Dungleddian;;dungledder;;;;;;;;;;;x
+c_dunkirk;Dunkirk;Dunkirk;Dunkirk;;Dunkirk;;;;;;;;;x
+c_dunkirk_adj;Dunkirkian;;dunkirker;;;;;;;;;;;x
+c_dunmow;Dunmow;Dunmow;Dunmow;;Dunmow;;;;;;;;;x
+c_dunmow_adj;Dunmowian;;dunmower;;;;;;;;;;;x
+c_dunworth;Dunworth;Dunworth;Dunworth;;Dunworth;;;;;;;;;x
+c_dunworth_adj;Dunworthian;;dunworther;;;;;;;;;;;x
+c_earsham;Earsham;Earsham;Earsham;;Earsham;;;;;;;;;x
+c_earsham_adj;Earshamian;;earshamer;;;;;;;;;;;x
+c_easebourne;Easebourne;Easebourne;Easebourne;;Easebourne;;;;;;;;;x
+c_easebourne_adj;Easebournean;;easebourner;;;;;;;;;;;x
+c_easington;Easington;Easington;Easington;;Easington;;;;;;;;;x
+c_easington_adj;Easingtonian;;easingtoner;;;;;;;;;;;x
+c_east;East;East;East;;East;;;;;;;;;x
+c_east_adj;Eastian;;easter;;;;;;;;;;;x
+c_east_budleigh;East Budleigh;East Budleigh;East Budleigh;;East Budleigh;;;;;;;;;x
+c_east_budleigh_adj;East Budleighian;;East Budleigher;;;;;;;;;;;x
+c_east_coquetdale;East Coquetdale;East Coquetdale;East Coquetdale;;East Coquetdale;;;;;;;;;x
+c_east_coquetdale_adj;East Coquetdalean;;East Coquetdaler;;;;;;;;;;;x
+c_east_easwrith;East Easwrith;East Easwrith;East Easwrith;;East Easwrith;;;;;;;;;x
+c_east_easwrith_adj;East Easwrithian;;East Easwrither;;;;;;;;;;;x
+c_east_flegg;East Flegg;East Flegg;East Flegg;;East Flegg;;;;;;;;;x
+c_east_flegg_adj;East Fleggian;;East Flegger;;;;;;;;;;;x
+c_east_goscote;East Goscote;East Goscote;East Goscote;;East Goscote;;;;;;;;;x
+c_east_goscote_adj;East Goscotean;;East Goscoter;;;;;;;;;;;x
+c_east_grinstead;East Grinstead;East Grinstead;East Grinstead;;East Grinstead;;;;;;;;;x
+c_east_grinstead_adj;East Grinsteadian;;East Grinsteader;;;;;;;;;;;x
+c_east_langbaurgh;East Langbaurgh;East Langbaurgh;East Langbaurgh;;East Langbaurgh;;;;;;;;;x
+c_east_langbaurgh_adj;East Langbaurghian;;East Langbaurgher;;;;;;;;;;;x
+c_east_medina;East Medina;East Medina;East Medina;;East Medina;;;;;;;;;x
+c_east_medina_adj;East Medinan;;East Mediner;;;;;;;;;;;x
+c_east_meon;East Meon;East Meon;East Meon;;East Meon;;;;;;;;;x
+c_east_meon_adj;East Meonian;;East Meoner;;;;;;;;;;;x
+c_east_scarsdale;East Scarsdale;East Scarsdale;East Scarsdale;;East Scarsdale;;;;;;;;;x
+c_east_scarsdale_adj;East Scarsdalean;;East Scarsdaler;;;;;;;;;;;x
+c_east_staincliffe;East Staincliffe;East Staincliffe;East Staincliffe;;East Staincliffe;;;;;;;;;x
+c_east_staincliffe_adj;East Staincliffean;;East Staincliffer;;;;;;;;;;;x
+c_east_ward;East Ward;East Ward;East Ward;;East Ward;;;;;;;;;x
+c_east_ward_adj;East Wardian;;East Warder;;;;;;;;;;;x
+c_east_wivel;East Wivel;East Wivel;East Wivel;;East Wivel;;;;;;;;;x
+c_east_wivel_adj;East Wivelian;;East Wiveler;;;;;;;;;;;x
+c_eastbourne;Eastbourne;Eastbourne;Eastbourne;;Eastbourne;;;;;;;;;x
+c_eastbourne_adj;Eastbournean;;eastbourner;;;;;;;;;;;x
+c_eastry;Eastry;Eastry;Eastry;;Eastry;;;;;;;;;x
+c_eastry_adj;Eastrian;;eastrer;;;;;;;;;;;x
+c_eccleston;Eccleston;Eccleston;Eccleston;;Eccleston;;;;;;;;;x
+c_eccleston_adj;Ecclestonian;;ecclestoner;;;;;;;;;;;x
+c_edeirnion;Edeirnion;Edeirnion;Edeirnion;;Edeirnion;;;;;;;;;x
+c_edeirnion_adj;Edeirnionian;;edeirnioner;;;;;;;;;;;x
+c_edmonton;Edmonton;Edmonton;Edmonton;;Edmonton;;;;;;;;;x
+c_edmonton_adj;Edmontonian;;edmontoner;;;;;;;;;;;x
+c_edwinstree;Edwinstree;Edwinstree;Edwinstree;;Edwinstree;;;;;;;;;x
+c_edwinstree_adj;Edwinstreean;;edwinstrer;;;;;;;;;;;x
+c_effingham_half;Effingham Half;Effingham Half;Effingham Half;;Effingham Half;;;;;;;;;x
+c_effingham_half_adj;Effingham Halfian;;Effingham Halfer;;;;;;;;;;;x
+c_eggerton;Eggerton;Eggerton;Eggerton;;Eggerton;;;;;;;;;x
+c_eggerton_adj;Eggertonian;;eggertoner;;;;;;;;;;;x
+c_eifionydd;Eifionydd;Eifionydd;Eifionydd;;Eifionydd;;;;;;;;;x
+c_eifionydd_adj;Eifionyddian;;eifionydder;;;;;;;;;;;x
+c_elfed;Elfed;Elfed;Elfed;;Elfed;;;;;;;;;x
+c_elfed_adj;Elfedian;;elfeder;;;;;;;;;;;x
+c_elloe;Elloe;Elloe;Elloe;;Elloe;;;;;;;;;x
+c_elloe_adj;Elloean;;eller;;;;;;;;;;;x
+c_elmbridge;Elmbridge;Elmbridge;Elmbridge;;Elmbridge;;;;;;;;;x
+c_elmbridge_adj;Elmbridgean;;elmbridger;;;;;;;;;;;x
+c_elstub_and_everley;Elstub and Everley;Elstub and Everley;Elstub and Everley;;Elstub and Everley;;;;;;;;;x
+c_elstub_and_everley_adj;Elstubian;;Elstub and Everleer;;;;;;;;;;;x
+c_elthorne;Elthorne;Elthorne;Elthorne;;Elthorne;;;;;;;;;x
+c_elthorne_adj;Elthornean;;elthorner;;;;;;;;;;;x
+c_ely;Ely;Ely;Ely;;Ely;;;;;;;;;x
+c_ely_adj;Elian;;eler;;;;;;;;;;;x
+c_ermington;Ermington;Ermington;Ermington;;Ermington;;;;;;;;;x
+c_ermington_adj;Ermingtonian;;ermingtoner;;;;;;;;;;;x
+c_eskdale;Eskdale;Eskdale;Eskdale;;Eskdale;;;;;;;;;x
+c_eskdale_adj;Eskdalean;;eskdaler;;;;;;;;;;;x
+c_essex_waltham;Essex Waltham;Essex Waltham;Essex Waltham;;Essex Waltham;;;;;;;;;x
+c_essex_waltham_adj;Essex Walthamian;;Essex Walthamer;;;;;;;;;;;x
+c_evinger;Evinger;Evinger;Evinger;;Evinger;;;;;;;;;x
+c_evinger_adj;Evingerian;;evingerer;;;;;;;;;;;x
+c_ewcross;Ewcross;Ewcross;Ewcross;;Ewcross;;;;;;;;;x
+c_ewcross_adj;Ewcrossian;;ewcrosser;;;;;;;;;;;x
+c_ewelme;Ewelme;Ewelme;Ewelme;;Ewelme;;;;;;;;;x
+c_ewelme_adj;Ewelmean;;ewelmer;;;;;;;;;;;x
+c_ewyas_lacy;Ewyas Lacy;Ewyas Lacy;Ewyas Lacy;;Ewyas Lacy;;;;;;;;;x
+c_ewyas_lacy_adj;Ewyas Lacian;;Ewyas Lacer;;;;;;;;;;;x
+c_exminster;Exminster;Exminster;Exminster;;Exminster;;;;;;;;;x
+c_exminster_adj;Exminsterian;;exminsterer;;;;;;;;;;;x
+c_eyehorne;Eyehorne;Eyehorne;Eyehorne;;Eyehorne;;;;;;;;;x
+c_eyehorne_adj;Eyehornean;;eyehorner;;;;;;;;;;;x
+c_eynesford;Eynesford;Eynesford;Eynesford;;Eynesford;;;;;;;;;x
+c_eynesford_adj;Eynesfordian;;eynesforder;;;;;;;;;;;x
+c_faircross;Faircross;Faircross;Faircross;;Faircross;;;;;;;;;x
+c_faircross_adj;Faircrossian;;faircrosser;;;;;;;;;;;x
+c_farington;Farington;Farington;Farington;;Farington;;;;;;;;;x
+c_farington_adj;Faringtonian;;faringtoner;;;;;;;;;;;x
+c_farnham;Farnham;Farnham;Farnham;;Farnham;;;;;;;;;x
+c_farnham_adj;Farnhamian;;farnhamer;;;;;;;;;;;x
+c_faversham;Faversham;Faversham;Faversham;;Faversham;;;;;;;;;x
+c_faversham_adj;Favershamian;;favershamer;;;;;;;;;;;x
+c_fawley;Fawley;Fawley;Fawley;;Fawley;;;;;;;;;x
+c_fawley_adj;Fawleian;;fawleer;;;;;;;;;;;x
+c_fawsley;Fawsley;Fawsley;Fawsley;;Fawsley;;;;;;;;;x
+c_fawsley_adj;Fawsleian;;fawsleer;;;;;;;;;;;x
+c_felborough;Felborough;Felborough;Felborough;;Felborough;;;;;;;;;x
+c_felborough_adj;Felboroughian;;felborougher;;;;;;;;;;;x
+c_fernecumbe;Fernecumbe;Fernecumbe;Fernecumbe;;Fernecumbe;;;;;;;;;x
+c_fernecumbe_adj;Fernecumbean;;fernecumber;;;;;;;;;;;x
+c_finchdean;Finchdean;Finchdean;Finchdean;;Finchdean;;;;;;;;;x
+c_finchdean_adj;Finchdeanian;;finchdeaner;;;;;;;;;;;x
+c_fishergate;Fishergate;Fishergate;Fishergate;;Fishergate;;;;;;;;;x
+c_fishergate_adj;Fishergatean;;fishergater;;;;;;;;;;;x
+c_flaxwell;Flaxwell;Flaxwell;Flaxwell;;Flaxwell;;;;;;;;;x
+c_flaxwell_adj;Flaxwellian;;flaxweller;;;;;;;;;;;x
+c_flendish;Flendish;Flendish;Flendish;;Flendish;;;;;;;;;x
+c_flendish_adj;Flendishian;;flendisher;;;;;;;;;;;x
+c_flexborough;Flexborough;Flexborough;Flexborough;;Flexborough;;;;;;;;;x
+c_flexborough_adj;Flexboroughian;;flexborougher;;;;;;;;;;;x
+c_flitt;Flitt;Flitt;Flitt;;Flitt;;;;;;;;;x
+c_flitt_adj;Flittian;;flitter;;;;;;;;;;;x
+c_folkestone;Folkestone;Folkestone;Folkestone;;Folkestone;;;;;;;;;x
+c_folkestone_adj;Folkestonean;;folkestoner;;;;;;;;;;;x
+c_fordingbridge;Fordingbridge;Fordingbridge;Fordingbridge;;Fordingbridge;;;;;;;;;x
+c_fordingbridge_adj;Fordingbridgean;;fordingbridger;;;;;;;;;;;x
+c_forehoe;Forehoe;Forehoe;Forehoe;;Forehoe;;;;;;;;;x
+c_forehoe_adj;Forehoean;;foreher;;;;;;;;;;;x
+c_foxearle;Foxearle;Foxearle;Foxearle;;Foxearle;;;;;;;;;x
+c_foxearle_adj;Foxearlean;;foxearler;;;;;;;;;;;x
+c_freebridge_lynn;Freebridge Lynn;Freebridge Lynn;Freebridge Lynn;;Freebridge Lynn;;;;;;;;;x
+c_freebridge_lynn_adj;Freebridge Lynnian;;Freebridge Lynner;;;;;;;;;;;x
+c_freebridge_marshland;Freebridge Marshland;Freebridge Marshland;Freebridge Marshland;;Freebridge Marshland;;;;;;;;;x
+c_freebridge_marshland_adj;Freebridge Marshlandian;;Freebridge Marshlander;;;;;;;;;;;x
+c_fremington;Fremington;Fremington;Fremington;;Fremington;;;;;;;;;x
+c_fremington_adj;Fremingtonian;;fremingtoner;;;;;;;;;;;x
+c_freshwell;Freshwell;Freshwell;Freshwell;;Freshwell;;;;;;;;;x
+c_freshwell_adj;Freshwellian;;freshweller;;;;;;;;;;;x
+c_frome;Frome;Frome;Frome;;Frome;;;;;;;;;x
+c_frome_adj;Fromean;;fromer;;;;;;;;;;;x
+c_frustfield;Frustfield;Frustfield;Frustfield;;Frustfield;;;;;;;;;x
+c_frustfield_adj;Frustfieldian;;frustfielder;;;;;;;;;;;x
+c_gallow;Gallow;Gallow;Gallow;;Gallow;;;;;;;;;x
+c_gallow_adj;Gallowian;;gallower;;;;;;;;;;;x
+c_ganfield;Ganfield;Ganfield;Ganfield;;Ganfield;;;;;;;;;x
+c_ganfield_adj;Ganfieldian;;ganfielder;;;;;;;;;;;x
+c_garstang;Garstang;Garstang;Garstang;;Garstang;;;;;;;;;x
+c_garstang_adj;Garstangian;;garstanger;;;;;;;;;;;x
+c_gartree;Gartree;Gartree;Gartree;;Gartree;;;;;;;;;x
+c_gartree_adj;Gartreean;;gartrer;;;;;;;;;;;x
+c_gedling;Gedling;Gedling;Gedling;;Gedling;;;;;;;;;x
+c_gedling_adj;Gedlingian;;gedlinger;;;;;;;;;;;x
+c_genaur_glyn;Genaur Glyn;Genaur Glyn;Genaur Glyn;;Genaur Glyn;;;;;;;;;x
+c_genaur_glyn_adj;Genaur Glynian;;Genaur Glyner;;;;;;;;;;;x
+c_gilling_east;Gilling East;Gilling East;Gilling East;;Gilling East;;;;;;;;;x
+c_gilling_east_adj;Gilling Eastian;;Gilling Easter;;;;;;;;;;;x
+c_gilling_west;Gilling West;Gilling West;Gilling West;;Gilling West;;;;;;;;;x
+c_gilling_west_adj;Gilling Westian;;Gilling Wester;;;;;;;;;;;x
+c_gillingham;Gillingham;Gillingham;Gillingham;;Gillingham;;;;;;;;;x
+c_gillingham_adj;Gillinghamian;;gillinghamer;;;;;;;;;;;x
+c_glaston;Glaston;Glaston;Glaston;;Glaston;;;;;;;;;x
+c_glaston_adj;Glastonian;;glastoner;;;;;;;;;;;x
+c_glendale;Glendale;Glendale;Glendale;;Glendale;;;;;;;;;x
+c_glendale_adj;Glendalean;;glendaler;;;;;;;;;;;x
+c_godalming;Godalming;Godalming;Godalming;;Godalming;;;;;;;;;x
+c_godalming_adj;Godalmingian;;godalminger;;;;;;;;;;;x
+c_godderthorne;Godderthorne;Godderthorne;Godderthorne;;Godderthorne;;;;;;;;;x
+c_godderthorne_adj;Godderthornean;;godderthorner;;;;;;;;;;;x
+c_godley;Godley;Godley;Godley;;Godley;;;;;;;;;x
+c_godley_adj;Godleian;;godleer;;;;;;;;;;;x
+c_godshill;Godshill;Godshill;Godshill;;Godshill;;;;;;;;;x
+c_godshill_adj;Godshillian;;godshiller;;;;;;;;;;;x
+c_goldspur;Goldspur;Goldspur;Goldspur;;Goldspur;;;;;;;;;x
+c_goldspur_adj;Goldspurian;;goldspurer;;;;;;;;;;;x
+c_gore;Gore;Gore;Gore;;Gore;;;;;;;;;x
+c_gore_adj;Gorean;;gorer;;;;;;;;;;;x
+c_gostrow;Gostrow;Gostrow;Gostrow;;Gostrow;;;;;;;;;x
+c_gostrow_adj;Gostrowian;;gostrower;;;;;;;;;;;x
+c_graffoe;Graffoe;Graffoe;Graffoe;;Graffoe;;;;;;;;;x
+c_graffoe_adj;Graffoean;;graffer;;;;;;;;;;;x
+c_greater_gartree;Greater Gartree;Greater Gartree;Greater Gartree;;Greater Gartree;;;;;;;;;x
+c_greater_gartree_adj;Greater Gartreean;;Greater Gartrer;;;;;;;;;;;x
+c_greater_tynedale;Greater Tynedale;Greater Tynedale;Greater Tynedale;;Greater Tynedale;;;;;;;;;x
+c_greater_tynedale_adj;Greater Tynedalean;;Greater Tynedaler;;;;;;;;;;;x
+c_greens_norton;Greens Norton;Greens Norton;Greens Norton;;Greens Norton;;;;;;;;;x
+c_greens_norton_adj;Greens Nortonian;;Greens Nortoner;;;;;;;;;;;x
+c_gresley;Gresley;Gresley;Gresley;;Gresley;;;;;;;;;x
+c_gresley_adj;Gresleian;;gresleer;;;;;;;;;;;x
+c_greston;Greston;Greston;Greston;;Greston;;;;;;;;;x
+c_greston_adj;Grestonian;;grestoner;;;;;;;;;;;x
+c_greytree;Greytree;Greytree;Greytree;;Greytree;;;;;;;;;x
+c_greytree_adj;Greytreean;;greytrer;;;;;;;;;;;x
+c_grimshoe;Grimshoe;Grimshoe;Grimshoe;;Grimshoe;;;;;;;;;x
+c_grimshoe_adj;Grimshoean;;grimsher;;;;;;;;;;;x
+c_grimsworth;Grimsworth;Grimsworth;Grimsworth;;Grimsworth;;;;;;;;;x
+c_grimsworth_adj;Grimsworthian;;grimsworther;;;;;;;;;;;x
+c_guestling;Guestling;Guestling;Guestling;;Guestling;;;;;;;;;x
+c_guestling_adj;Guestlingian;;guestlinger;;;;;;;;;;;x
+c_guilsborough;Guilsborough;Guilsborough;Guilsborough;;Guilsborough;;;;;;;;;x
+c_guilsborough_adj;Guilsboroughian;;guilsborougher;;;;;;;;;;;x
+c_guiltcross;Guiltcross;Guiltcross;Guiltcross;;Guiltcross;;;;;;;;;x
+c_guiltcross_adj;Guiltcrossian;;guiltcrosser;;;;;;;;;;;x
+c_guines;Guines;Guines;Guines;;Guines;;;;;;;;;x
+c_guines_adj;Guinesian;;guineser;;;;;;;;;;;x
+c_halberton;Halberton;Halberton;Halberton;;Halberton;;;;;;;;;x
+c_halberton_adj;Halbertonian;;halbertoner;;;;;;;;;;;x
+c_halesowen;Halesowen;Halesowen;Halesowen;;Halesowen;;;;;;;;;x
+c_halesowen_adj;Halesowenian;;halesowener;;;;;;;;;;;x
+c_halfshire;Halfshire;Halfshire;Halfshire;;Halfshire;;;;;;;;;x
+c_halfshire_adj;Halfshirean;;halfshirer;;;;;;;;;;;x
+c_halikeld;Halikeld;Halikeld;Halikeld;;Halikeld;;;;;;;;;x
+c_halikeld_adj;Halikeldian;;halikelder;;;;;;;;;;;x
+c_ham;Ham;Ham;Ham;;Ham;;;;;;;;;x
+c_ham_adj;Hamian;;hamer;;;;;;;;;;;x
+c_hambledon;Hambledon;Hambledon;Hambledon;;Hambledon;;;;;;;;;x
+c_hambledon_adj;Hambledonian;;hambledoner;;;;;;;;;;;x
+c_hamestan;Hamestan;Hamestan;Hamestan;;Hamestan;;;;;;;;;x
+c_hamestan_adj;Hamestanian;;hamestaner;;;;;;;;;;;x
+c_hamfordshoe;Hamfordshoe;Hamfordshoe;Hamfordshoe;;Hamfordshoe;;;;;;;;;x
+c_hamfordshoe_adj;Hamfordshoean;;hamfordsher;;;;;;;;;;;x
+c_hang_east;Hang East;Hang East;Hang East;;Hang East;;;;;;;;;x
+c_hang_east_adj;Hang Eastian;;Hang Easter;;;;;;;;;;;x
+c_hang_west;Hang West;Hang West;Hang West;;Hang West;;;;;;;;;x
+c_hang_west_adj;Hang Westian;;Hang Wester;;;;;;;;;;;x
+c_happing;Happing;Happing;Happing;;Happing;;;;;;;;;x
+c_happing_adj;Happingian;;happinger;;;;;;;;;;;x
+c_harlow;Harlow;Harlow;Harlow;;Harlow;;;;;;;;;x
+c_harlow_adj;Harlowian;;harlower;;;;;;;;;;;x
+c_hartcliffe;Hartcliffe;Hartcliffe;Hartcliffe;;Hartcliffe;;;;;;;;;x
+c_hartcliffe_adj;Hartcliffean;;hartcliffer;;;;;;;;;;;x
+c_hartfield;Hartfield;Hartfield;Hartfield;;Hartfield;;;;;;;;;x
+c_hartfield_adj;Hartfieldian;;hartfielder;;;;;;;;;;;x
+c_hartismere;Hartismere;Hartismere;Hartismere;;Hartismere;;;;;;;;;x
+c_hartismere_adj;Hartismerean;;hartismerer;;;;;;;;;;;x
+c_hartland;Hartland;Hartland;Hartland;;Hartland;;;;;;;;;x
+c_hartland_adj;Hartlandian;;hartlander;;;;;;;;;;;x
+c_harwich;Harwich;Harwich;Harwich;;Harwich;;;;;;;;;x
+c_harwich_adj;Harwichian;;harwicher;;;;;;;;;;;x
+c_hasler;Hasler;Hasler;Hasler;;Hasler;;;;;;;;;x
+c_hasler_adj;Haslerian;;haslerer;;;;;;;;;;;x
+c_hatfield;Hatfield;Hatfield;Hatfield;;Hatfield;;;;;;;;;x
+c_hatfield_adj;Hatfieldian;;hatfielder;;;;;;;;;;;x
+c_haverstoe;Haverstoe;Haverstoe;Haverstoe;;Haverstoe;;;;;;;;;x
+c_haverstoe_adj;Haverstoean;;haverster;;;;;;;;;;;x
+c_hawkesborough;Hawkesborough;Hawkesborough;Hawkesborough;;Hawkesborough;;;;;;;;;x
+c_hawkesborough_adj;Hawkesboroughian;;hawkesborougher;;;;;;;;;;;x
+c_hawkshead;Hawkshead;Hawkshead;Hawkshead;;Hawkshead;;;;;;;;;x
+c_hawkshead_adj;Hawksheadian;;hawksheader;;;;;;;;;;;x
+c_hayridge;Hayridge;Hayridge;Hayridge;;Hayridge;;;;;;;;;x
+c_hayridge_adj;Hayridgean;;hayridger;;;;;;;;;;;x
+c_hayton;Hayton;Hayton;Hayton;;Hayton;;;;;;;;;x
+c_hayton_adj;Haytonian;;haytoner;;;;;;;;;;;x
+c_heane;Heane;Heane;Heane;;Heane;;;;;;;;;x
+c_heane_adj;Heanean;;heaner;;;;;;;;;;;x
+c_heling;Heling;Heling;Heling;;Heling;;;;;;;;;x
+c_heling_adj;Helingian;;helinger;;;;;;;;;;;x
+c_hemyock;Hemyock;Hemyock;Hemyock;;Hemyock;;;;;;;;;x
+c_hemyock_adj;Hemyockian;;hemyocker;;;;;;;;;;;x
+c_henbury;Henbury;Henbury;Henbury;;Henbury;;;;;;;;;x
+c_henbury_adj;Henburian;;henburer;;;;;;;;;;;x
+c_henhurst;Henhurst;Henhurst;Henhurst;;Henhurst;;;;;;;;;x
+c_henhurst_adj;Henhurstian;;henhurster;;;;;;;;;;;x
+c_henley;Henley;Henley;Henley;;Henley;;;;;;;;;x
+c_henley_adj;Henleian;;henleer;;;;;;;;;;;x
+c_henstead;Henstead;Henstead;Henstead;;Henstead;;;;;;;;;x
+c_henstead_adj;Hensteadian;;hensteader;;;;;;;;;;;x
+c_hertford;Hertford;Hertford;Hertford;;Hertford;;;;;;;;;x
+c_hertford_adj;Hertfordian;;hertforder;;;;;;;;;;;x
+c_heytesbury;Heytesbury;Heytesbury;Heytesbury;;Heytesbury;;;;;;;;;x
+c_heytesbury_adj;Heytesburian;;heytesburer;;;;;;;;;;;x
+c_high_peak;High Peak;High Peak;High Peak;;High Peak;;;;;;;;;x
+c_high_peak_adj;High Peakian;;High Peaker;;;;;;;;;;;x
+c_higham_ferriers;Higham Ferriers;Higham Ferriers;Higham Ferriers;;Higham Ferriers;;;;;;;;;x
+c_higham_ferriers_adj;Higham Ferriersian;;Higham Ferrierser;;;;;;;;;;;x
+c_highworth;Highworth;Highworth;Highworth;;Highworth;;;;;;;;;x
+c_highworth_adj;Highworthian;;highworther;;;;;;;;;;;x
+c_hill;Hill;Hill;Hill;;Hill;;;;;;;;;x
+c_hill_adj;Hillian;;hiller;;;;;;;;;;;x
+c_hinckford;Hinckford;Hinckford;Hinckford;;Hinckford;;;;;;;;;x
+c_hinckford_adj;Hinckfordian;;hinckforder;;;;;;;;;;;x
+c_hitchin;Hitchin;Hitchin;Hitchin;;Hitchin;;;;;;;;;x
+c_hitchin_adj;Hitchinian;;hitchiner;;;;;;;;;;;x
+c_hodnet;Hodnet;Hodnet;Hodnet;;Hodnet;;;;;;;;;x
+c_hodnet_adj;Hodnetian;;hodneter;;;;;;;;;;;x
+c_holdsett;Holdsett;Holdsett;Holdsett;;Holdsett;;;;;;;;;x
+c_holdsett_adj;Holdsettian;;holdsetter;;;;;;;;;;;x
+c_holme;Holme;Holme;Holme;;Holme;;;;;;;;;x
+c_holme_adj;Holmean;;holmer;;;;;;;;;;;x
+c_holmstrow;Holmstrow;Holmstrow;Holmstrow;;Holmstrow;;;;;;;;;x
+c_holmstrow_adj;Holmstrowian;;holmstrower;;;;;;;;;;;x
+c_holt;Holt;Holt;Holt;;Holt;;;;;;;;;x
+c_holt_adj;Holtian;;holter;;;;;;;;;;;x
+c_hoo;Hoo;Hoo;Hoo;;Hoo;;;;;;;;;x
+c_hoo_adj;Hian;;her;;;;;;;;;;;x
+c_horethorne;Horethorne;Horethorne;Horethorne;;Horethorne;;;;;;;;;x
+c_horethorne_adj;Horethornean;;horethorner;;;;;;;;;;;x
+c_hormer;Hormer;Hormer;Hormer;;Hormer;;;;;;;;;x
+c_hormer_adj;Hormerian;;hormerer;;;;;;;;;;;x
+c_horncastle;Horncastle;Horncastle;Horncastle;;Horncastle;;;;;;;;;x
+c_horncastle_adj;Horncastlean;;horncastler;;;;;;;;;;;x
+c_horsham;Horsham;Horsham;Horsham;;Horsham;;;;;;;;;x
+c_horsham_adj;Horshamian;;horshamer;;;;;;;;;;;x
+c_houndsborough;Houndsborough;Houndsborough;Houndsborough;;Houndsborough;;;;;;;;;x
+c_houndsborough_adj;Houndsboroughian;;houndsborougher;;;;;;;;;;;x
+c_hounslow;Hounslow;Hounslow;Hounslow;;Hounslow;;;;;;;;;x
+c_hounslow_adj;Hounslowian;;hounslower;;;;;;;;;;;x
+c_howdenshire;Howdenshire;Howdenshire;Howdenshire;;Howdenshire;;;;;;;;;x
+c_howdenshire_adj;Howdenshirean;;howdenshirer;;;;;;;;;;;x
+c_hoxne;Hoxne;Hoxne;Hoxne;;Hoxne;;;;;;;;;x
+c_hoxne_adj;Hoxnean;;hoxner;;;;;;;;;;;x
+c_humbleyard;Humbleyard;Humbleyard;Humbleyard;;Humbleyard;;;;;;;;;x
+c_humbleyard_adj;Humbleyardian;;humbleyarder;;;;;;;;;;;x
+c_hundredsbarrow;Hundredsbarrow;Hundredsbarrow;Hundredsbarrow;;Hundredsbarrow;;;;;;;;;x
+c_hundredsbarrow_adj;Hundredsbarrowian;;hundredsbarrower;;;;;;;;;;;x
+c_hunsley;Hunsley;Hunsley;Hunsley;;Hunsley;;;;;;;;;x
+c_hunsley_adj;Hunsleian;;hunsleer;;;;;;;;;;;x
+c_huntingdon;Huntingdon;Huntingdon;Huntingdon;;Huntingdon;;;;;;;;;x
+c_huntingdon_adj;Huntingdonian;;huntingdoner;;;;;;;;;;;x
+c_huntspill;Huntspill;Huntspill;Huntspill;;Huntspill;;;;;;;;;x
+c_huntspill_adj;Huntspillian;;huntspiller;;;;;;;;;;;x
+c_hurstingstone;Hurstingstone;Hurstingstone;Hurstingstone;;Hurstingstone;;;;;;;;;x
+c_hurstingstone_adj;Hurstingstonean;;hurstingstoner;;;;;;;;;;;x
+c_huxloe;Huxloe;Huxloe;Huxloe;;Huxloe;;;;;;;;;x
+c_huxloe_adj;Huxloean;;huxler;;;;;;;;;;;x
+c_is_cennen;Is Cennen;Is Cennen;Is Cennen;;Is Cennen;;;;;;;;;x
+c_is_cennen_adj;Is Cennenian;;Is Cennener;;;;;;;;;;;x
+c_is_gwyrfai;Is Gwyrfai;Is Gwyrfai;Is Gwyrfai;;Is Gwyrfai;;;;;;;;;x
+c_is_gwyrfai_adj;Is Gwyrfian;;Is Gwyrfer;;;;;;;;;;;x
+c_isaf;Isaf;Isaf;Isaf;;Isaf;;;;;;;;;x
+c_isaf_adj;Isafian;;isafer;;;;;;;;;;;x
+c_isaled;Isaled;Isaled;Isaled;;Isaled;;;;;;;;;x
+c_isaled_adj;Isaledian;;isaleder;;;;;;;;;;;x
+c_isdulas;Isdulas;Isdulas;Isdulas;;Isdulas;;;;;;;;;x
+c_isdulas_adj;Isdulasian;;isdulaser;;;;;;;;;;;x
+c_ixhill;Ixhill;Ixhill;Ixhill;;Ixhill;;;;;;;;;x
+c_ixhill_adj;Ixhillian;;ixhiller;;;;;;;;;;;x
+c_kendal;Kendal;Kendal;Kendal;;Kendal;;;;;;;;;x
+c_kendal_adj;Kendalian;;kendaler;;;;;;;;;;;x
+c_kendal_lonsdale;Kendal Lonsdale;Kendal Lonsdale;Kendal Lonsdale;;Kendal Lonsdale;;;;;;;;;x
+c_kendal_lonsdale_adj;Kendal Lonsdalean;;Kendal Lonsdaler;;;;;;;;;;;x
+c_kenilworth;Kenilworth;Kenilworth;Kenilworth;;Kenilworth;;;;;;;;;x
+c_kenilworth_adj;Kenilworthian;;kenilworther;;;;;;;;;;;x
+c_kerrier;Kerrier;Kerrier;Kerrier;;Kerrier;;;;;;;;;x
+c_kerrier_adj;Kerrierian;;kerrierer;;;;;;;;;;;x
+c_keynsham;Keynsham;Keynsham;Keynsham;;Keynsham;;;;;;;;;x
+c_keynsham_adj;Keynshamian;;keynshamer;;;;;;;;;;;x
+c_kibbor;Kibbor;Kibbor;Kibbor;;Kibbor;;;;;;;;;x
+c_kibbor_adj;Kibborian;;kibborer;;;;;;;;;;;x
+c_kilmersdon;Kilmersdon;Kilmersdon;Kilmersdon;;Kilmersdon;;;;;;;;;x
+c_kilmersdon_adj;Kilmersdonian;;kilmersdoner;;;;;;;;;;;x
+c_kineton;Kineton;Kineton;Kineton;;Kineton;;;;;;;;;x
+c_kineton_adj;Kinetonian;;kinetoner;;;;;;;;;;;x
+c_kinghamford;Kinghamford;Kinghamford;Kinghamford;;Kinghamford;;;;;;;;;x
+c_kinghamford_adj;Kinghamfordian;;kinghamforder;;;;;;;;;;;x
+c_kings_barton;Kings Barton;Kings Barton;Kings Barton;;Kings Barton;;;;;;;;;x
+c_kings_barton_adj;Kings Bartonian;;Kings Bartoner;;;;;;;;;;;x
+c_kings_somborne;Kings Somborne;Kings Somborne;Kings Somborne;;Kings Somborne;;;;;;;;;x
+c_kings_somborne_adj;Kings Sombornean;;Kings Somborner;;;;;;;;;;;x
+c_kings_sutton;Kings Sutton;Kings Sutton;Kings Sutton;;Kings Sutton;;;;;;;;;x
+c_kings_sutton_adj;Kings Suttonian;;Kings Suttoner;;;;;;;;;;;x
+c_kingsbridge;Kingsbridge;Kingsbridge;Kingsbridge;;Kingsbridge;;;;;;;;;x
+c_kingsbridge_adj;Kingsbridgean;;kingsbridger;;;;;;;;;;;x
+c_kingsbury;Kingsbury;Kingsbury;Kingsbury;;Kingsbury;;;;;;;;;x
+c_kingsbury_adj;Kingsburian;;kingsburer;;;;;;;;;;;x
+c_kingsclere;Kingsclere;Kingsclere;Kingsclere;;Kingsclere;;;;;;;;;x
+c_kingsclere_adj;Kingsclerean;;kingsclerer;;;;;;;;;;;x
+c_kingston;Kingston;Kingston;Kingston;;Kingston;;;;;;;;;x
+c_kingston_adj;Kingstonian;;kingstoner;;;;;;;;;;;x
+c_kintbury_eagle;Kintbury Eagle;Kintbury Eagle;Kintbury Eagle;;Kintbury Eagle;;;;;;;;;x
+c_kintbury_eagle_adj;Kintbury Eaglean;;Kintbury Eagler;;;;;;;;;;;x
+c_kinwardstone;Kinwardstone;Kinwardstone;Kinwardstone;;Kinwardstone;;;;;;;;;x
+c_kinwardstone_adj;Kinwardstonean;;kinwardstoner;;;;;;;;;;;x
+c_kirkby;Kirkby;Kirkby;Kirkby;;Kirkby;;;;;;;;;x
+c_kirkby_adj;Kirkbian;;kirkber;;;;;;;;;;;x
+c_kirkby_ireleth;Kirkby Ireleth;Kirkby Ireleth;Kirkby Ireleth;;Kirkby Ireleth;;;;;;;;;x
+c_kirkby_ireleth_adj;Kirkby Irelethian;;Kirkby Irelether;;;;;;;;;;;x
+c_kirkham;Kirkham;Kirkham;Kirkham;;Kirkham;;;;;;;;;x
+c_kirkham_adj;Kirkhamian;;kirkhamer;;;;;;;;;;;x
+c_kirtlington;Kirtlington;Kirtlington;Kirtlington;;Kirtlington;;;;;;;;;x
+c_kirtlington_adj;Kirtlingtonian;;kirtlingtoner;;;;;;;;;;;x
+c_kirton;Kirton;Kirton;Kirton;;Kirton;;;;;;;;;x
+c_kirton_adj;Kirtonian;;kirtoner;;;;;;;;;;;x
+c_knighton;Knighton;Knighton;Knighton;;Knighton;;;;;;;;;x
+c_knighton_adj;Knightonian;;knightoner;;;;;;;;;;;x
+c_knowlton;Knowlton;Knowlton;Knowlton;;Knowlton;;;;;;;;;x
+c_knowlton_adj;Knowltonian;;knowltoner;;;;;;;;;;;x
+c_lackford;Lackford;Lackford;Lackford;;Lackford;;;;;;;;;x
+c_lackford_adj;Lackfordian;;lackforder;;;;;;;;;;;x
+c_lambourn;Lambourn;Lambourn;Lambourn;;Lambourn;;;;;;;;;x
+c_lambourn_adj;Lambournian;;lambourner;;;;;;;;;;;x
+c_lamua;Lamua;Lamua;Lamua;;Lamua;;;;;;;;;x
+c_lamua_adj;Lamuan;;lamer;;;;;;;;;;;x
+c_lancaster;Lancaster;Lancaster;Lancaster;;Lancaster;;;;;;;;;x
+c_lancaster_adj;Lancasterian;;lancasterer;;;;;;;;;;;x
+c_langoe;Langoe;Langoe;Langoe;;Langoe;;;;;;;;;x
+c_langoe_adj;Langoean;;langer;;;;;;;;;;;x
+c_langtree;Langtree;Langtree;Langtree;;Langtree;;;;;;;;;x
+c_langtree_adj;Langtreean;;langtrer;;;;;;;;;;;x
+c_larkfield;Larkfield;Larkfield;Larkfield;;Larkfield;;;;;;;;;x
+c_larkfield_adj;Larkfieldian;;larkfielder;;;;;;;;;;;x
+c_launditch;Launditch;Launditch;Launditch;;Launditch;;;;;;;;;x
+c_launditch_adj;Launditchian;;launditcher;;;;;;;;;;;x
+c_lawress;Lawress;Lawress;Lawress;;Lawress;;;;;;;;;x
+c_lawress_adj;Lawressian;;lawresser;;;;;;;;;;;x
+c_leath;Leath;Leath;Leath;;Leath;;;;;;;;;x
+c_leath_adj;Leathian;;leather;;;;;;;;;;;x
+c_leeds;Leeds;Leeds;Leeds;;Leeds;;;;;;;;;x
+c_leeds_adj;Leedsian;;leedser;;;;;;;;;;;x
+c_leicester;Leicester;Leicester;Leicester;;Leicester;;;;;;;;;x
+c_leicester_adj;Leicesterian;;leicesterer;;;;;;;;;;;x
+c_leightonstone;Leightonstone;Leightonstone;Leightonstone;;Leightonstone;;;;;;;;;x
+c_leightonstone_adj;Leightonstonean;;leightonstoner;;;;;;;;;;;x
+c_leintwardine;Leintwardine;Leintwardine;Leintwardine;;Leintwardine;;;;;;;;;x
+c_leintwardine_adj;Leintwardinean;;leintwardiner;;;;;;;;;;;x
+c_lesnewth;Lesnewth;Lesnewth;Lesnewth;;Lesnewth;;;;;;;;;x
+c_lesnewth_adj;Lesnewthian;;lesnewther;;;;;;;;;;;x
+c_lesser_gartree;Lesser Gartree;Lesser Gartree;Lesser Gartree;;Lesser Gartree;;;;;;;;;x
+c_lesser_gartree_adj;Lesser Gartreean;;Lesser Gartrer;;;;;;;;;;;x
+c_lewknor;Lewknor;Lewknor;Lewknor;;Lewknor;;;;;;;;;x
+c_lewknor_adj;Lewknorian;;lewknorer;;;;;;;;;;;x
+c_lexden;Lexden;Lexden;Lexden;;Lexden;;;;;;;;;x
+c_lexden_adj;Lexdenian;;lexdener;;;;;;;;;;;x
+c_leyland;Leyland;Leyland;Leyland;;Leyland;;;;;;;;;x
+c_leyland_adj;Leylandian;;leylander;;;;;;;;;;;x
+c_lifton;Lifton;Lifton;Lifton;;Lifton;;;;;;;;;x
+c_lifton_adj;Liftonian;;liftoner;;;;;;;;;;;x
+c_litchurch;Litchurch;Litchurch;Litchurch;;Litchurch;;;;;;;;;x
+c_litchurch_adj;Litchurchian;;litchurcher;;;;;;;;;;;x
+c_little_and_lesnes;Little and Lesnes;Little and Lesnes;Little and Lesnes;;Little and Lesnes;;;;;;;;;x
+c_little_and_lesnes_adj;Littlean;;Little and Lesneser;;;;;;;;;;;x
+c_littlefield;Littlefield;Littlefield;Littlefield;;Littlefield;;;;;;;;;x
+c_littlefield_adj;Littlefieldian;;littlefielder;;;;;;;;;;;x
+c_llanfyllin;Llanfyllin;Llanfyllin;Llanfyllin;;Llanfyllin;;;;;;;;;x
+c_llanfyllin_adj;Llanfyllinian;;llanfylliner;;;;;;;;;;;x
+c_llangyfelach;Llangyfelach;Llangyfelach;Llangyfelach;;Llangyfelach;;;;;;;;;x
+c_llangyfelach_adj;Llangyfelachian;;llangyfelacher;;;;;;;;;;;x
+c_llanidloes;Llanidloes;Llanidloes;Llanidloes;;Llanidloes;;;;;;;;;x
+c_llanidloes_adj;Llanidloesian;;llanidloeser;;;;;;;;;;;x
+c_llar;Llar;Llar;Llar;;Llar;;;;;;;;;x
+c_llar_adj;Llarian;;llarer;;;;;;;;;;;x
+c_llifon;Llifon;Llifon;Llifon;;Llifon;;;;;;;;;x
+c_llifon_adj;Llifonian;;llifoner;;;;;;;;;;;x
+c_loddon;Loddon;Loddon;Loddon;;Loddon;;;;;;;;;x
+c_loddon_adj;Loddonian;;loddoner;;;;;;;;;;;x
+c_loes;Loes;Loes;Loes;;Loes;;;;;;;;;x
+c_loes_adj;Loesian;;loeser;;;;;;;;;;;x
+c_longbridge;Longbridge;Longbridge;Longbridge;;Longbridge;;;;;;;;;x
+c_longbridge_adj;Longbridgean;;longbridger;;;;;;;;;;;x
+c_longstow;Longstow;Longstow;Longstow;;Longstow;;;;;;;;;x
+c_longstow_adj;Longstowian;;longstower;;;;;;;;;;;x
+c_longtree;Longtree;Longtree;Longtree;;Longtree;;;;;;;;;x
+c_longtree_adj;Longtreean;;longtrer;;;;;;;;;;;x
+c_loningborough;Loningborough;Loningborough;Loningborough;;Loningborough;;;;;;;;;x
+c_loningborough_adj;Loningboroughian;;loningborougher;;;;;;;;;;;x
+c_lonsdale;Lonsdale;Lonsdale;Lonsdale;;Lonsdale;;;;;;;;;x
+c_lonsdale_adj;Lonsdalean;;lonsdaler;;;;;;;;;;;x
+c_loosebarrow;Loosebarrow;Loosebarrow;Loosebarrow;;Loosebarrow;;;;;;;;;x
+c_loosebarrow_adj;Loosebarrowian;;loosebarrower;;;;;;;;;;;x
+c_louthesk;Louthesk;Louthesk;Louthesk;;Louthesk;;;;;;;;;x
+c_louthesk_adj;Loutheskian;;louthesker;;;;;;;;;;;x
+c_loveden;Loveden;Loveden;Loveden;;Loveden;;;;;;;;;x
+c_loveden_adj;Lovedenian;;lovedener;;;;;;;;;;;x
+c_lower_berkeley;Lower Berkeley;Lower Berkeley;Lower Berkeley;;Lower Berkeley;;;;;;;;;x
+c_lower_berkeley_adj;Lower Berkeleian;;Lower Berkeleer;;;;;;;;;;;x
+c_lower_claro;Lower Claro;Lower Claro;Lower Claro;;Lower Claro;;;;;;;;;x
+c_lower_claro_adj;Lower Clarian;;Lower Clarer;;;;;;;;;;;x
+c_lower_dudstone;Lower Dudstone;Lower Dudstone;Lower Dudstone;;Lower Dudstone;;;;;;;;;x
+c_lower_dudstone_adj;Lower Dudstonean;;Lower Dudstoner;;;;;;;;;;;x
+c_lower_framland;Lower Framland;Lower Framland;Lower Framland;;Lower Framland;;;;;;;;;x
+c_lower_framland_adj;Lower Framlandian;;Lower Framlander;;;;;;;;;;;x
+c_lower_grumbalds_ash;Lower Grumbalds Ash;Lower Grumbalds Ash;Lower Grumbalds Ash;;Lower Grumbalds Ash;;;;;;;;;x
+c_lower_grumbalds_ash_adj;Lower Grumbalds Ashian;;Lower Grumbalds Asher;;;;;;;;;;;x
+c_lower_holderness;Lower Holderness;Lower Holderness;Lower Holderness;;Lower Holderness;;;;;;;;;x
+c_lower_holderness_adj;Lower Holdernessian;;Lower Holdernesser;;;;;;;;;;;x
+c_lower_kiftsgate;Lower Kiftsgate;Lower Kiftsgate;Lower Kiftsgate;;Lower Kiftsgate;;;;;;;;;x
+c_lower_kiftsgate_adj;Lower Kiftsgatean;;Lower Kiftsgater;;;;;;;;;;;x
+c_lower_langley;Lower Langley;Lower Langley;Lower Langley;;Lower Langley;;;;;;;;;x
+c_lower_langley_adj;Lower Langleian;;Lower Langleer;;;;;;;;;;;x
+c_lower_slaughter;Lower Slaughter;Lower Slaughter;Lower Slaughter;;Lower Slaughter;;;;;;;;;x
+c_lower_slaughter_adj;Lower Slaughterian;;Lower Slaughterer;;;;;;;;;;;x
+c_lower_tewkesbury;Lower Tewkesbury;Lower Tewkesbury;Lower Tewkesbury;;Lower Tewkesbury;;;;;;;;;x
+c_lower_tewkesbury_adj;Lower Tewkesburian;;Lower Tewkesburer;;;;;;;;;;;x
+c_lower_thornbury;Lower Thornbury;Lower Thornbury;Lower Thornbury;;Lower Thornbury;;;;;;;;;x
+c_lower_thornbury_adj;Lower Thornburian;;Lower Thornburer;;;;;;;;;;;x
+c_lower_whitstone;Lower Whitstone;Lower Whitstone;Lower Whitstone;;Lower Whitstone;;;;;;;;;x
+c_lower_whitstone_adj;Lower Whitstonean;;Lower Whitstoner;;;;;;;;;;;x
+c_lowy_of_tonbridge;Lowy of Tonbridge;Lowy of Tonbridge;Lowy of Tonbridge;;Lowy of Tonbridge;;;;;;;;;x
+c_lowy_of_tonbridge_adj;Lowy of Tonbridgean;;Lowy of Tonbridger;;;;;;;;;;;x
+c_loxfield_camden;Loxfield Camden;Loxfield Camden;Loxfield Camden;;Loxfield Camden;;;;;;;;;x
+c_loxfield_camden_adj;Loxfield Camdenian;;Loxfield Camdener;;;;;;;;;;;x
+c_loxfield_dorset;Loxfield Dorset;Loxfield Dorset;Loxfield Dorset;;Loxfield Dorset;;;;;;;;;x
+c_loxfield_dorset_adj;Loxfield Dorsetian;;Loxfield Dorseter;;;;;;;;;;;x
+c_ludborough;Ludborough;Ludborough;Ludborough;;Ludborough;;;;;;;;;x
+c_ludborough_adj;Ludboroughian;;ludborougher;;;;;;;;;;;x
+c_lytham;Lytham;Lytham;Lytham;;Lytham;;;;;;;;;x
+c_lytham_adj;Lythamian;;lythamer;;;;;;;;;;;x
+c_machynlleth;Machynlleth;Machynlleth;Machynlleth;;Machynlleth;;;;;;;;;x
+c_machynlleth_adj;Machynllethian;;machynllether;;;;;;;;;;;x
+c_maidstone;Maidstone;Maidstone;Maidstone;;Maidstone;;;;;;;;;x
+c_maidstone_adj;Maidstonean;;maidstoner;;;;;;;;;;;x
+c_maldon;Maldon;Maldon;Maldon;;Maldon;;;;;;;;;x
+c_maldon_adj;Maldonian;;maldoner;;;;;;;;;;;x
+c_malltreath;Malltreath;Malltreath;Malltreath;;Malltreath;;;;;;;;;x
+c_malltreath_adj;Malltreathian;;malltreather;;;;;;;;;;;x
+c_malmesbury;Malmesbury;Malmesbury;Malmesbury;;Malmesbury;;;;;;;;;x
+c_malmesbury_adj;Malmesburian;;malmesburer;;;;;;;;;;;x
+c_malvern;Malvern;Malvern;Malvern;;Malvern;;;;;;;;;x
+c_malvern_adj;Malvernian;;malverner;;;;;;;;;;;x
+c_manhood;Manhood;Manhood;Manhood;;Manhood;;;;;;;;;x
+c_manhood_adj;Manhoodian;;manhooder;;;;;;;;;;;x
+c_manley;Manley;Manley;Manley;;Manley;;;;;;;;;x
+c_manley_adj;Manleian;;manleer;;;;;;;;;;;x
+c_mansbridge;Mansbridge;Mansbridge;Mansbridge;;Mansbridge;;;;;;;;;x
+c_mansbridge_adj;Mansbridgean;;mansbridger;;;;;;;;;;;x
+c_manshead;Manshead;Manshead;Manshead;;Manshead;;;;;;;;;x
+c_manshead_adj;Mansheadian;;mansheader;;;;;;;;;;;x
+c_marden;Marden;Marden;Marden;;Marden;;;;;;;;;x
+c_marden_adj;Mardenian;;mardener;;;;;;;;;;;x
+c_martinsley;Martinsley;Martinsley;Martinsley;;Martinsley;;;;;;;;;x
+c_martinsley_adj;Martinsleian;;martinsleer;;;;;;;;;;;x
+c_martock;Martock;Martock;Martock;;Martock;;;;;;;;;x
+c_martock_adj;Martockian;;martocker;;;;;;;;;;;x
+c_mathrafal;Mathrafal;Mathrafal;Mathrafal;;Mathrafal;;;;;;;;;x
+c_mathrafal_adj;Mathrafalian;;mathrafaler;;;;;;;;;;;x
+c_meanstoke;Meanstoke;Meanstoke;Meanstoke;;Meanstoke;;;;;;;;;x
+c_meanstoke_adj;Meanstokean;;meanstoker;;;;;;;;;;;x
+c_menai;Menai;Menai;Menai;;Menai;;;;;;;;;x
+c_menai_adj;Menian;;mener;;;;;;;;;;;x
+c_mere;Mere;Mere;Mere;;Mere;;;;;;;;;x
+c_mere_adj;Merean;;merer;;;;;;;;;;;x
+c_merset;Merset;Merset;Merset;;Merset;;;;;;;;;x
+c_merset_adj;Mersetian;;merseter;;;;;;;;;;;x
+c_merthyr;Merthyr;Merthyr;Merthyr;;Merthyr;;;;;;;;;x
+c_merthyr_adj;Merthyrian;;merthyrer;;;;;;;;;;;x
+c_micheldever;Micheldever;Micheldever;Micheldever;;Micheldever;;;;;;;;;x
+c_micheldever_adj;Micheldeverian;;micheldeverer;;;;;;;;;;;x
+c_middle_holderness;Middle Holderness;Middle Holderness;Middle Holderness;;Middle Holderness;;;;;;;;;x
+c_middle_holderness_adj;Middle Holdernessian;;Middle Holdernesser;;;;;;;;;;;x
+c_middleton;Middleton;Middleton;Middleton;;Middleton;;;;;;;;;x
+c_middleton_adj;Middletonian;;middletoner;;;;;;;;;;;x
+c_middlewich;Middlewich;Middlewich;Middlewich;;Middlewich;;;;;;;;;x
+c_middlewich_adj;Middlewichian;;middlewicher;;;;;;;;;;;x
+c_milton;Milton;Milton;Milton;;Milton;;;;;;;;;x
+c_milton_adj;Miltonian;;miltoner;;;;;;;;;;;x
+c_milverton;Milverton;Milverton;Milverton;;Milverton;;;;;;;;;x
+c_milverton_adj;Milvertonian;;milvertoner;;;;;;;;;;;x
+c_miskin;Miskin;Miskin;Miskin;;Miskin;;;;;;;;;x
+c_miskin_adj;Miskinian;;miskiner;;;;;;;;;;;x
+c_mitford;Mitford;Mitford;Mitford;;Mitford;;;;;;;;;x
+c_mitford_adj;Mitfordian;;mitforder;;;;;;;;;;;x
+c_moddyn;Moddyn;Moddyn;Moddyn;;Moddyn;;;;;;;;;x
+c_moddyn_adj;Moddynian;;moddyner;;;;;;;;;;;x
+c_mold;Mold;Mold;Mold;;Mold;;;;;;;;;x
+c_mold_adj;Moldian;;molder;;;;;;;;;;;x
+c_monkton;Monkton;Monkton;Monkton;;Monkton;;;;;;;;;x
+c_monkton_adj;Monktonian;;monktoner;;;;;;;;;;;x
+c_montgomery;Montgomery;Montgomery;Montgomery;;Montgomery;;;;;;;;;x
+c_montgomery_adj;Montgomerian;;montgomerer;;;;;;;;;;;x
+c_moreton;Moreton;Moreton;Moreton;;Moreton;;;;;;;;;x
+c_moreton_adj;Moretonian;;moretoner;;;;;;;;;;;x
+c_morleston;Morleston;Morleston;Morleston;;Morleston;;;;;;;;;x
+c_morleston_adj;Morlestonian;;morlestoner;;;;;;;;;;;x
+c_morley;Morley;Morley;Morley;;Morley;;;;;;;;;x
+c_morley_adj;Morleian;;morleer;;;;;;;;;;;x
+c_morpeth;Morpeth;Morpeth;Morpeth;;Morpeth;;;;;;;;;x
+c_morpeth_adj;Morpethian;;morpether;;;;;;;;;;;x
+c_moulsoe;Moulsoe;Moulsoe;Moulsoe;;Moulsoe;;;;;;;;;x
+c_moulsoe_adj;Moulsoean;;moulser;;;;;;;;;;;x
+c_mursley;Mursley;Mursley;Mursley;;Mursley;;;;;;;;;x
+c_mursley_adj;Mursleian;;mursleer;;;;;;;;;;;x
+c_mutford_lothingland;Mutford Lothingland;Mutford Lothingland;Mutford Lothingland;;Mutford Lothingland;;;;;;;;;x
+c_mutford_lothingland_adj;Mutford Lothinglandian;;Mutford Lothinglander;;;;;;;;;;;x
+c_nanconwy;Nanconwy;Nanconwy;Nanconwy;;Nanconwy;;;;;;;;;x
+c_nanconwy_adj;Nanconwian;;nanconwer;;;;;;;;;;;x
+c_narbeth;Narbeth;Narbeth;Narbeth;;Narbeth;;;;;;;;;x
+c_narbeth_adj;Narbethian;;narbether;;;;;;;;;;;x
+c_navisford;Navisford;Navisford;Navisford;;Navisford;;;;;;;;;x
+c_navisford_adj;Navisfordian;;navisforder;;;;;;;;;;;x
+c_neath;Neath;Neath;Neath;;Neath;;;;;;;;;x
+c_neath_adj;Neathian;;neather;;;;;;;;;;;x
+c_ness;Ness;Ness;Ness;;Ness;;;;;;;;;x
+c_ness_adj;Nessian;;nesser;;;;;;;;;;;x
+c_netherfield;Netherfield;Netherfield;Netherfield;;Netherfield;;;;;;;;;x
+c_netherfield_adj;Netherfieldian;;netherfielder;;;;;;;;;;;x
+c_new_forest;New Forest;New Forest;New Forest;;New Forest;;;;;;;;;x
+c_new_forest_adj;New Forestian;;New Forester;;;;;;;;;;;x
+c_newcastle;Newcastle;Newcastle;Newcastle;;Newcastle;;;;;;;;;x
+c_newcastle_adj;Newcastlean;;newcastler;;;;;;;;;;;x
+c_newchurch;Newchurch;Newchurch;Newchurch;;Newchurch;;;;;;;;;x
+c_newchurch_adj;Newchurchian;;newchurcher;;;;;;;;;;;x
+c_newton;Newton;Newton;Newton;;Newton;;;;;;;;;x
+c_newton_adj;Newtonian;;newtoner;;;;;;;;;;;x
+c_ninfield;Ninfield;Ninfield;Ninfield;;Ninfield;;;;;;;;;x
+c_ninfield_adj;Ninfieldian;;ninfielder;;;;;;;;;;;x
+c_nobottle_grove;Nobottle Grove;Nobottle Grove;Nobottle Grove;;Nobottle Grove;;;;;;;;;x
+c_nobottle_grove_adj;Nobottle Grovean;;Nobottle Grover;;;;;;;;;;;x
+c_norman_cross;Norman Cross;Norman Cross;Norman Cross;;Norman Cross;;;;;;;;;x
+c_norman_cross_adj;Norman Crossian;;Norman Crosser;;;;;;;;;;;x
+c_north_appletree;North Appletree;North Appletree;North Appletree;;North Appletree;;;;;;;;;x
+c_north_appletree_adj;North Appletreean;;North Appletrer;;;;;;;;;;;x
+c_north_broxtowe;North Broxtowe;North Broxtowe;North Broxtowe;;North Broxtowe;;;;;;;;;x
+c_north_broxtowe_adj;North Broxtowean;;North Broxtower;;;;;;;;;;;x
+c_north_clay;North Clay;North Clay;North Clay;;North Clay;;;;;;;;;x
+c_north_clay_adj;North Claian;;North Claer;;;;;;;;;;;x
+c_north_curry;North Curry;North Curry;North Curry;;North Curry;;;;;;;;;x
+c_north_curry_adj;North Currian;;North Currer;;;;;;;;;;;x
+c_north_damerham;North Damerham;North Damerham;North Damerham;;North Damerham;;;;;;;;;x
+c_north_damerham_adj;North Damerhamian;;North Damerhamer;;;;;;;;;;;x
+c_north_erpingham;North Erpingham;North Erpingham;North Erpingham;;North Erpingham;;;;;;;;;x
+c_north_erpingham_adj;North Erpinghamian;;North Erpinghamer;;;;;;;;;;;x
+c_north_greenhoe;North Greenhoe;North Greenhoe;North Greenhoe;;North Greenhoe;;;;;;;;;x
+c_north_greenhoe_adj;North Greenhoean;;North Greenher;;;;;;;;;;;x
+c_north_guthlaxton;North Guthlaxton;North Guthlaxton;North Guthlaxton;;North Guthlaxton;;;;;;;;;x
+c_north_guthlaxton_adj;North Guthlaxtonian;;North Guthlaxtoner;;;;;;;;;;;x
+c_north_maylor;North Maylor;North Maylor;North Maylor;;North Maylor;;;;;;;;;x
+c_north_maylor_adj;North Maylorian;;North Maylorer;;;;;;;;;;;x
+c_north_newark;North Newark;North Newark;North Newark;;North Newark;;;;;;;;;x
+c_north_newark_adj;North Newarkian;;North Newarker;;;;;;;;;;;x
+c_north_petherton;North Petherton;North Petherton;North Petherton;;North Petherton;;;;;;;;;x
+c_north_petherton_adj;North Pethertonian;;North Pethertoner;;;;;;;;;;;x
+c_north_rushcliffe;North Rushcliffe;North Rushcliffe;North Rushcliffe;;North Rushcliffe;;;;;;;;;x
+c_north_rushcliffe_adj;North Rushcliffean;;North Rushcliffer;;;;;;;;;;;x
+c_north_sparkenhoe;North Sparkenhoe;North Sparkenhoe;North Sparkenhoe;;North Sparkenhoe;;;;;;;;;x
+c_north_sparkenhoe_adj;North Sparkenhoean;;North Sparkenher;;;;;;;;;;;x
+c_north_tawton;North Tawton;North Tawton;North Tawton;;North Tawton;;;;;;;;;x
+c_north_tawton_adj;North Tawtonian;;North Tawtoner;;;;;;;;;;;x
+c_north_thurgarton;North Thurgarton;North Thurgarton;North Thurgarton;;North Thurgarton;;;;;;;;;x
+c_north_thurgarton_adj;North Thurgartonian;;North Thurgartoner;;;;;;;;;;;x
+c_north_tynedale;North Tynedale;North Tynedale;North Tynedale;;North Tynedale;;;;;;;;;x
+c_north_tynedale_adj;North Tynedalean;;North Tynedaler;;;;;;;;;;;x
+c_north_witchford;North Witchford;North Witchford;North Witchford;;North Witchford;;;;;;;;;x
+c_north_witchford_adj;North Witchfordian;;North Witchforder;;;;;;;;;;;x
+c_north_wootton;North Wootton;North Wootton;North Wootton;;North Wootton;;;;;;;;;x
+c_north_wootton_adj;North Woottonian;;North Woottoner;;;;;;;;;;;x
+c_northstow;Northstow;Northstow;Northstow;;Northstow;;;;;;;;;x
+c_northstow_adj;Northstowian;;northstower;;;;;;;;;;;x
+c_norton_ferris;Norton Ferris;Norton Ferris;Norton Ferris;;Norton Ferris;;;;;;;;;x
+c_norton_ferris_adj;Norton Ferrisian;;Norton Ferriser;;;;;;;;;;;x
+c_nottingham;Nottingham;Nottingham;Nottingham;;Nottingham;;;;;;;;;x
+c_nottingham_adj;Nottinghamian;;nottinghamer;;;;;;;;;;;x
+c_oakham;Oakham;Oakham;Oakham;;Oakham;;;;;;;;;x
+c_oakham_adj;Oakhamian;;oakhamer;;;;;;;;;;;x
+c_ock;Ock;Ock;Ock;;Ock;;;;;;;;;x
+c_ock_adj;Ockian;;ocker;;;;;;;;;;;x
+c_odiham;Odiham;Odiham;Odiham;;Odiham;;;;;;;;;x
+c_odiham_adj;Odihamian;;odihamer;;;;;;;;;;;x
+c_odsey;Odsey;Odsey;Odsey;;Odsey;;;;;;;;;x
+c_odsey_adj;Odseian;;odseer;;;;;;;;;;;x
+c_offlow;Offlow;Offlow;Offlow;;Offlow;;;;;;;;;x
+c_offlow_adj;Offlowian;;offlower;;;;;;;;;;;x
+c_ogmore;Ogmore;Ogmore;Ogmore;;Ogmore;;;;;;;;;x
+c_ogmore_adj;Ogmorean;;ogmorer;;;;;;;;;;;x
+c_omskirk;Omskirk;Omskirk;Omskirk;;Omskirk;;;;;;;;;x
+c_omskirk_adj;Omskirkian;;omskirker;;;;;;;;;;;x
+c_ongar;Ongar;Ongar;Ongar;;Ongar;;;;;;;;;x
+c_ongar_adj;Ongarian;;ongarer;;;;;;;;;;;x
+c_orlingbury;Orlingbury;Orlingbury;Orlingbury;;Orlingbury;;;;;;;;;x
+c_orlingbury_adj;Orlingburian;;orlingburer;;;;;;;;;;;x
+c_osgoldcross;Osgoldcross;Osgoldcross;Osgoldcross;;Osgoldcross;;;;;;;;;x
+c_osgoldcross_adj;Osgoldcrossian;;osgoldcrosser;;;;;;;;;;;x
+c_ospringe;Ospringe;Ospringe;Ospringe;;Ospringe;;;;;;;;;x
+c_ospringe_adj;Ospringean;;ospringer;;;;;;;;;;;x
+c_ossulston;Ossulston;Ossulston;Ossulston;;Ossulston;;;;;;;;;x
+c_ossulston_adj;Ossulstonian;;ossulstoner;;;;;;;;;;;x
+c_ossulstone;Ossulstone;Ossulstone;Ossulstone;;Ossulstone;;;;;;;;;x
+c_ossulstone_adj;Ossulstonean;;ossulstoner;;;;;;;;;;;x
+c_oswaldslow;Oswaldslow;Oswaldslow;Oswaldslow;;Oswaldslow;;;;;;;;;x
+c_oswaldslow_adj;Oswaldslowian;;oswaldslower;;;;;;;;;;;x
+c_ottery;Ottery;Ottery;Ottery;;Ottery;;;;;;;;;x
+c_ottery_adj;Otterian;;otterer;;;;;;;;;;;x
+c_ouse_derwent;Ouse Derwent;Ouse Derwent;Ouse Derwent;;Ouse Derwent;;;;;;;;;x
+c_ouse_derwent_adj;Ouse Derwentian;;Ouse Derwenter;;;;;;;;;;;x
+c_overs;Overs;Overs;Overs;;Overs;;;;;;;;;x
+c_overs_adj;Oversian;;overser;;;;;;;;;;;x
+c_overton;Overton;Overton;Overton;;Overton;;;;;;;;;x
+c_overton_adj;Overtonian;;overtoner;;;;;;;;;;;x
+c_oxney;Oxney;Oxney;Oxney;;Oxney;;;;;;;;;x
+c_oxney_adj;Oxneian;;oxneer;;;;;;;;;;;x
+c_painscastle;Painscastle;Painscastle;Painscastle;;Painscastle;;;;;;;;;x
+c_painscastle_adj;Painscastlean;;painscastler;;;;;;;;;;;x
+c_papworth;Papworth;Papworth;Papworth;;Papworth;;;;;;;;;x
+c_papworth_adj;Papworthian;;papworther;;;;;;;;;;;x
+c_pastrow;Pastrow;Pastrow;Pastrow;;Pastrow;;;;;;;;;x
+c_pastrow_adj;Pastrowian;;pastrower;;;;;;;;;;;x
+c_patton;Patton;Patton;Patton;;Patton;;;;;;;;;x
+c_patton_adj;Pattonian;;pattoner;;;;;;;;;;;x
+c_penarth;Penarth;Penarth;Penarth;;Penarth;;;;;;;;;x
+c_penarth_adj;Penarthian;;penarther;;;;;;;;;;;x
+c_pencelli;Pencelli;Pencelli;Pencelli;;Pencelli;;;;;;;;;x
+c_pencelli_adj;Pencellian;;penceller;;;;;;;;;;;x
+c_penllyn;Penllyn;Penllyn;Penllyn;;Penllyn;;;;;;;;;x
+c_penllyn_adj;Penllynian;;penllyner;;;;;;;;;;;x
+c_penwith;Penwith;Penwith;Penwith;;Penwith;;;;;;;;;x
+c_penwith_adj;Penwithian;;penwither;;;;;;;;;;;x
+c_perfedd;Perfedd;Perfedd;Perfedd;;Perfedd;;;;;;;;;x
+c_perfedd_adj;Perfeddian;;perfedder;;;;;;;;;;;x
+c_pershore;Pershore;Pershore;Pershore;;Pershore;;;;;;;;;x
+c_pershore_adj;Pershorean;;pershorer;;;;;;;;;;;x
+c_pevensey_lowey;Pevensey Lowey;Pevensey Lowey;Pevensey Lowey;;Pevensey Lowey;;;;;;;;;x
+c_pevensey_lowey_adj;Pevensey Loweian;;Pevensey Loweer;;;;;;;;;;;x
+c_pickering_lythe;Pickering Lythe;Pickering Lythe;Pickering Lythe;;Pickering Lythe;;;;;;;;;x
+c_pickering_lythe_adj;Pickering Lythean;;Pickering Lyther;;;;;;;;;;;x
+c_pimperne;Pimperne;Pimperne;Pimperne;;Pimperne;;;;;;;;;x
+c_pimperne_adj;Pimpernean;;pimperner;;;;;;;;;;;x
+c_pirehill;Pirehill;Pirehill;Pirehill;;Pirehill;;;;;;;;;x
+c_pirehill_adj;Pirehillian;;pirehiller;;;;;;;;;;;x
+c_plegelgete;Plegelgete;Plegelgete;Plegelgete;;Plegelgete;;;;;;;;;x
+c_plegelgete_adj;Plegelgetean;;plegelgeter;;;;;;;;;;;x
+c_plomesgate;Plomesgate;Plomesgate;Plomesgate;;Plomesgate;;;;;;;;;x
+c_plomesgate_adj;Plomesgatean;;plomesgater;;;;;;;;;;;x
+c_ploughley;Ploughley;Ploughley;Ploughley;;Ploughley;;;;;;;;;x
+c_ploughley_adj;Ploughleian;;ploughleer;;;;;;;;;;;x
+c_plympton;Plympton;Plympton;Plympton;;Plympton;;;;;;;;;x
+c_plympton_adj;Plymptonian;;plymptoner;;;;;;;;;;;x
+c_polebrook;Polebrook;Polebrook;Polebrook;;Polebrook;;;;;;;;;x
+c_polebrook_adj;Polebrookian;;polebrooker;;;;;;;;;;;x
+c_poling;Poling;Poling;Poling;;Poling;;;;;;;;;x
+c_poling_adj;Polingian;;polinger;;;;;;;;;;;x
+c_pool;Pool;Pool;Pool;;Pool;;;;;;;;;x
+c_pool_adj;Poolian;;pooler;;;;;;;;;;;x
+c_portbury;Portbury;Portbury;Portbury;;Portbury;;;;;;;;;x
+c_portbury_adj;Portburian;;portburer;;;;;;;;;;;x
+c_portsdown;Portsdown;Portsdown;Portsdown;;Portsdown;;;;;;;;;x
+c_portsdown_adj;Portsdownian;;portsdowner;;;;;;;;;;;x
+c_potterns_and_cannings;Potterns and Cannings;Potterns and Cannings;Potterns and Cannings;;Potterns and Cannings;;;;;;;;;x
+c_potterns_and_cannings_adj;Potternsian;;Potterns and Canningser;;;;;;;;;;;x
+c_powder;Powder;Powder;Powder;;Powder;;;;;;;;;x
+c_powder_adj;Powderian;;powderer;;;;;;;;;;;x
+c_poynings;Poynings;Poynings;Poynings;;Poynings;;;;;;;;;x
+c_poynings_adj;Poyningsian;;poyningser;;;;;;;;;;;x
+c_prescot;Prescot;Prescot;Prescot;;Prescot;;;;;;;;;x
+c_prescot_adj;Prescotian;;prescoter;;;;;;;;;;;x
+c_prestatyn;Prestatyn;Prestatyn;Prestatyn;;Prestatyn;;;;;;;;;x
+c_prestatyn_adj;Prestatynian;;prestatyner;;;;;;;;;;;x
+c_preston;Preston;Preston;Preston;;Preston;;;;;;;;;x
+c_preston_adj;Prestonian;;prestoner;;;;;;;;;;;x
+c_prestwich;Prestwich;Prestwich;Prestwich;;Prestwich;;;;;;;;;x
+c_prestwich_adj;Prestwichian;;prestwicher;;;;;;;;;;;x
+c_pucklechurch;Pucklechurch;Pucklechurch;Pucklechurch;;Pucklechurch;;;;;;;;;x
+c_pucklechurch_adj;Pucklechurchian;;pucklechurcher;;;;;;;;;;;x
+c_puddletown;Puddletown;Puddletown;Puddletown;;Puddletown;;;;;;;;;x
+c_puddletown_adj;Puddletownian;;puddletowner;;;;;;;;;;;x
+c_pydar;Pydar;Pydar;Pydar;;Pydar;;;;;;;;;x
+c_pydar_adj;Pydarian;;pydarer;;;;;;;;;;;x
+c_pyrton;Pyrton;Pyrton;Pyrton;;Pyrton;;;;;;;;;x
+c_pyrton_adj;Pyrtonian;;pyrtoner;;;;;;;;;;;x
+c_radfield;Radfield;Radfield;Radfield;;Radfield;;;;;;;;;x
+c_radfield_adj;Radfieldian;;radfielder;;;;;;;;;;;x
+c_radlow;Radlow;Radlow;Radlow;;Radlow;;;;;;;;;x
+c_radlow_adj;Radlowian;;radlower;;;;;;;;;;;x
+c_radnor;Radnor;Radnor;Radnor;;Radnor;;;;;;;;;x
+c_radnor_adj;Radnorian;;radnorer;;;;;;;;;;;x
+c_ramsbury;Ramsbury;Ramsbury;Ramsbury;;Ramsbury;;;;;;;;;x
+c_ramsbury_adj;Ramsburian;;ramsburer;;;;;;;;;;;x
+c_rapsgate;Rapsgate;Rapsgate;Rapsgate;;Rapsgate;;;;;;;;;x
+c_rapsgate_adj;Rapsgatean;;rapsgater;;;;;;;;;;;x
+c_reading;Reading;Reading;Reading;;Reading;;;;;;;;;x
+c_reading_adj;Readingian;;readinger;;;;;;;;;;;x
+c_redbornestoke;Redbornestoke;Redbornestoke;Redbornestoke;;Redbornestoke;;;;;;;;;x
+c_redbornestoke_adj;Redbornestokean;;redbornestoker;;;;;;;;;;;x
+c_redbridge;Redbridge;Redbridge;Redbridge;;Redbridge;;;;;;;;;x
+c_redbridge_adj;Redbridgean;;redbridger;;;;;;;;;;;x
+c_redlane;Redlane;Redlane;Redlane;;Redlane;;;;;;;;;x
+c_redlane_adj;Redlanean;;redlaner;;;;;;;;;;;x
+c_reigate;Reigate;Reigate;Reigate;;Reigate;;;;;;;;;x
+c_reigate_adj;Reigatean;;reigater;;;;;;;;;;;x
+c_repton;Repton;Repton;Repton;;Repton;;;;;;;;;x
+c_repton_adj;Reptonian;;reptoner;;;;;;;;;;;x
+c_rewesat;Rewesat;Rewesat;Rewesat;;Rewesat;;;;;;;;;x
+c_rewesat_adj;Rewesatian;;rewesater;;;;;;;;;;;x
+c_rhaglan;Rhaglan;Rhaglan;Rhaglan;;Rhaglan;;;;;;;;;x
+c_rhaglan_adj;Rhaglanian;;rhaglaner;;;;;;;;;;;x
+c_rhayader;Rhayader;Rhayader;Rhayader;;Rhayader;;;;;;;;;x
+c_rhayader_adj;Rhayaderian;;rhayaderer;;;;;;;;;;;x
+c_rhos;Rhos;Rhos;Rhos;;Rhos;;;;;;;;;x
+c_rhos_adj;Rhosian;;rhoser;;;;;;;;;;;x
+c_rhuddlan;Rhuddlan;Rhuddlan;Rhuddlan;;Rhuddlan;;;;;;;;;x
+c_rhuddlan_adj;Rhuddlanian;;rhuddlaner;;;;;;;;;;;x
+c_ribchester;Ribchester;Ribchester;Ribchester;;Ribchester;;;;;;;;;x
+c_ribchester_adj;Ribchesterian;;ribchesterer;;;;;;;;;;;x
+c_ringmer;Ringmer;Ringmer;Ringmer;;Ringmer;;;;;;;;;x
+c_ringmer_adj;Ringmerian;;ringmerer;;;;;;;;;;;x
+c_ringslow;Ringslow;Ringslow;Ringslow;;Ringslow;;;;;;;;;x
+c_ringslow_adj;Ringslowian;;ringslower;;;;;;;;;;;x
+c_ringwood;Ringwood;Ringwood;Ringwood;;Ringwood;;;;;;;;;x
+c_ringwood_adj;Ringwoodian;;ringwooder;;;;;;;;;;;x
+c_rinlau;Rinlau;Rinlau;Rinlau;;Rinlau;;;;;;;;;x
+c_rinlau_adj;Rinlian;;rinler;;;;;;;;;;;x
+c_ripplesmere;Ripplesmere;Ripplesmere;Ripplesmere;;Ripplesmere;;;;;;;;;x
+c_ripplesmere_adj;Ripplesmerean;;ripplesmerer;;;;;;;;;;;x
+c_risborough;Risborough;Risborough;Risborough;;Risborough;;;;;;;;;x
+c_risborough_adj;Risboroughian;;risborougher;;;;;;;;;;;x
+c_risbridge;Risbridge;Risbridge;Risbridge;;Risbridge;;;;;;;;;x
+c_risbridge_adj;Risbridgean;;risbridger;;;;;;;;;;;x
+c_riseton;Riseton;Riseton;Riseton;;Riseton;;;;;;;;;x
+c_riseton_adj;Risetonian;;risetoner;;;;;;;;;;;x
+c_roborough;Roborough;Roborough;Roborough;;Roborough;;;;;;;;;x
+c_roborough_adj;Roboroughian;;roborougher;;;;;;;;;;;x
+c_rochford;Rochford;Rochford;Rochford;;Rochford;;;;;;;;;x
+c_rochford_adj;Rochfordian;;rochforder;;;;;;;;;;;x
+c_roelau;Roelau;Roelau;Roelau;;Roelau;;;;;;;;;x
+c_roelau_adj;Roelian;;roeler;;;;;;;;;;;x
+c_rolvenden;Rolvenden;Rolvenden;Rolvenden;;Rolvenden;;;;;;;;;x
+c_rolvenden_adj;Rolvendenian;;rolvendener;;;;;;;;;;;x
+c_romford;Romford;Romford;Romford;;Romford;;;;;;;;;x
+c_romford_adj;Romfordian;;romforder;;;;;;;;;;;x
+c_romney_marsh;Romney Marsh;Romney Marsh;Romney Marsh;;Romney Marsh;;;;;;;;;x
+c_romney_marsh_adj;Romney Marshian;;Romney Marsher;;;;;;;;;;;x
+c_rotherbridge;Rotherbridge;Rotherbridge;Rotherbridge;;Rotherbridge;;;;;;;;;x
+c_rotherbridge_adj;Rotherbridgean;;rotherbridger;;;;;;;;;;;x
+c_rotherfield;Rotherfield;Rotherfield;Rotherfield;;Rotherfield;;;;;;;;;x
+c_rotherfield_adj;Rotherfieldian;;rotherfielder;;;;;;;;;;;x
+c_rothewell;Rothewell;Rothewell;Rothewell;;Rothewell;;;;;;;;;x
+c_rothewell_adj;Rothewellian;;rotheweller;;;;;;;;;;;x
+c_rovelai;Rovelai;Rovelai;Rovelai;;Rovelai;;;;;;;;;x
+c_rovelai_adj;Rovelian;;roveler;;;;;;;;;;;x
+c_rowbarrow;Rowbarrow;Rowbarrow;Rowbarrow;;Rowbarrow;;;;;;;;;x
+c_rowbarrow_adj;Rowbarrowian;;rowbarrower;;;;;;;;;;;x
+c_rudsey;Rudsey;Rudsey;Rudsey;;Rudsey;;;;;;;;;x
+c_rudsey_adj;Rudseian;;rudseer;;;;;;;;;;;x
+c_rufford;Rufford;Rufford;Rufford;;Rufford;;;;;;;;;x
+c_rufford_adj;Ruffordian;;rufforder;;;;;;;;;;;x
+c_rugby;Rugby;Rugby;Rugby;;Rugby;;;;;;;;;x
+c_rugby_adj;Rugbian;;rugber;;;;;;;;;;;x
+c_rushmonden;Rushmonden;Rushmonden;Rushmonden;;Rushmonden;;;;;;;;;x
+c_rushmonden_adj;Rushmondenian;;rushmondener;;;;;;;;;;;x
+c_rushmore;Rushmore;Rushmore;Rushmore;;Rushmore;;;;;;;;;x
+c_rushmore_adj;Rushmorean;;rushmorer;;;;;;;;;;;x
+c_ruthin;Ruthin;Ruthin;Ruthin;;Ruthin;;;;;;;;;x
+c_ruthin_adj;Ruthinian;;ruthiner;;;;;;;;;;;x
+c_rydale;Rydale;Rydale;Rydale;;Rydale;;;;;;;;;x
+c_rydale_adj;Rydalean;;rydaler;;;;;;;;;;;x
+c_sadberge;Sadberge;Sadberge;Sadberge;;Sadberge;;;;;;;;;x
+c_sadberge_adj;Sadbergean;;sadberger;;;;;;;;;;;x
+c_salford;Salford;Salford;Salford;;Salford;;;;;;;;;x
+c_salford_adj;Salfordian;;salforder;;;;;;;;;;;x
+c_samford;Samford;Samford;Samford;;Samford;;;;;;;;;x
+c_samford_adj;Samfordian;;samforder;;;;;;;;;;;x
+c_scarborough;Scarborough;Scarborough;Scarborough;;Scarborough;;;;;;;;;x
+c_scarborough_adj;Scarboroughian;;scarborougher;;;;;;;;;;;x
+c_scilly;Scilly;Scilly;Scilly;;Scilly;;;;;;;;;x
+c_scilly_adj;Scillian;;sciller;;;;;;;;;;;x
+c_seisdon;Seisdon;Seisdon;Seisdon;;Seisdon;;;;;;;;;x
+c_seisdon_adj;Seisdonian;;seisdoner;;;;;;;;;;;x
+c_selbrittenden;Selbrittenden;Selbrittenden;Selbrittenden;;Selbrittenden;;;;;;;;;x
+c_selbrittenden_adj;Selbrittendenian;;selbrittendener;;;;;;;;;;;x
+c_selkley;Selkley;Selkley;Selkley;;Selkley;;;;;;;;;x
+c_selkley_adj;Selkleian;;selkleer;;;;;;;;;;;x
+c_shalfleet;Shalfleet;Shalfleet;Shalfleet;;Shalfleet;;;;;;;;;x
+c_shalfleet_adj;Shalfleetian;;shalfleeter;;;;;;;;;;;x
+c_shamwell;Shamwell;Shamwell;Shamwell;;Shamwell;;;;;;;;;x
+c_shamwell_adj;Shamwellian;;shamweller;;;;;;;;;;;x
+c_shebbear;Shebbear;Shebbear;Shebbear;;Shebbear;;;;;;;;;x
+c_shebbear_adj;Shebbearian;;shebbearer;;;;;;;;;;;x
+c_shelbourn;Shelbourn;Shelbourn;Shelbourn;;Shelbourn;;;;;;;;;x
+c_shelbourn_adj;Shelbournian;;shelbourner;;;;;;;;;;;x
+c_sheppey;Sheppey;Sheppey;Sheppey;;Sheppey;;;;;;;;;x
+c_sheppey_adj;Sheppeian;;sheppeer;;;;;;;;;;;x
+c_sherborne;Sherborne;Sherborne;Sherborne;;Sherborne;;;;;;;;;x
+c_sherborne_adj;Sherbornean;;sherborner;;;;;;;;;;;x
+c_sherwill;Sherwill;Sherwill;Sherwill;;Sherwill;;;;;;;;;x
+c_sherwill_adj;Sherwillian;;sherwiller;;;;;;;;;;;x
+c_shiplake;Shiplake;Shiplake;Shiplake;;Shiplake;;;;;;;;;x
+c_shiplake_adj;Shiplakean;;shiplaker;;;;;;;;;;;x
+c_shoyswell;Shoyswell;Shoyswell;Shoyswell;;Shoyswell;;;;;;;;;x
+c_shoyswell_adj;Shoyswellian;;shoysweller;;;;;;;;;;;x
+c_shrewsbury;Shrewsbury;Shrewsbury;Shrewsbury;;Shrewsbury;;;;;;;;;x
+c_shrewsbury_adj;Shrewsburian;;shrewsburer;;;;;;;;;;;x
+c_shrivenham;Shrivenham;Shrivenham;Shrivenham;;Shrivenham;;;;;;;;;x
+c_shrivenham_adj;Shrivenhamian;;shrivenhamer;;;;;;;;;;;x
+c_shropham;Shropham;Shropham;Shropham;;Shropham;;;;;;;;;x
+c_shropham_adj;Shrophamian;;shrophamer;;;;;;;;;;;x
+c_sigelai;Sigelai;Sigelai;Sigelai;;Sigelai;;;;;;;;;x
+c_sigelai_adj;Sigelian;;sigeler;;;;;;;;;;;x
+c_singlecross;Singlecross;Singlecross;Singlecross;;Singlecross;;;;;;;;;x
+c_singlecross_adj;Singlecrossian;;singlecrosser;;;;;;;;;;;x
+c_sixpenny_handley;Sixpenny Handley;Sixpenny Handley;Sixpenny Handley;;Sixpenny Handley;;;;;;;;;x
+c_sixpenny_handley_adj;Sixpenny Handleian;;Sixpenny Handleer;;;;;;;;;;;x
+c_skenfrith;Skenfrith;Skenfrith;Skenfrith;;Skenfrith;;;;;;;;;x
+c_skenfrith_adj;Skenfrithian;;skenfrither;;;;;;;;;;;x
+c_skirbeck;Skirbeck;Skirbeck;Skirbeck;;Skirbeck;;;;;;;;;x
+c_skirbeck_adj;Skirbeckian;;skirbecker;;;;;;;;;;;x
+c_skyrack;Skyrack;Skyrack;Skyrack;;Skyrack;;;;;;;;;x
+c_skyrack_adj;Skyrackian;;skyracker;;;;;;;;;;;x
+c_smithdon;Smithdon;Smithdon;Smithdon;;Smithdon;;;;;;;;;x
+c_smithdon_adj;Smithdonian;;smithdoner;;;;;;;;;;;x
+c_snitterfield;Snitterfield;Snitterfield;Snitterfield;;Snitterfield;;;;;;;;;x
+c_snitterfield_adj;Snitterfieldian;;snitterfielder;;;;;;;;;;;x
+c_soke_peterborough;Soke Peterborough;Soke Peterborough;Soke Peterborough;;Soke Peterborough;;;;;;;;;x
+c_soke_peterborough_adj;Soke Peterboroughian;;Soke Peterborougher;;;;;;;;;;;x
+c_solihull;Solihull;Solihull;Solihull;;Solihull;;;;;;;;;x
+c_solihull_adj;Solihullian;;solihuller;;;;;;;;;;;x
+c_somerton;Somerton;Somerton;Somerton;;Somerton;;;;;;;;;x
+c_somerton_adj;Somertonian;;somertoner;;;;;;;;;;;x
+c_somertonne;Somertonne;Somertonne;Somertonne;;Somertonne;;;;;;;;;x
+c_somertonne_adj;Somertonnean;;somertonner;;;;;;;;;;;x
+c_sonning;Sonning;Sonning;Sonning;;Sonning;;;;;;;;;x
+c_sonning_adj;Sonningian;;sonninger;;;;;;;;;;;x
+c_south_appletree;South Appletree;South Appletree;South Appletree;;South Appletree;;;;;;;;;x
+c_south_appletree_adj;South Appletreean;;South Appletrer;;;;;;;;;;;x
+c_south_broxtowe;South Broxtowe;South Broxtowe;South Broxtowe;;South Broxtowe;;;;;;;;;x
+c_south_broxtowe_adj;South Broxtowean;;South Broxtower;;;;;;;;;;;x
+c_south_clay;South Clay;South Clay;South Clay;;South Clay;;;;;;;;;x
+c_south_clay_adj;South Claian;;South Claer;;;;;;;;;;;x
+c_south_damerham;South Damerham;South Damerham;South Damerham;;South Damerham;;;;;;;;;x
+c_south_damerham_adj;South Damerhamian;;South Damerhamer;;;;;;;;;;;x
+c_south_erpingham;South Erpingham;South Erpingham;South Erpingham;;South Erpingham;;;;;;;;;x
+c_south_erpingham_adj;South Erpinghamian;;South Erpinghamer;;;;;;;;;;;x
+c_south_greenhoe;South Greenhoe;South Greenhoe;South Greenhoe;;South Greenhoe;;;;;;;;;x
+c_south_greenhoe_adj;South Greenhoean;;South Greenher;;;;;;;;;;;x
+c_south_guthlaxton;South Guthlaxton;South Guthlaxton;South Guthlaxton;;South Guthlaxton;;;;;;;;;x
+c_south_guthlaxton_adj;South Guthlaxtonian;;South Guthlaxtoner;;;;;;;;;;;x
+c_south_maylor;South Maylor;South Maylor;South Maylor;;South Maylor;;;;;;;;;x
+c_south_maylor_adj;South Maylorian;;South Maylorer;;;;;;;;;;;x
+c_south_molton;South Molton;South Molton;South Molton;;South Molton;;;;;;;;;x
+c_south_molton_adj;South Moltonian;;South Moltoner;;;;;;;;;;;x
+c_south_newark;South Newark;South Newark;South Newark;;South Newark;;;;;;;;;x
+c_south_newark_adj;South Newarkian;;South Newarker;;;;;;;;;;;x
+c_south_petherton;South Petherton;South Petherton;South Petherton;;South Petherton;;;;;;;;;x
+c_south_petherton_adj;South Pethertonian;;South Pethertoner;;;;;;;;;;;x
+c_south_rushcliffe;South Rushcliffe;South Rushcliffe;South Rushcliffe;;South Rushcliffe;;;;;;;;;x
+c_south_rushcliffe_adj;South Rushcliffean;;South Rushcliffer;;;;;;;;;;;x
+c_south_sparkenhoe;South Sparkenhoe;South Sparkenhoe;South Sparkenhoe;;South Sparkenhoe;;;;;;;;;x
+c_south_sparkenhoe_adj;South Sparkenhoean;;South Sparkenher;;;;;;;;;;;x
+c_south_thurgarton;South Thurgarton;South Thurgarton;South Thurgarton;;South Thurgarton;;;;;;;;;x
+c_south_thurgarton_adj;South Thurgartonian;;South Thurgartoner;;;;;;;;;;;x
+c_south_tynedale;South Tynedale;South Tynedale;South Tynedale;;South Tynedale;;;;;;;;;x
+c_south_tynedale_adj;South Tynedalean;;South Tynedaler;;;;;;;;;;;x
+c_south_witchford;South Witchford;South Witchford;South Witchford;;South Witchford;;;;;;;;;x
+c_south_witchford_adj;South Witchfordian;;South Witchforder;;;;;;;;;;;x
+c_south_wootton;South Wootton;South Wootton;South Wootton;;South Wootton;;;;;;;;;x
+c_south_wootton_adj;South Woottonian;;South Woottoner;;;;;;;;;;;x
+c_southam;Southam;Southam;Southam;;Southam;;;;;;;;;x
+c_southam_adj;Southamian;;southamer;;;;;;;;;;;x
+c_southern_peak;Southern Peak;Southern Peak;Southern Peak;;Southern Peak;;;;;;;;;x
+c_southern_peak_adj;Southern Peakian;;Southern Peaker;;;;;;;;;;;x
+c_spelhoe;Spelhoe;Spelhoe;Spelhoe;;Spelhoe;;;;;;;;;x
+c_spelhoe_adj;Spelhoean;;spelher;;;;;;;;;;;x
+c_spelthorne;Spelthorne;Spelthorne;Spelthorne;;Spelthorne;;;;;;;;;x
+c_spelthorne_adj;Spelthornean;;spelthorner;;;;;;;;;;;x
+c_st_albans;St Albans;St Albans;St Albans;;St Albans;;;;;;;;;x
+c_st_albans_adj;St Albansian;;St Albanser;;;;;;;;;;;x
+c_st_braivels;St Braivels;St Braivels;St Braivels;;St Braivels;;;;;;;;;x
+c_st_braivels_adj;St Braivelsian;;St Braivelser;;;;;;;;;;;x
+c_st_george;St George;St George;St George;;St George;;;;;;;;;x
+c_st_george_adj;St Georgean;;St Georger;;;;;;;;;;;x
+c_staincross;Staincross;Staincross;Staincross;;Staincross;;;;;;;;;x
+c_staincross_adj;Staincrossian;;staincrosser;;;;;;;;;;;x
+c_staine;Staine;Staine;Staine;;Staine;;;;;;;;;x
+c_staine_adj;Stainean;;stainer;;;;;;;;;;;x
+c_stanborough;Stanborough;Stanborough;Stanborough;;Stanborough;;;;;;;;;x
+c_stanborough_adj;Stanboroughian;;stanborougher;;;;;;;;;;;x
+c_staple;Staple;Staple;Staple;;Staple;;;;;;;;;x
+c_staple_adj;Staplean;;stapler;;;;;;;;;;;x
+c_staploe;Staploe;Staploe;Staploe;;Staploe;;;;;;;;;x
+c_staploe_adj;Staploean;;stapler;;;;;;;;;;;x
+c_steyning;Steyning;Steyning;Steyning;;Steyning;;;;;;;;;x
+c_steyning_adj;Steyningian;;steyninger;;;;;;;;;;;x
+c_stockton;Stockton;Stockton;Stockton;;Stockton;;;;;;;;;x
+c_stockton_adj;Stocktonian;;stocktoner;;;;;;;;;;;x
+c_stodden;Stodden;Stodden;Stodden;;Stodden;;;;;;;;;x
+c_stodden_adj;Stoddenian;;stoddener;;;;;;;;;;;x
+c_stodford;Stodford;Stodford;Stodford;;Stodford;;;;;;;;;x
+c_stodford_adj;Stodfordian;;stodforder;;;;;;;;;;;x
+c_stoke;Stoke;Stoke;Stoke;;Stoke;;;;;;;;;x
+c_stoke_adj;Stokean;;stoker;;;;;;;;;;;x
+c_stone;Stone;Stone;Stone;;Stone;;;;;;;;;x
+c_stone_adj;Stonean;;stoner;;;;;;;;;;;x
+c_stow;Stow;Stow;Stow;;Stow;;;;;;;;;x
+c_stow_adj;Stowian;;stower;;;;;;;;;;;x
+c_stowting;Stowting;Stowting;Stowting;;Stowting;;;;;;;;;x
+c_stowting_adj;Stowtingian;;stowtinger;;;;;;;;;;;x
+c_strafforth;Strafforth;Strafforth;Strafforth;;Strafforth;;;;;;;;;x
+c_strafforth_adj;Strafforthian;;strafforther;;;;;;;;;;;x
+c_stratford;Stratford;Stratford;Stratford;;Stratford;;;;;;;;;x
+c_stratford_adj;Stratfordian;;stratforder;;;;;;;;;;;x
+c_stratton;Stratton;Stratton;Stratton;;Stratton;;;;;;;;;x
+c_stratton_adj;Strattonian;;strattoner;;;;;;;;;;;x
+c_street;Street;Street;Street;;Street;;;;;;;;;x
+c_street_adj;Streetian;;streeter;;;;;;;;;;;x
+c_street_lewes;Street Lewes;Street Lewes;Street Lewes;;Street Lewes;;;;;;;;;x
+c_street_lewes_adj;Street Lewesian;;Street Leweser;;;;;;;;;;;x
+c_stretford;Stretford;Stretford;Stretford;;Stretford;;;;;;;;;x
+c_stretford_adj;Stretfordian;;stretforder;;;;;;;;;;;x
+c_sturminster_newton;Sturminster Newton;Sturminster Newton;Sturminster Newton;;Sturminster Newton;;;;;;;;;x
+c_sturminster_newton_adj;Sturminster Newtonian;;Sturminster Newtoner;;;;;;;;;;;x
+c_sutton;Sutton;Sutton;Sutton;;Sutton;;;;;;;;;x
+c_sutton_adj;Suttonian;;suttoner;;;;;;;;;;;x
+c_swanborough;Swanborough;Swanborough;Swanborough;;Swanborough;;;;;;;;;x
+c_swanborough_adj;Swanboroughian;;swanborougher;;;;;;;;;;;x
+c_swanborough_lewes;Swanborough Lewes;Swanborough Lewes;Swanborough Lewes;;Swanborough Lewes;;;;;;;;;x
+c_swanborough_lewes_adj;Swanborough Lewesian;;Swanborough Leweser;;;;;;;;;;;x
+c_swansea;Swansea;Swansea;Swansea;;Swansea;;;;;;;;;x
+c_swansea_adj;Swansean;;swanser;;;;;;;;;;;x
+c_tal_y_bont_and_mawddwy;Tal Y Bont and Mawddwy;Tal Y Bont and Mawddwy;Tal Y Bont and Mawddwy;;Tal Y Bont and Mawddwy;;;;;;;;;x
+c_tal_y_bont_and_mawddwy_adj;Tal Y Bontian;;Tal Y Bont and Mawddwer;;;;;;;;;;;x
+c_talgarth;Talgarth;Talgarth;Talgarth;;Talgarth;;;;;;;;;x
+c_talgarth_adj;Talgarthian;;talgarther;;;;;;;;;;;x
+c_talybolion;Talybolion;Talybolion;Talybolion;;Talybolion;;;;;;;;;x
+c_talybolion_adj;Talybolionian;;talybolioner;;;;;;;;;;;x
+c_tamworth;Tamworth;Tamworth;Tamworth;;Tamworth;;;;;;;;;x
+c_tamworth_adj;Tamworthian;;tamworther;;;;;;;;;;;x
+c_tandridge;Tandridge;Tandridge;Tandridge;;Tandridge;;;;;;;;;x
+c_tandridge_adj;Tandridgean;;tandridger;;;;;;;;;;;x
+c_taunton_deane;Taunton Deane;Taunton Deane;Taunton Deane;;Taunton Deane;;;;;;;;;x
+c_taunton_deane_adj;Taunton Deanean;;Taunton Deaner;;;;;;;;;;;x
+c_taverham;Taverham;Taverham;Taverham;;Taverham;;;;;;;;;x
+c_taverham_adj;Taverhamian;;taverhamer;;;;;;;;;;;x
+c_tavistock;Tavistock;Tavistock;Tavistock;;Tavistock;;;;;;;;;x
+c_tavistock_adj;Tavistockian;;tavistocker;;;;;;;;;;;x
+c_teignbridge;Teignbridge;Teignbridge;Teignbridge;;Teignbridge;;;;;;;;;x
+c_teignbridge_adj;Teignbridgean;;teignbridger;;;;;;;;;;;x
+c_tendring;Tendring;Tendring;Tendring;;Tendring;;;;;;;;;x
+c_tendring_adj;Tendringian;;tendringer;;;;;;;;;;;x
+c_tenham;Tenham;Tenham;Tenham;;Tenham;;;;;;;;;x
+c_tenham_adj;Tenhamian;;tenhamer;;;;;;;;;;;x
+c_tenterden;Tenterden;Tenterden;Tenterden;;Tenterden;;;;;;;;;x
+c_tenterden_adj;Tenterdenian;;tenterdener;;;;;;;;;;;x
+c_thame;Thame;Thame;Thame;;Thame;;;;;;;;;x
+c_thame_adj;Thamean;;thamer;;;;;;;;;;;x
+c_theale;Theale;Theale;Theale;;Theale;;;;;;;;;x
+c_theale_adj;Thealean;;thealer;;;;;;;;;;;x
+c_thedwestry;Thedwestry;Thedwestry;Thedwestry;;Thedwestry;;;;;;;;;x
+c_thedwestry_adj;Thedwestrian;;thedwestrer;;;;;;;;;;;x
+c_thingoe;Thingoe;Thingoe;Thingoe;;Thingoe;;;;;;;;;x
+c_thingoe_adj;Thingoean;;thinger;;;;;;;;;;;x
+c_thorngate;Thorngate;Thorngate;Thorngate;;Thorngate;;;;;;;;;x
+c_thorngate_adj;Thorngatean;;thorngater;;;;;;;;;;;x
+c_thredling;Thredling;Thredling;Thredling;;Thredling;;;;;;;;;x
+c_thredling_adj;Thredlingian;;thredlinger;;;;;;;;;;;x
+c_threo;Threo;Threo;Threo;;Threo;;;;;;;;;x
+c_threo_adj;Thrian;;threr;;;;;;;;;;;x
+c_thriplow;Thriplow;Thriplow;Thriplow;;Thriplow;;;;;;;;;x
+c_thriplow_adj;Thriplowian;;thriplower;;;;;;;;;;;x
+c_thurstable;Thurstable;Thurstable;Thurstable;;Thurstable;;;;;;;;;x
+c_thurstable_adj;Thurstablean;;thurstabler;;;;;;;;;;;x
+c_tibblestone;Tibblestone;Tibblestone;Tibblestone;;Tibblestone;;;;;;;;;x
+c_tibblestone_adj;Tibblestonean;;tibblestoner;;;;;;;;;;;x
+c_tickhill;Tickhill;Tickhill;Tickhill;;Tickhill;;;;;;;;;x
+c_tickhill_adj;Tickhillian;;tickhiller;;;;;;;;;;;x
+c_tintinhull;Tintinhull;Tintinhull;Tintinhull;;Tintinhull;;;;;;;;;x
+c_tintinhull_adj;Tintinhullian;;tintinhuller;;;;;;;;;;;x
+c_tipnoak;Tipnoak;Tipnoak;Tipnoak;;Tipnoak;;;;;;;;;x
+c_tipnoak_adj;Tipnoakian;;tipnoaker;;;;;;;;;;;x
+c_titchfield;Titchfield;Titchfield;Titchfield;;Titchfield;;;;;;;;;x
+c_titchfield_adj;Titchfieldian;;titchfielder;;;;;;;;;;;x
+c_tiverton;Tiverton;Tiverton;Tiverton;;Tiverton;;;;;;;;;x
+c_tiverton_adj;Tivertonian;;tivertoner;;;;;;;;;;;x
+c_tollerford;Tollerford;Tollerford;Tollerford;;Tollerford;;;;;;;;;x
+c_tollerford_adj;Tollerfordian;;tollerforder;;;;;;;;;;;x
+c_toltingtrough;Toltingtrough;Toltingtrough;Toltingtrough;;Toltingtrough;;;;;;;;;x
+c_toltingtrough_adj;Toltingtroughian;;toltingtrougher;;;;;;;;;;;x
+c_toseland;Toseland;Toseland;Toseland;;Toseland;;;;;;;;;x
+c_toseland_adj;Toselandian;;toselander;;;;;;;;;;;x
+c_totmonslow;Totmonslow;Totmonslow;Totmonslow;;Totmonslow;;;;;;;;;x
+c_totmonslow_adj;Totmonslowian;;totmonslower;;;;;;;;;;;x
+c_totnore;Totnore;Totnore;Totnore;;Totnore;;;;;;;;;x
+c_totnore_adj;Totnorean;;totnorer;;;;;;;;;;;x
+c_towcester;Towcester;Towcester;Towcester;;Towcester;;;;;;;;;x
+c_towcester_adj;Towcesterian;;towcesterer;;;;;;;;;;;x
+c_trigg;Trigg;Trigg;Trigg;;Trigg;;;;;;;;;x
+c_trigg_adj;Triggian;;trigger;;;;;;;;;;;x
+c_tring;Tring;Tring;Tring;;Tring;;;;;;;;;x
+c_tring_adj;Tringian;;tringer;;;;;;;;;;;x
+c_troedyraur;Troedyraur;Troedyraur;Troedyraur;;Troedyraur;;;;;;;;;x
+c_troedyraur_adj;Troedyraurian;;troedyraurer;;;;;;;;;;;x
+c_tunendune;Tunendune;Tunendune;Tunendune;;Tunendune;;;;;;;;;x
+c_tunendune_adj;Tunendunean;;tunenduner;;;;;;;;;;;x
+c_tunstead;Tunstead;Tunstead;Tunstead;;Tunstead;;;;;;;;;x
+c_tunstead_adj;Tunsteadian;;tunsteader;;;;;;;;;;;x
+c_twrcelyn;Twrcelyn;Twrcelyn;Twrcelyn;;Twrcelyn;;;;;;;;;x
+c_twrcelyn_adj;Twrcelynian;;twrcelyner;;;;;;;;;;;x
+c_twyford;Twyford;Twyford;Twyford;;Twyford;;;;;;;;;x
+c_twyford_adj;Twyfordian;;twyforder;;;;;;;;;;;x
+c_uchaf;Uchaf;Uchaf;Uchaf;;Uchaf;;;;;;;;;x
+c_uchaf_adj;Uchafian;;uchafer;;;;;;;;;;;x
+c_uggescombe;Uggescombe;Uggescombe;Uggescombe;;Uggescombe;;;;;;;;;x
+c_uggescombe_adj;Uggescombean;;uggescomber;;;;;;;;;;;x
+c_ulverston;Ulverston;Ulverston;Ulverston;;Ulverston;;;;;;;;;x
+c_ulverston_adj;Ulverstonian;;ulverstoner;;;;;;;;;;;x
+c_underditch;Underditch;Underditch;Underditch;;Underditch;;;;;;;;;x
+c_underditch_adj;Underditchian;;underditcher;;;;;;;;;;;x
+c_upper_berkeley;Upper Berkeley;Upper Berkeley;Upper Berkeley;;Upper Berkeley;;;;;;;;;x
+c_upper_berkeley_adj;Upper Berkeleian;;Upper Berkeleer;;;;;;;;;;;x
+c_upper_claro;Upper Claro;Upper Claro;Upper Claro;;Upper Claro;;;;;;;;;x
+c_upper_claro_adj;Upper Clarian;;Upper Clarer;;;;;;;;;;;x
+c_upper_dudstone;Upper Dudstone;Upper Dudstone;Upper Dudstone;;Upper Dudstone;;;;;;;;;x
+c_upper_dudstone_adj;Upper Dudstonean;;Upper Dudstoner;;;;;;;;;;;x
+c_upper_framland;Upper Framland;Upper Framland;Upper Framland;;Upper Framland;;;;;;;;;x
+c_upper_framland_adj;Upper Framlandian;;Upper Framlander;;;;;;;;;;;x
+c_upper_grumbalds_ash;Upper Grumbalds Ash;Upper Grumbalds Ash;Upper Grumbalds Ash;;Upper Grumbalds Ash;;;;;;;;;x
+c_upper_grumbalds_ash_adj;Upper Grumbalds Ashian;;Upper Grumbalds Asher;;;;;;;;;;;x
+c_upper_holderness;Upper Holderness;Upper Holderness;Upper Holderness;;Upper Holderness;;;;;;;;;x
+c_upper_holderness_adj;Upper Holdernessian;;Upper Holdernesser;;;;;;;;;;;x
+c_upper_kiftsgate;Upper Kiftsgate;Upper Kiftsgate;Upper Kiftsgate;;Upper Kiftsgate;;;;;;;;;x
+c_upper_kiftsgate_adj;Upper Kiftsgatean;;Upper Kiftsgater;;;;;;;;;;;x
+c_upper_langley;Upper Langley;Upper Langley;Upper Langley;;Upper Langley;;;;;;;;;x
+c_upper_langley_adj;Upper Langleian;;Upper Langleer;;;;;;;;;;;x
+c_upper_slaughter;Upper Slaughter;Upper Slaughter;Upper Slaughter;;Upper Slaughter;;;;;;;;;x
+c_upper_slaughter_adj;Upper Slaughterian;;Upper Slaughterer;;;;;;;;;;;x
+c_upper_tewkesbury;Upper Tewkesbury;Upper Tewkesbury;Upper Tewkesbury;;Upper Tewkesbury;;;;;;;;;x
+c_upper_tewkesbury_adj;Upper Tewkesburian;;Upper Tewkesburer;;;;;;;;;;;x
+c_upper_thornbury;Upper Thornbury;Upper Thornbury;Upper Thornbury;;Upper Thornbury;;;;;;;;;x
+c_upper_thornbury_adj;Upper Thornburian;;Upper Thornburer;;;;;;;;;;;x
+c_upper_whitstone;Upper Whitstone;Upper Whitstone;Upper Whitstone;;Upper Whitstone;;;;;;;;;x
+c_upper_whitstone_adj;Upper Whitstonean;;Upper Whitstoner;;;;;;;;;;;x
+c_urswick;Urswick;Urswick;Urswick;;Urswick;;;;;;;;;x
+c_urswick_adj;Urswickian;;urswicker;;;;;;;;;;;x
+c_usk;Usk;Usk;Usk;;Usk;;;;;;;;;x
+c_usk_adj;Uskian;;usker;;;;;;;;;;;x
+c_uttlesford;Uttlesford;Uttlesford;Uttlesford;;Uttlesford;;;;;;;;;x
+c_uttlesford_adj;Uttlesfordian;;uttlesforder;;;;;;;;;;;x
+c_uwch_gwyrfai;Uwch Gwyrfai;Uwch Gwyrfai;Uwch Gwyrfai;;Uwch Gwyrfai;;;;;;;;;x
+c_uwch_gwyrfai_adj;Uwch Gwyrfian;;Uwch Gwyrfer;;;;;;;;;;;x
+c_wachlingstone;Wachlingstone;Wachlingstone;Wachlingstone;;Wachlingstone;;;;;;;;;x
+c_wachlingstone_adj;Wachlingstonean;;wachlingstoner;;;;;;;;;;;x
+c_waddesdon;Waddesdon;Waddesdon;Waddesdon;;Waddesdon;;;;;;;;;x
+c_waddesdon_adj;Waddesdonian;;waddesdoner;;;;;;;;;;;x
+c_wallington;Wallington;Wallington;Wallington;;Wallington;;;;;;;;;x
+c_wallington_adj;Wallingtonian;;wallingtoner;;;;;;;;;;;x
+c_walsham;Walsham;Walsham;Walsham;;Walsham;;;;;;;;;x
+c_walsham_adj;Walshamian;;walshamer;;;;;;;;;;;x
+c_walshcroft;Walshcroft;Walshcroft;Walshcroft;;Walshcroft;;;;;;;;;x
+c_walshcroft_adj;Walshcroftian;;walshcrofter;;;;;;;;;;;x
+c_waltham;Waltham;Waltham;Waltham;;Waltham;;;;;;;;;x
+c_waltham_adj;Walthamian;;walthamer;;;;;;;;;;;x
+c_wangford;Wangford;Wangford;Wangford;;Wangford;;;;;;;;;x
+c_wangford_adj;Wangfordian;;wangforder;;;;;;;;;;;x
+c_wantage;Wantage;Wantage;Wantage;;Wantage;;;;;;;;;x
+c_wantage_adj;Wantagean;;wantager;;;;;;;;;;;x
+c_wargrave;Wargrave;Wargrave;Wargrave;;Wargrave;;;;;;;;;x
+c_wargrave_adj;Wargravean;;wargraver;;;;;;;;;;;x
+c_warminster;Warminster;Warminster;Warminster;;Warminster;;;;;;;;;x
+c_warminster_adj;Warminsterian;;warminsterer;;;;;;;;;;;x
+c_warmundestrou;Warmundestrou;Warmundestrou;Warmundestrou;;Warmundestrou;;;;;;;;;x
+c_warmundestrou_adj;Warmundestrian;;warmundestrer;;;;;;;;;;;x
+c_warwick;Warwick;Warwick;Warwick;;Warwick;;;;;;;;;x
+c_warwick_adj;Warwickian;;warwicker;;;;;;;;;;;x
+c_wayland;Wayland;Wayland;Wayland;;Wayland;;;;;;;;;x
+c_wayland_adj;Waylandian;;waylander;;;;;;;;;;;x
+c_webtree;Webtree;Webtree;Webtree;;Webtree;;;;;;;;;x
+c_webtree_adj;Webtreean;;webtrer;;;;;;;;;;;x
+c_well;Well;Well;Well;;Well;;;;;;;;;x
+c_well_adj;Wellian;;weller;;;;;;;;;;;x
+c_wellow;Wellow;Wellow;Wellow;;Wellow;;;;;;;;;x
+c_wellow_adj;Wellowian;;wellower;;;;;;;;;;;x
+c_wells;Wells;Wells;Wells;;Wells;;;;;;;;;x
+c_wells_adj;Wellsian;;wellser;;;;;;;;;;;x
+c_wenlock;Wenlock;Wenlock;Wenlock;;Wenlock;;;;;;;;;x
+c_wenlock_adj;Wenlockian;;wenlocker;;;;;;;;;;;x
+c_wentloog;Wentloog;Wentloog;Wentloog;;Wentloog;;;;;;;;;x
+c_wentloog_adj;Wentloogian;;wentlooger;;;;;;;;;;;x
+c_west_budleigh;West Budleigh;West Budleigh;West Budleigh;;West Budleigh;;;;;;;;;x
+c_west_budleigh_adj;West Budleighian;;West Budleigher;;;;;;;;;;;x
+c_west_bury;West Bury;West Bury;West Bury;;West Bury;;;;;;;;;x
+c_west_bury_adj;West Burian;;West Burer;;;;;;;;;;;x
+c_west_coquetdale;West Coquetdale;West Coquetdale;West Coquetdale;;West Coquetdale;;;;;;;;;x
+c_west_coquetdale_adj;West Coquetdalean;;West Coquetdaler;;;;;;;;;;;x
+c_west_derby;West Derby;West Derby;West Derby;;West Derby;;;;;;;;;x
+c_west_derby_adj;West Derbian;;West Derber;;;;;;;;;;;x
+c_west_eastwrith;West Eastwrith;West Eastwrith;West Eastwrith;;West Eastwrith;;;;;;;;;x
+c_west_eastwrith_adj;West Eastwrithian;;West Eastwrither;;;;;;;;;;;x
+c_west_flegg;West Flegg;West Flegg;West Flegg;;West Flegg;;;;;;;;;x
+c_west_flegg_adj;West Fleggian;;West Flegger;;;;;;;;;;;x
+c_west_goscote;West Goscote;West Goscote;West Goscote;;West Goscote;;;;;;;;;x
+c_west_goscote_adj;West Goscotean;;West Goscoter;;;;;;;;;;;x
+c_west_grinstead;West Grinstead;West Grinstead;West Grinstead;;West Grinstead;;;;;;;;;x
+c_west_grinstead_adj;West Grinsteadian;;West Grinsteader;;;;;;;;;;;x
+c_west_langbaurgh;West Langbaurgh;West Langbaurgh;West Langbaurgh;;West Langbaurgh;;;;;;;;;x
+c_west_langbaurgh_adj;West Langbaurghian;;West Langbaurgher;;;;;;;;;;;x
+c_west_medina;West Medina;West Medina;West Medina;;West Medina;;;;;;;;;x
+c_west_medina_adj;West Medinan;;West Mediner;;;;;;;;;;;x
+c_west_scarsdale;West Scarsdale;West Scarsdale;West Scarsdale;;West Scarsdale;;;;;;;;;x
+c_west_scarsdale_adj;West Scarsdalean;;West Scarsdaler;;;;;;;;;;;x
+c_west_staincliffe;West Staincliffe;West Staincliffe;West Staincliffe;;West Staincliffe;;;;;;;;;x
+c_west_staincliffe_adj;West Staincliffean;;West Staincliffer;;;;;;;;;;;x
+c_west_ward;West Ward;West Ward;West Ward;;West Ward;;;;;;;;;x
+c_west_ward_adj;West Wardian;;West Warder;;;;;;;;;;;x
+c_west_wivel;West Wivel;West Wivel;West Wivel;;West Wivel;;;;;;;;;x
+c_west_wivel_adj;West Wivelian;;West Wiveler;;;;;;;;;;;x
+c_westbourne;Westbourne;Westbourne;Westbourne;;Westbourne;;;;;;;;;x
+c_westbourne_adj;Westbournean;;westbourner;;;;;;;;;;;x
+c_westbury;Westbury;Westbury;Westbury;;Westbury;;;;;;;;;x
+c_westbury_adj;Westburian;;westburer;;;;;;;;;;;x
+c_westerham;Westerham;Westerham;Westerham;;Westerham;;;;;;;;;x
+c_westerham_adj;Westerhamian;;westerhamer;;;;;;;;;;;x
+c_westgate;Westgate;Westgate;Westgate;;Westgate;;;;;;;;;x
+c_westgate_adj;Westgatean;;westgater;;;;;;;;;;;x
+c_wetherley;Wetherley;Wetherley;Wetherley;;Wetherley;;;;;;;;;x
+c_wetherley_adj;Wetherleian;;wetherleer;;;;;;;;;;;x
+c_whalley;Whalley;Whalley;Whalley;;Whalley;;;;;;;;;x
+c_whalley_adj;Whalleian;;whalleer;;;;;;;;;;;x
+c_wherwell;Wherwell;Wherwell;Wherwell;;Wherwell;;;;;;;;;x
+c_wherwell_adj;Wherwellian;;wherweller;;;;;;;;;;;x
+c_whippingham;Whippingham;Whippingham;Whippingham;;Whippingham;;;;;;;;;x
+c_whippingham_adj;Whippinghamian;;whippinghamer;;;;;;;;;;;x
+c_whitby_strand;Whitby Strand;Whitby Strand;Whitby Strand;;Whitby Strand;;;;;;;;;x
+c_whitby_strand_adj;Whitby Strandian;;Whitby Strander;;;;;;;;;;;x
+c_whitchurch_canonicorum;Whitchurch Canonicorum;Whitchurch Canonicorum;Whitchurch Canonicorum;;Whitchurch Canonicorum;;;;;;;;;x
+c_whitchurch_canonicorum_adj;Whitchurch Canonicorumian;;Whitchurch Canonicorumer;;;;;;;;;;;x
+c_whiteway;Whiteway;Whiteway;Whiteway;;Whiteway;;;;;;;;;x
+c_whiteway_adj;Whitewaian;;whitewaer;;;;;;;;;;;x
+c_whitley;Whitley;Whitley;Whitley;;Whitley;;;;;;;;;x
+c_whitley_adj;Whitleian;;whitleer;;;;;;;;;;;x
+c_whitstable;Whitstable;Whitstable;Whitstable;;Whitstable;;;;;;;;;x
+c_whitstable_adj;Whitstablean;;whitstabler;;;;;;;;;;;x
+c_whitstone;Whitstone;Whitstone;Whitstone;;Whitstone;;;;;;;;;x
+c_whitstone_adj;Whitstonean;;whitstoner;;;;;;;;;;;x
+c_whittlesey;Whittlesey;Whittlesey;Whittlesey;;Whittlesey;;;;;;;;;x
+c_whittlesey_adj;Whittleseian;;whittleseer;;;;;;;;;;;x
+c_whittlesford;Whittlesford;Whittlesford;Whittlesford;;Whittlesford;;;;;;;;;x
+c_whittlesford_adj;Whittlesfordian;;whittlesforder;;;;;;;;;;;x
+c_whorwellsdown;Whorwellsdown;Whorwellsdown;Whorwellsdown;;Whorwellsdown;;;;;;;;;x
+c_whorwellsdown_adj;Whorwellsdownian;;whorwellsdowner;;;;;;;;;;;x
+c_wigmore;Wigmore;Wigmore;Wigmore;;Wigmore;;;;;;;;;x
+c_wigmore_adj;Wigmorean;;wigmorer;;;;;;;;;;;x
+c_wilaveston;Wilaveston;Wilaveston;Wilaveston;;Wilaveston;;;;;;;;;x
+c_wilaveston_adj;Wilavestonian;;wilavestoner;;;;;;;;;;;x
+c_wilford;Wilford;Wilford;Wilford;;Wilford;;;;;;;;;x
+c_wilford_adj;Wilfordian;;wilforder;;;;;;;;;;;x
+c_willey;Willey;Willey;Willey;;Willey;;;;;;;;;x
+c_willey_adj;Willeian;;willeer;;;;;;;;;;;x
+c_willingdon;Willingdon;Willingdon;Willingdon;;Willingdon;;;;;;;;;x
+c_willingdon_adj;Willingdonian;;willingdoner;;;;;;;;;;;x
+c_williton;Williton;Williton;Williton;;Williton;;;;;;;;;x
+c_williton_adj;Willitonian;;willitoner;;;;;;;;;;;x
+c_willybrook;Willybrook;Willybrook;Willybrook;;Willybrook;;;;;;;;;x
+c_willybrook_adj;Willybrookian;;willybrooker;;;;;;;;;;;x
+c_wilton;Wilton;Wilton;Wilton;;Wilton;;;;;;;;;x
+c_wilton_adj;Wiltonian;;wiltoner;;;;;;;;;;;x
+c_wimborne;Wimborne;Wimborne;Wimborne;;Wimborne;;;;;;;;;x
+c_wimborne_adj;Wimbornean;;wimborner;;;;;;;;;;;x
+c_winchelsea;Winchelsea;Winchelsea;Winchelsea;;Winchelsea;;;;;;;;;x
+c_winchelsea_adj;Winchelsean;;winchelser;;;;;;;;;;;x
+c_windsor;Windsor;Windsor;Windsor;;Windsor;;;;;;;;;x
+c_windsor_adj;Windsorian;;windsorer;;;;;;;;;;;x
+c_winfrith;Winfrith;Winfrith;Winfrith;;Winfrith;;;;;;;;;x
+c_winfrith_adj;Winfrithian;;winfrither;;;;;;;;;;;x
+c_wingham;Wingham;Wingham;Wingham;;Wingham;;;;;;;;;x
+c_wingham_adj;Winghamian;;winghamer;;;;;;;;;;;x
+c_winnibriggs;Winnibriggs;Winnibriggs;Winnibriggs;;Winnibriggs;;;;;;;;;x
+c_winnibriggs_adj;Winnibriggsian;;winnibriggser;;;;;;;;;;;x
+c_winstree;Winstree;Winstree;Winstree;;Winstree;;;;;;;;;x
+c_winstree_adj;Winstreean;;winstrer;;;;;;;;;;;x
+c_winterstoke;Winterstoke;Winterstoke;Winterstoke;;Winterstoke;;;;;;;;;x
+c_winterstoke_adj;Winterstokean;;winterstoker;;;;;;;;;;;x
+c_winwick;Winwick;Winwick;Winwick;;Winwick;;;;;;;;;x
+c_winwick_adj;Winwickian;;winwicker;;;;;;;;;;;x
+c_wirksworth;Wirksworth;Wirksworth;Wirksworth;;Wirksworth;;;;;;;;;x
+c_wirksworth_adj;Wirksworthian;;wirksworther;;;;;;;;;;;x
+c_wisbech;Wisbech;Wisbech;Wisbech;;Wisbech;;;;;;;;;x
+c_wisbech_adj;Wisbechian;;wisbecher;;;;;;;;;;;x
+c_witham;Witham;Witham;Witham;;Witham;;;;;;;;;x
+c_witham_adj;Withamian;;withamer;;;;;;;;;;;x
+c_witheridge;Witheridge;Witheridge;Witheridge;;Witheridge;;;;;;;;;x
+c_witheridge_adj;Witheridgean;;witheridger;;;;;;;;;;;x
+c_wittery;Wittery;Wittery;Wittery;;Wittery;;;;;;;;;x
+c_wittery_adj;Witterian;;witterer;;;;;;;;;;;x
+c_wixamtree;Wixamtree;Wixamtree;Wixamtree;;Wixamtree;;;;;;;;;x
+c_wixamtree_adj;Wixamtreean;;wixamtrer;;;;;;;;;;;x
+c_woking;Woking;Woking;Woking;;Woking;;;;;;;;;x
+c_woking_adj;Wokingian;;wokinger;;;;;;;;;;;x
+c_wolfhay;Wolfhay;Wolfhay;Wolfhay;;Wolfhay;;;;;;;;;x
+c_wolfhay_adj;Wolfhaian;;wolfhaer;;;;;;;;;;;x
+c_wolphy;Wolphy;Wolphy;Wolphy;;Wolphy;;;;;;;;;x
+c_wolphy_adj;Wolphian;;wolpher;;;;;;;;;;;x
+c_wonford;Wonford;Wonford;Wonford;;Wonford;;;;;;;;;x
+c_wonford_adj;Wonfordian;;wonforder;;;;;;;;;;;x
+c_worksop;Worksop;Worksop;Worksop;;Worksop;;;;;;;;;x
+c_worksop_adj;Worksopian;;worksoper;;;;;;;;;;;x
+c_wormelow;Wormelow;Wormelow;Wormelow;;Wormelow;;;;;;;;;x
+c_wormelow_adj;Wormelowian;;wormelower;;;;;;;;;;;x
+c_wotton;Wotton;Wotton;Wotton;;Wotton;;;;;;;;;x
+c_wotton_adj;Wottonian;;wottoner;;;;;;;;;;;x
+c_wraggoe;Wraggoe;Wraggoe;Wraggoe;;Wraggoe;;;;;;;;;x
+c_wraggoe_adj;Wraggoean;;wragger;;;;;;;;;;;x
+c_wrandike;Wrandike;Wrandike;Wrandike;;Wrandike;;;;;;;;;x
+c_wrandike_adj;Wrandikean;;wrandiker;;;;;;;;;;;x
+c_wrockwardine;Wrockwardine;Wrockwardine;Wrockwardine;;Wrockwardine;;;;;;;;;x
+c_wrockwardine_adj;Wrockwardinean;;wrockwardiner;;;;;;;;;;;x
+c_wrotham;Wrotham;Wrotham;Wrotham;;Wrotham;;;;;;;;;x
+c_wrotham_adj;Wrothamian;;wrothamer;;;;;;;;;;;x
+c_wye;Wye;Wye;Wye;;Wye;;;;;;;;;x
+c_wye_adj;Wyean;;wer;;;;;;;;;;;x
+c_wymersley;Wymersley;Wymersley;Wymersley;;Wymersley;;;;;;;;;x
+c_wymersley_adj;Wymersleian;;wymersleer;;;;;;;;;;;x
+c_wyndham;Wyndham;Wyndham;Wyndham;;Wyndham;;;;;;;;;x
+c_wyndham_adj;Wyndhamian;;wyndhamer;;;;;;;;;;;x
+c_yale;Yale;Yale;Yale;;Yale;;;;;;;;;x
+c_yale_adj;Yalean;;yaler;;;;;;;;;;;x
+c_yarborough;Yarborough;Yarborough;Yarborough;;Yarborough;;;;;;;;;x
+c_yarborough_adj;Yarboroughian;;yarborougher;;;;;;;;;;;x
+c_yardley;Yardley;Yardley;Yardley;;Yardley;;;;;;;;;x
+c_yardley_adj;Yardleian;;yardleer;;;;;;;;;;;x
+c_yetminster;Yetminster;Yetminster;Yetminster;;Yetminster;;;;;;;;;x
+c_yetminster_adj;Yetminsterian;;yetminsterer;;;;;;;;;;;x
+c_york;York;York;York;;York;;;;;;;;;x
+c_york_adj;Yorkian;;yorker;;;;;;;;;;;x
+c_younsmere;Younsmere;Younsmere;Younsmere;;Younsmere;;;;;;;;;x
+c_younsmere_adj;Younsmerean;;younsmerer;;;;;;;;;;;x
+c_ystumanner;Ystumanner;Ystumanner;Ystumanner;;Ystumanner;;;;;;;;;x
+c_ystumanner_adj;Ystumannerian;;ystumannerer;;;;;;;;;;;x
+#SCOTLAND
+c_aberfoyle;Aberfoyle;Aberfoyle;Aberfoyle;;Aberfoyle;;;;;;;;;x
+c_aberfoyle_adj;Aberfoylean;;aberfoyler;;;;;;;;;;;x
+c_blackford;Blackford;Blackford;Blackford;;Blackford;;;;;;;;;x
+c_blackford_adj;Blackfordian;;blackforder;;;;;;;;;;;x
+c_callander;Callander;Callander;Callander;;Callander;;;;;;;;;x
+c_callander_adj;Callanderian;;callanderer;;;;;;;;;;;x
+c_comrie;Comrie;Comrie;Comrie;;Comrie;;;;;;;;;x
+c_comrie_adj;Comriean;;comrer;;;;;;;;;;;x
+c_crieff;Crieff;Crieff;Crieff;;Crieff;;;;;;;;;x
+c_crieff_adj;Crieffian;;crieffer;;;;;;;;;;;x
+c_dunblane;Dunblane;Dunblane;Dunblane;;Dunblane;;;;;;;;;x
+c_dunblane_adj;Dunblanean;;dunblaner;;;;;;;;;;;x
+c_dunning;Dunning;Dunning;Dunning;;Dunning;;;;;;;;;x
+c_dunning_adj;Dunningian;;dunninger;;;;;;;;;;;x
+c_errol;Errol;Errol;Errol;;Errol;;;;;;;;;x
+c_errol_adj;Errolian;;erroler;;;;;;;;;;;x
+c_killin;Killin;Killin;Killin;;Killin;;;;;;;;;x
+c_killin_adj;Killinian;;killiner;;;;;;;;;;;x
+c_scone;Scone;Scone;Scone;;Scone;;;;;;;;;x
+c_scone_adj;Sconean;;sconer;;;;;;;;;;;x
+
+c_eday;Eday;Eday;Eday;;Eday;;;;;;;;;x
+c_eday_adj;Edaian;;edaer;;;;;;;;;;;x
+c_evie;Evie;Evie;Evie;;Evie;;;;;;;;;x
+c_evie_adj;Eviean;;ever;;;;;;;;;;;x
+c_fair_isle;Fair Isle;Fair Isle;Fair Isle;;Fair Isle;;;;;;;;;x
+c_fair_isle_adj;Fair Islean;;Fair Isler;;;;;;;;;;;x
+c_hoy;Hoy;Hoy;Hoy;;Hoy;;;;;;;;;x
+c_hoy_adj;Hoian;;hoer;;;;;;;;;;;x
+c_mainland;Mainland;Mainland;Mainland;;Mainland;;;;;;;;;x
+c_mainland_adj;Mainlandian;;mainlander;;;;;;;;;;;x
+c_north_ronaldsay;North Ronaldsay;North Ronaldsay;North Ronaldsay;;North Ronaldsay;;;;;;;;;x
+c_north_ronaldsay_adj;North Ronaldsaian;;North Ronaldsaer;;;;;;;;;;;x
+c_rousay;Rousay;Rousay;Rousay;;Rousay;;;;;;;;;x
+c_rousay_adj;Rousaian;;rousaer;;;;;;;;;;;x
+c_sanday;Sanday;Sanday;Sanday;;Sanday;;;;;;;;;x
+c_sanday_adj;Sandaian;;sandaer;;;;;;;;;;;x
+c_shapinsay;Shapinsay;Shapinsay;Shapinsay;;Shapinsay;;;;;;;;;x
+c_shapinsay_adj;Shapinsaian;;shapinsaer;;;;;;;;;;;x
+c_south_ronaldsay;South Ronaldsay;South Ronaldsay;South Ronaldsay;;South Ronaldsay;;;;;;;;;x
+c_south_ronaldsay_adj;South Ronaldsaian;;South Ronaldsaer;;;;;;;;;;;x
+c_stronsay;Stronsay;Stronsay;Stronsay;;Stronsay;;;;;;;;;x
+c_stronsay_adj;Stronsaian;;stronsaer;;;;;;;;;;;x
+c_toab;Toab;Toab;Toab;;Toab;;;;;;;;;x
+c_toab_adj;Toabian;;toaber;;;;;;;;;;;x
+c_twatt;Twatt;Twatt;Twatt;;Twatt;;;;;;;;;x
+c_twatt_adj;Twattian;;twatter;;;;;;;;;;;x
+c_walls;Walls;Walls;Walls;;Walls;;;;;;;;;x
+c_walls_adj;Wallsian;;wallser;;;;;;;;;;;x
+c_westray;Westray;Westray;Westray;;Westray;;;;;;;;;x
+c_westray_adj;Westraian;;westraer;;;;;;;;;;;x
+
+c_bower;Bower;Bower;Bower;;Bower;;;;;;;;;x
+c_bower_adj;Bowerian;;bowerer;;;;;;;;;;;x
+c_canisbay;Canisbay;Canisbay;Canisbay;;Canisbay;;;;;;;;;x
+c_canisbay_adj;Canisbaian;;canisbaer;;;;;;;;;;;x
+c_halkirk;Halkirk;Halkirk;Halkirk;;Halkirk;;;;;;;;;x
+c_halkirk_adj;Halkirkian;;halkirker;;;;;;;;;;;x
+c_latheron;Latheron;Latheron;Latheron;;Latheron;;;;;;;;;x
+c_latheron_adj;Latheronian;;latheroner;;;;;;;;;;;x
+c_reay;Reay;Reay;Reay;;Reay;;;;;;;;;x
+c_reay_adj;Reaian;;reaer;;;;;;;;;;;x
+c_wick;Wick;Wick;Wick;;Wick;;;;;;;;;x
+c_wick_adj;Wickian;;wicker;;;;;;;;;;;x
+
+c_assynt;Assynt;Assynt;Assynt;;Assynt;;;;;;;;;x
+c_assynt_adj;Assyntian;;assynter;;;;;;;;;;;x
+c_clyne;Clyne;Clyne;Clyne;;Clyne;;;;;;;;;x
+c_clyne_adj;Clynean;;clyner;;;;;;;;;;;x
+c_creich;Creich;Creich;Creich;;Creich;;;;;;;;;x
+c_creich_adj;Creichian;;creicher;;;;;;;;;;;x
+c_dornoch;Dornoch;Dornoch;Dornoch;;Dornoch;;;;;;;;;x
+c_dornoch_adj;Dornochian;;dornocher;;;;;;;;;;;x
+c_durness;Durness;Durness;Durness;;Durness;;;;;;;;;x
+c_durness_adj;Durnessian;;durnesser;;;;;;;;;;;x
+c_eddrachilles;Eddrachilles;Eddrachilles;Eddrachilles;;Eddrachilles;;;;;;;;;x
+c_eddrachilles_adj;Eddrachillesian;;eddrachilleser;;;;;;;;;;;x
+c_farr;Farr;Farr;Farr;;Farr;;;;;;;;;x
+c_farr_adj;Farrian;;farrer;;;;;;;;;;;x
+c_golspie;Golspie;Golspie;Golspie;;Golspie;;;;;;;;;x
+c_golspie_adj;Golspiean;;golsper;;;;;;;;;;;x
+c_kildonon;Kildonon;Kildonon;Kildonon;;Kildonon;;;;;;;;;x
+c_kildonon_adj;Kildononian;;kildononer;;;;;;;;;;;x
+c_lairg;Lairg;Lairg;Lairg;;Lairg;;;;;;;;;x
+c_lairg_adj;Lairgian;;lairger;;;;;;;;;;;x
+c_loth;Loth;Loth;Loth;;Loth;;;;;;;;;x
+c_loth_adj;Lothian;;lother;;;;;;;;;;;x
+c_robart;Robart;Robart;Robart;;Robart;;;;;;;;;x
+c_robart_adj;Robartian;;robarter;;;;;;;;;;;x
+c_tongue;Tongue;Tongue;Tongue;;Tongue;;;;;;;;;x
+c_tongue_adj;Tonguean;;tonger;;;;;;;;;;;x
+
+c_barra;Barra;Barra;Barra;;Barra;;;;;;;;;x
+c_barra_adj;Barran;;barrer;;;;;;;;;;;x
+c_benbecula;Benbecula;Benbecula;Benbecula;;Benbecula;;;;;;;;;x
+c_benbecula_adj;Benbeculan;;benbeculer;;;;;;;;;;;x
+c_harris;Harris;Harris;Harris;;Harris;;;;;;;;;x
+c_harris_adj;Harrisian;;harriser;;;;;;;;;;;x
+c_hirta;Hirta;Hirta;Hirta;;Hirta;;;;;;;;;x
+c_hirta_adj;Hirtan;;hirter;;;;;;;;;;;x
+c_isle_of_canna;Isle of Canna;Isle of Canna;Isle of Canna;;Isle of Canna;;;;;;;;;x
+c_isle_of_canna_adj;Isle of Cannan;;Isle of Canner;;;;;;;;;;;x
+c_isle_of_eigg;Isle of Eigg;Isle of Eigg;Isle of Eigg;;Isle of Eigg;;;;;;;;;x
+c_isle_of_eigg_adj;Isle of Eiggian;;Isle of Eigger;;;;;;;;;;;x
+c_isle_of_rum;Isle of Rum;Isle of Rum;Isle of Rum;;Isle of Rum;;;;;;;;;x
+c_isle_of_rum_adj;Isle of Rumian;;Isle of Rumer;;;;;;;;;;;x
+c_lewis;Lewis;Lewis;Lewis;;Lewis;;;;;;;;;x
+c_lewis_adj;Lewisian;;lewiser;;;;;;;;;;;x
+c_north_skye;North Skye;North Skye;North Skye;;North Skye;;;;;;;;;x
+c_north_skye_adj;North Skyean;;North Sker;;;;;;;;;;;x
+c_north_uist;North Uist;North Uist;North Uist;;North Uist;;;;;;;;;x
+c_north_uist_adj;North Uistian;;North Uister;;;;;;;;;;;x
+c_raasay;Raasay;Raasay;Raasay;;Raasay;;;;;;;;;x
+c_raasay_adj;Raasaian;;raasaer;;;;;;;;;;;x
+c_south_skye;South Skye;South Skye;South Skye;;South Skye;;;;;;;;;x
+c_south_skye_adj;South Skyean;;South Sker;;;;;;;;;;;x
+c_south_uist;South Uist;South Uist;South Uist;;South Uist;;;;;;;;;x
+c_south_uist_adj;South Uistian;;South Uister;;;;;;;;;;;x
+
+c_ardgour;Ardgour;Ardgour;Ardgour;;Ardgour;;;;;;;;;x
+c_ardgour_adj;Ardgourian;;ardgourer;;;;;;;;;;;x
+c_ardnamurchan;Ardnamurchan;Ardnamurchan;Ardnamurchan;;Ardnamurchan;;;;;;;;;x
+c_ardnamurchan_adj;Ardnamurchanian;;ardnamurchaner;;;;;;;;;;;x
+c_bute;Bute;Bute;Bute;;Bute;;;;;;;;;x
+c_bute_adj;Butean;;buter;;;;;;;;;;;x
+c_colonsay;Colonsay;Colonsay;Colonsay;;Colonsay;;;;;;;;;x
+c_colonsay_adj;Colonsaian;;colonsaer;;;;;;;;;;;x
+c_east_islay;East Islay;East Islay;East Islay;;East Islay;;;;;;;;;x
+c_east_islay_adj;East Islaian;;East Islaer;;;;;;;;;;;x
+c_gigha;Gigha;Gigha;Gigha;;Gigha;;;;;;;;;x
+c_gigha_adj;Gighan;;gigher;;;;;;;;;;;x
+c_great_cumbrae;Great Cumbrae;Great Cumbrae;Great Cumbrae;;Great Cumbrae;;;;;;;;;x
+c_great_cumbrae_adj;Great Cumbraean;;Great Cumbrer;;;;;;;;;;;x
+c_isle_of_arran;Isle of Arran;Isle of Arran;Isle of Arran;;Isle of Arran;;;;;;;;;x
+c_isle_of_arran_adj;Isle of Arranian;;Isle of Arraner;;;;;;;;;;;x
+c_isle_of_coll;Isle of Coll;Isle of Coll;Isle of Coll;;Isle of Coll;;;;;;;;;x
+c_isle_of_coll_adj;Isle of Collian;;Isle of Coller;;;;;;;;;;;x
+c_isle_of_mull;Isle of Mull;Isle of Mull;Isle of Mull;;Isle of Mull;;;;;;;;;x
+c_isle_of_mull_adj;Isle of Mullian;;Isle of Muller;;;;;;;;;;;x
+c_isle_of_tiree;Isle of Tiree;Isle of Tiree;Isle of Tiree;;Isle of Tiree;;;;;;;;;x
+c_isle_of_tiree_adj;Isle of Tireean;;Isle of Tirer;;;;;;;;;;;x
+c_lower_argyll;Lower Argyll;Lower Argyll;Lower Argyll;;Lower Argyll;;;;;;;;;x
+c_lower_argyll_adj;Lower Argyllian;;Lower Argyller;;;;;;;;;;;x
+c_mid_argyll;Mid Argyll;Mid Argyll;Mid Argyll;;Mid Argyll;;;;;;;;;x
+c_mid_argyll_adj;Mid Argyllian;;Mid Argyller;;;;;;;;;;;x
+c_morvern;Morvern;Morvern;Morvern;;Morvern;;;;;;;;;x
+c_morvern_adj;Morvernian;;morverner;;;;;;;;;;;x
+c_north_jura;North Jura;North Jura;North Jura;;North Jura;;;;;;;;;x
+c_north_jura_adj;North Juran;;North Jurer;;;;;;;;;;;x
+c_north_kintyre;North Kintyre;North Kintyre;North Kintyre;;North Kintyre;;;;;;;;;x
+c_north_kintyre_adj;North Kintyrean;;North Kintyrer;;;;;;;;;;;x
+c_north_lorn;North Lorn;North Lorn;North Lorn;;North Lorn;;;;;;;;;x
+c_north_lorn_adj;North Lornian;;North Lorner;;;;;;;;;;;x
+c_north_mull;North Mull;North Mull;North Mull;;North Mull;;;;;;;;;x
+c_north_mull_adj;North Mullian;;North Muller;;;;;;;;;;;x
+c_oban;Oban;Oban;Oban;;Oban;;;;;;;;;x
+c_oban_adj;Obanian;;obaner;;;;;;;;;;;x
+c_scarba;Scarba;Scarba;Scarba;;Scarba;;;;;;;;;x
+c_scarba_adj;Scarban;;scarber;;;;;;;;;;;x
+c_south_jura;South Jura;South Jura;South Jura;;South Jura;;;;;;;;;x
+c_south_jura_adj;South Juran;;South Jurer;;;;;;;;;;;x
+c_south_kintyre;South Kintyre;South Kintyre;South Kintyre;;South Kintyre;;;;;;;;;x
+c_south_kintyre_adj;South Kintyrean;;South Kintyrer;;;;;;;;;;;x
+c_west_islay;West Islay;West Islay;West Islay;;West Islay;;;;;;;;;x
+c_west_islay_adj;West Islaian;;West Islaer;;;;;;;;;;;x
+
+c_andreas;Andreas;Andreas;Andreas;;Andreas;;;;;;;;;x
+c_andreas_adj;Andreasian;;andreaser;;;;;;;;;;;x
+c_arbory;Arbory;Arbory;Arbory;;Arbory;;;;;;;;;x
+c_arbory_adj;Arborian;;arborer;;;;;;;;;;;x
+c_ballaugh;Ballaugh;Ballaugh;Ballaugh;;Ballaugh;;;;;;;;;x
+c_ballaugh_adj;Ballaughian;;ballaugher;;;;;;;;;;;x
+c_braddan;Braddan;Braddan;Braddan;;Braddan;;;;;;;;;x
+c_braddan_adj;Braddanian;;braddaner;;;;;;;;;;;x
+c_bride;Bride;Bride;Bride;;Bride;;;;;;;;;x
+c_bride_adj;Bridean;;brider;;;;;;;;;;;x
+c_douglas;Douglas;Douglas;Douglas;;Douglas;;;;;;;;;x
+c_douglas_adj;Douglasian;;douglaser;;;;;;;;;;;x
+c_german;German;German;German;;German;;;;;;;;;x
+c_german_adj;Germanian;;germaner;;;;;;;;;;;x
+c_jurby;Jurby;Jurby;Jurby;;Jurby;;;;;;;;;x
+c_jurby_adj;Jurbian;;jurber;;;;;;;;;;;x
+c_lezayre;Lezayre;Lezayre;Lezayre;;Lezayre;;;;;;;;;x
+c_lezayre_adj;Lezayrean;;lezayrer;;;;;;;;;;;x
+c_lonan;Lonan;Lonan;Lonan;;Lonan;;;;;;;;;x
+c_lonan_adj;Lonanian;;lonaner;;;;;;;;;;;x
+c_malew;Malew;Malew;Malew;;Malew;;;;;;;;;x
+c_malew_adj;Malewian;;malewer;;;;;;;;;;;x
+c_marown;Marown;Marown;Marown;;Marown;;;;;;;;;x
+c_marown_adj;Marownian;;marowner;;;;;;;;;;;x
+c_maughold;Maughold;Maughold;Maughold;;Maughold;;;;;;;;;x
+c_maughold_adj;Maugholdian;;maugholder;;;;;;;;;;;x
+c_michael;Michael;Michael;Michael;;Michael;;;;;;;;;x
+c_michael_adj;Michaelian;;michaeler;;;;;;;;;;;x
+c_onchan;Onchan;Onchan;Onchan;;Onchan;;;;;;;;;x
+c_onchan_adj;Onchanian;;onchaner;;;;;;;;;;;x
+c_patrick;Patrick;Patrick;Patrick;;Patrick;;;;;;;;;x
+c_patrick_adj;Patrickian;;patricker;;;;;;;;;;;x
+c_peel;Peel;Peel;Peel;;Peel;;;;;;;;;x
+c_peel_adj;Peelian;;peeler;;;;;;;;;;;x
+c_ramsey;Ramsey;Ramsey;Ramsey;;Ramsey;;;;;;;;;x
+c_ramsey_adj;Ramseian;;ramseer;;;;;;;;;;;x
+c_rushen;Rushen;Rushen;Rushen;;Rushen;;;;;;;;;x
+c_rushen_adj;Rushenian;;rushener;;;;;;;;;;;x
+c_santon;Santon;Santon;Santon;;Santon;;;;;;;;;x
+c_santon_adj;Santonian;;santoner;;;;;;;;;;;x
+
+c_barr;Barr;Barr;Barr;;Barr;;;;;;;;;x
+c_barr_adj;Barrian;;barrer;;;;;;;;;;;x
+c_borgue;Borgue;Borgue;Borgue;;Borgue;;;;;;;;;x
+c_borgue_adj;Borguean;;borger;;;;;;;;;;;x
+c_buittle;Buittle;Buittle;Buittle;;Buittle;;;;;;;;;x
+c_buittle_adj;Buittlean;;buittler;;;;;;;;;;;x
+c_colmonell;Colmonell;Colmonell;Colmonell;;Colmonell;;;;;;;;;x
+c_colmonell_adj;Colmonellian;;colmoneller;;;;;;;;;;;x
+c_coylton;Coylton;Coylton;Coylton;;Coylton;;;;;;;;;x
+c_coylton_adj;Coyltonian;;coyltoner;;;;;;;;;;;x
+c_crossmichael;Crossmichael;Crossmichael;Crossmichael;;Crossmichael;;;;;;;;;x
+c_crossmichael_adj;Crossmichaelian;;crossmichaeler;;;;;;;;;;;x
+c_dalry;Dalry;Dalry;Dalry;;Dalry;;;;;;;;;x
+c_dalry_adj;Dalrian;;dalrer;;;;;;;;;;;x
+c_irongray;Irongray;Irongray;Irongray;;Irongray;;;;;;;;;x
+c_irongray_adj;Irongraian;;irongraer;;;;;;;;;;;x
+c_kells;Kells;Kells;Kells;;Kells;;;;;;;;;x
+c_kells_adj;Kellsian;;kellser;;;;;;;;;;;x
+c_kelton;Kelton;Kelton;Kelton;;Kelton;;;;;;;;;x
+c_kelton_adj;Keltonian;;keltoner;;;;;;;;;;;x
+c_kirkbean;Kirkbean;Kirkbean;Kirkbean;;Kirkbean;;;;;;;;;x
+c_kirkbean_adj;Kirkbeanian;;kirkbeaner;;;;;;;;;;;x
+c_kirkcolm;Kirkcolm;Kirkcolm;Kirkcolm;;Kirkcolm;;;;;;;;;x
+c_kirkcolm_adj;Kirkcolmian;;kirkcolmer;;;;;;;;;;;x
+c_kirkcowan;Kirkcowan;Kirkcowan;Kirkcowan;;Kirkcowan;;;;;;;;;x
+c_kirkcowan_adj;Kirkcowanian;;kirkcowaner;;;;;;;;;;;x
+c_kirkmabreck;Kirkmabreck;Kirkmabreck;Kirkmabreck;;Kirkmabreck;;;;;;;;;x
+c_kirkmabreck_adj;Kirkmabreckian;;kirkmabrecker;;;;;;;;;;;x
+c_kirkmaiden;Kirkmaiden;Kirkmaiden;Kirkmaiden;;Kirkmaiden;;;;;;;;;x
+c_kirkmaiden_adj;Kirkmaidenian;;kirkmaidener;;;;;;;;;;;x
+c_maybole;Maybole;Maybole;Maybole;;Maybole;;;;;;;;;x
+c_maybole_adj;Maybolean;;mayboler;;;;;;;;;;;x
+c_new_luce;New Luce;New Luce;New Luce;;New Luce;;;;;;;;;x
+c_new_luce_adj;New Lucean;;New Lucer;;;;;;;;;;;x
+c_old_luce;Old Luce;Old Luce;Old Luce;;Old Luce;;;;;;;;;x
+c_old_luce_adj;Old Lucean;;Old Lucer;;;;;;;;;;;x
+c_straiton;Straiton;Straiton;Straiton;;Straiton;;;;;;;;;x
+c_straiton_adj;Straitonian;;straitoner;;;;;;;;;;;x
+c_twynholm;Twynholm;Twynholm;Twynholm;;Twynholm;;;;;;;;;x
+c_twynholm_adj;Twynholmian;;twynholmer;;;;;;;;;;;x
+c_whithorn;Whithorn;Whithorn;Whithorn;;Whithorn;;;;;;;;;x
+c_whithorn_adj;Whithornian;;whithorner;;;;;;;;;;;x
+c_wigtown;Wigtown;Wigtown;Wigtown;;Wigtown;;;;;;;;;x
+c_wigtown_adj;Wigtownian;;wigtowner;;;;;;;;;;;x
+
+c_brydekirk;Brydekirk;Brydekirk;Brydekirk;;Brydekirk;;;;;;;;;x
+c_brydekirk_adj;Brydekirkian;;brydekirker;;;;;;;;;;;x
+c_caddonfoot;Caddonfoot;Caddonfoot;Caddonfoot;;Caddonfoot;;;;;;;;;x
+c_caddonfoot_adj;Caddonfootian;;caddonfooter;;;;;;;;;;;x
+c_canonbie;Canonbie;Canonbie;Canonbie;;Canonbie;;;;;;;;;x
+c_canonbie_adj;Canonbiean;;canonber;;;;;;;;;;;x
+c_dalton;Dalton;Dalton;Dalton;;Dalton;;;;;;;;;x
+c_dalton_adj;Daltonian;;daltoner;;;;;;;;;;;x
+c_drumelzier;Drumelzier;Drumelzier;Drumelzier;;Drumelzier;;;;;;;;;x
+c_drumelzier_adj;Drumelzierian;;drumelzierer;;;;;;;;;;;x
+c_dumfries;Dumfries;Dumfries;Dumfries;;Dumfries;;;;;;;;;x
+c_dumfries_adj;Dumfriesian;;dumfrieser;;;;;;;;;;;x
+c_dunscore;Dunscore;Dunscore;Dunscore;;Dunscore;;;;;;;;;x
+c_dunscore_adj;Dunscorean;;dunscorer;;;;;;;;;;;x
+c_eddleston;Eddleston;Eddleston;Eddleston;;Eddleston;;;;;;;;;x
+c_eddleston_adj;Eddlestonian;;eddlestoner;;;;;;;;;;;x
+c_ettrick;Ettrick;Ettrick;Ettrick;;Ettrick;;;;;;;;;x
+c_ettrick_adj;Ettrickian;;ettricker;;;;;;;;;;;x
+c_galashiels;Galashiels;Galashiels;Galashiels;;Galashiels;;;;;;;;;x
+c_galashiels_adj;Galashielsian;;galashielser;;;;;;;;;;;x
+c_glenholm;Glenholm;Glenholm;Glenholm;;Glenholm;;;;;;;;;x
+c_glenholm_adj;Glenholmian;;glenholmer;;;;;;;;;;;x
+c_hutton;Hutton;Hutton;Hutton;;Hutton;;;;;;;;;x
+c_hutton_adj;Huttonian;;huttoner;;;;;;;;;;;x
+c_innerleithen;Innerleithen;Innerleithen;Innerleithen;;Innerleithen;;;;;;;;;x
+c_innerleithen_adj;Innerleithenian;;innerleithener;;;;;;;;;;;x
+c_keir;Keir;Keir;Keir;;Keir;;;;;;;;;x
+c_keir_adj;Keirian;;keirer;;;;;;;;;;;x
+c_kirkconnel;Kirkconnel;Kirkconnel;Kirkconnel;;Kirkconnel;;;;;;;;;x
+c_kirkconnel_adj;Kirkconnelian;;kirkconneler;;;;;;;;;;;x
+c_kirkhope;Kirkhope;Kirkhope;Kirkhope;;Kirkhope;;;;;;;;;x
+c_kirkhope_adj;Kirkhopean;;kirkhoper;;;;;;;;;;;x
+c_kirkud;Kirkud;Kirkud;Kirkud;;Kirkud;;;;;;;;;x
+c_kirkud_adj;Kirkudian;;kirkuder;;;;;;;;;;;x
+c_lochmaben;Lochmaben;Lochmaben;Lochmaben;;Lochmaben;;;;;;;;;x
+c_lochmaben_adj;Lochmabenian;;lochmabener;;;;;;;;;;;x
+c_lyne_and_megget;Lyne and Megget;Lyne and Megget;Lyne and Megget;;Lyne and Megget;;;;;;;;;x
+c_lyne_and_megget_adj;Lynean;;Lyne and Meggeter;;;;;;;;;;;x
+c_manor;Manor;Manor;Manor;;Manor;;;;;;;;;x
+c_manor_adj;Manorian;;manorer;;;;;;;;;;;x
+c_moffat;Moffat;Moffat;Moffat;;Moffat;;;;;;;;;x
+c_moffat_adj;Moffatian;;moffater;;;;;;;;;;;x
+c_morton;Morton;Morton;Morton;;Morton;;;;;;;;;x
+c_morton_adj;Mortonian;;mortoner;;;;;;;;;;;x
+c_newlands;Newlands;Newlands;Newlands;;Newlands;;;;;;;;;x
+c_newlands_adj;Newlandsian;;newlandser;;;;;;;;;;;x
+c_peebles;Peebles;Peebles;Peebles;;Peebles;;;;;;;;;x
+c_peebles_adj;Peeblesian;;peebleser;;;;;;;;;;;x
+c_roberton;Roberton;Roberton;Roberton;;Roberton;;;;;;;;;x
+c_roberton_adj;Robertonian;;robertoner;;;;;;;;;;;x
+c_selkirk;Selkirk;Selkirk;Selkirk;;Selkirk;;;;;;;;;x
+c_selkirk_adj;Selkirkian;;selkirker;;;;;;;;;;;x
+c_skirling;Skirling;Skirling;Skirling;;Skirling;;;;;;;;;x
+c_skirling_adj;Skirlingian;;skirlinger;;;;;;;;;;;x
+c_stobo;Stobo;Stobo;Stobo;;Stobo;;;;;;;;;x
+c_stobo_adj;Stobian;;stober;;;;;;;;;;;x
+c_traquair;Traquair;Traquair;Traquair;;Traquair;;;;;;;;;x
+c_traquair_adj;Traquairian;;traquairer;;;;;;;;;;;x
+c_tweedsmuir;Tweedsmuir;Tweedsmuir;Tweedsmuir;;Tweedsmuir;;;;;;;;;x
+c_tweedsmuir_adj;Tweedsmuirian;;tweedsmuirer;;;;;;;;;;;x
+c_west_linton;West Linton;West Linton;West Linton;;West Linton;;;;;;;;;x
+c_west_linton_adj;West Lintonian;;West Lintoner;;;;;;;;;;;x
+c_westerkirk;Westerkirk;Westerkirk;Westerkirk;;Westerkirk;;;;;;;;;x
+c_westerkirk_adj;Westerkirkian;;westerkirker;;;;;;;;;;;x
+c_yarrow;Yarrow;Yarrow;Yarrow;;Yarrow;;;;;;;;;x
+c_yarrow_adj;Yarrowian;;yarrower;;;;;;;;;;;x
+
+c_ancrum;Ancrum;Ancrum;Ancrum;;Ancrum;;;;;;;;;x
+c_ancrum_adj;Ancrumian;;ancrumer;;;;;;;;;;;x
+c_castleton;Castleton;Castleton;Castleton;;Castleton;;;;;;;;;x
+c_castleton_adj;Castletonian;;castletoner;;;;;;;;;;;x
+c_chirnside;Chirnside;Chirnside;Chirnside;;Chirnside;;;;;;;;;x
+c_chirnside_adj;Chirnsidean;;chirnsider;;;;;;;;;;;x
+c_cockburnspath;Cockburnspath;Cockburnspath;Cockburnspath;;Cockburnspath;;;;;;;;;x
+c_cockburnspath_adj;Cockburnspathian;;cockburnspather;;;;;;;;;;;x
+c_foulden;Foulden;Foulden;Foulden;;Foulden;;;;;;;;;x
+c_foulden_adj;Fouldenian;;fouldener;;;;;;;;;;;x
+c_gordon;Gordon;Gordon;Gordon;;Gordon;;;;;;;;;x
+c_gordon_adj;Gordonian;;gordoner;;;;;;;;;;;x
+c_greenlaw;Greenlaw;Greenlaw;Greenlaw;;Greenlaw;;;;;;;;;x
+c_greenlaw_adj;Greenlawian;;greenlawer;;;;;;;;;;;x
+c_hawick;Hawick;Hawick;Hawick;;Hawick;;;;;;;;;x
+c_hawick_adj;Hawickian;;hawicker;;;;;;;;;;;x
+c_langton;Langton;Langton;Langton;;Langton;;;;;;;;;x
+c_langton_adj;Langtonian;;langtoner;;;;;;;;;;;x
+c_melrose;Melrose;Melrose;Melrose;;Melrose;;;;;;;;;x
+c_melrose_adj;Melrosean;;melroser;;;;;;;;;;;x
+c_roxburgh;Roxburgh;Roxburgh;Roxburgh;;Roxburgh;;;;;;;;;x
+c_roxburgh_adj;Roxburghian;;roxburgher;;;;;;;;;;;x
+c_sprouston;Sprouston;Sprouston;Sprouston;;Sprouston;;;;;;;;;x
+c_sprouston_adj;Sproustonian;;sproustoner;;;;;;;;;;;x
+c_westruther;Westruther;Westruther;Westruther;;Westruther;;;;;;;;;x
+c_westruther_adj;Westrutherian;;westrutherer;;;;;;;;;;;x
+c_whitsome;Whitsome;Whitsome;Whitsome;;Whitsome;;;;;;;;;x
+c_whitsome_adj;Whitsomean;;whitsomer;;;;;;;;;;;x
+c_yetholm;Yetholm;Yetholm;Yetholm;;Yetholm;;;;;;;;;x
+c_yetholm_adj;Yetholmian;;yetholmer;;;;;;;;;;;x
+
+c_abercorn;Abercorn;Abercorn;Abercorn;;Abercorn;;;;;;;;;x
+c_abercorn_adj;Abercornian;;abercorner;;;;;;;;;;;x
+c_borthwick;Borthwick;Borthwick;Borthwick;;Borthwick;;;;;;;;;x
+c_borthwick_adj;Borthwickian;;borthwicker;;;;;;;;;;;x
+c_carriden;Carriden;Carriden;Carriden;;Carriden;;;;;;;;;x
+c_carriden_adj;Carridenian;;carridener;;;;;;;;;;;x
+c_crichton;Crichton;Crichton;Crichton;;Crichton;;;;;;;;;x
+c_crichton_adj;Crichtonian;;crichtoner;;;;;;;;;;;x
+c_currie;Currie;Currie;Currie;;Currie;;;;;;;;;x
+c_currie_adj;Curriean;;currer;;;;;;;;;;;x
+c_dalkeith;Dalkeith;Dalkeith;Dalkeith;;Dalkeith;;;;;;;;;x
+c_dalkeith_adj;Dalkeithian;;dalkeither;;;;;;;;;;;x
+c_dirleton;Dirleton;Dirleton;Dirleton;;Dirleton;;;;;;;;;x
+c_dirleton_adj;Dirletonian;;dirletoner;;;;;;;;;;;x
+c_dunbar;Dunbar;Dunbar;Dunbar;;Dunbar;;;;;;;;;x
+c_dunbar_adj;Dunbarian;;dunbarer;;;;;;;;;;;x
+c_east_calder;East Calder;East Calder;East Calder;;East Calder;;;;;;;;;x
+c_east_calder_adj;East Calderian;;East Calderer;;;;;;;;;;;x
+c_haddington;Haddington;Haddington;Haddington;;Haddington;;;;;;;;;x
+c_haddington_adj;Haddingtonian;;haddingtoner;;;;;;;;;;;x
+c_humbie;Humbie;Humbie;Humbie;;Humbie;;;;;;;;;x
+c_humbie_adj;Humbiean;;humber;;;;;;;;;;;x
+c_lasswade;Lasswade;Lasswade;Lasswade;;Lasswade;;;;;;;;;x
+c_lasswade_adj;Lasswadean;;lasswader;;;;;;;;;;;x
+c_leith;Leith;Leith;Leith;;Leith;;;;;;;;;x
+c_leith_adj;Leithian;;leither;;;;;;;;;;;x
+c_north_berwick;North Berwick;North Berwick;North Berwick;;North Berwick;;;;;;;;;x
+c_north_berwick_adj;North Berwickian;;North Berwicker;;;;;;;;;;;x
+c_penicuik;Penicuik;Penicuik;Penicuik;;Penicuik;;;;;;;;;x
+c_penicuik_adj;Penicuikian;;penicuiker;;;;;;;;;;;x
+c_prestonpans;Prestonpans;Prestonpans;Prestonpans;;Prestonpans;;;;;;;;;x
+c_prestonpans_adj;Prestonpansian;;prestonpanser;;;;;;;;;;;x
+c_ratho;Ratho;Ratho;Ratho;;Ratho;;;;;;;;;x
+c_ratho_adj;Rathian;;rather;;;;;;;;;;;x
+c_stenton;Stenton;Stenton;Stenton;;Stenton;;;;;;;;;x
+c_stenton_adj;Stentonian;;stentoner;;;;;;;;;;;x
+c_temple;Temple;Temple;Temple;;Temple;;;;;;;;;x
+c_temple_adj;Templean;;templer;;;;;;;;;;;x
+c_uphall;Uphall;Uphall;Uphall;;Uphall;;;;;;;;;x
+c_uphall_adj;Uphallian;;uphaller;;;;;;;;;;;x
+c_west_calder;West Calder;West Calder;West Calder;;West Calder;;;;;;;;;x
+c_west_calder_adj;West Calderian;;West Calderer;;;;;;;;;;;x
+c_whitburn;Whitburn;Whitburn;Whitburn;;Whitburn;;;;;;;;;x
+c_whitburn_adj;Whitburnian;;whitburner;;;;;;;;;;;x
+
+c_ayr;Ayr;Ayr;Ayr;;Ayr;;;;;;;;;x
+c_ayr_adj;Ayrian;;ayrer;;;;;;;;;;;x
+c_bothwell;Bothwell;Bothwell;Bothwell;;Bothwell;;;;;;;;;x
+c_bothwell_adj;Bothwellian;;bothweller;;;;;;;;;;;x
+c_carmichael;Carmichael;Carmichael;Carmichael;;Carmichael;;;;;;;;;x
+c_carmichael_adj;Carmichaelian;;carmichaeler;;;;;;;;;;;x
+c_carnwath;Carnwath;Carnwath;Carnwath;;Carnwath;;;;;;;;;x
+c_carnwath_adj;Carnwathian;;carnwather;;;;;;;;;;;x
+c_cathcarn;Cathcarn;Cathcarn;Cathcarn;;Cathcarn;;;;;;;;;x
+c_cathcarn_adj;Cathcarnian;;cathcarner;;;;;;;;;;;x
+c_crawfordjohn;Crawfordjohn;Crawfordjohn;Crawfordjohn;;Crawfordjohn;;;;;;;;;x
+c_crawfordjohn_adj;Crawfordjohnian;;crawfordjohner;;;;;;;;;;;x
+c_cumnock;Cumnock;Cumnock;Cumnock;;Cumnock;;;;;;;;;x
+c_cumnock_adj;Cumnockian;;cumnocker;;;;;;;;;;;x
+c_dalziel;Dalziel;Dalziel;Dalziel;;Dalziel;;;;;;;;;x
+c_dalziel_adj;Dalzielian;;dalzieler;;;;;;;;;;;x
+c_dunlop;Dunlop;Dunlop;Dunlop;;Dunlop;;;;;;;;;x
+c_dunlop_adj;Dunlopian;;dunloper;;;;;;;;;;;x
+c_east_kilbride;East Kilbride;East Kilbride;East Kilbride;;East Kilbride;;;;;;;;;x
+c_east_kilbride_adj;East Kilbridean;;East Kilbrider;;;;;;;;;;;x
+c_galston;Galston;Galston;Galston;;Galston;;;;;;;;;x
+c_galston_adj;Galstonian;;galstoner;;;;;;;;;;;x
+c_glasgow;Glasgow;Glasgow;Glasgow;;Glasgow;;;;;;;;;x
+c_glasgow_adj;Glasgowian;;glasgower;;;;;;;;;;;x
+c_glassford;Glassford;Glassford;Glassford;;Glassford;;;;;;;;;x
+c_glassford_adj;Glassfordian;;glassforder;;;;;;;;;;;x
+c_inverkip;Inverkip;Inverkip;Inverkip;;Inverkip;;;;;;;;;x
+c_inverkip_adj;Inverkipian;;inverkiper;;;;;;;;;;;x
+c_kilbarchan;Kilbarchan;Kilbarchan;Kilbarchan;;Kilbarchan;;;;;;;;;x
+c_kilbarchan_adj;Kilbarchanian;;kilbarchaner;;;;;;;;;;;x
+c_kilbirnie;Kilbirnie;Kilbirnie;Kilbirnie;;Kilbirnie;;;;;;;;;x
+c_kilbirnie_adj;Kilbirniean;;kilbirner;;;;;;;;;;;x
+c_lanark;Lanark;Lanark;Lanark;;Lanark;;;;;;;;;x
+c_lanark_adj;Lanarkian;;lanarker;;;;;;;;;;;x
+c_lesmahagow;Lesmahagow;Lesmahagow;Lesmahagow;;Lesmahagow;;;;;;;;;x
+c_lesmahagow_adj;Lesmahagowian;;Lesmahagower;;;;;;;;;;;x
+c_mearns;Mearns;Mearns;Mearns;;Mearns;;;;;;;;;x
+c_mearns_adj;Mearnsian;;mearnser;;;;;;;;;;;x
+c_paisley;Paisley;Paisley;Paisley;;Paisley;;;;;;;;;x
+c_paisley_adj;Paisleian;;paisleer;;;;;;;;;;;x
+c_pettinain;Pettinain;Pettinain;Pettinain;;Pettinain;;;;;;;;;x
+c_pettinain_adj;Pettinainian;;pettinainer;;;;;;;;;;;x
+c_renfrew;Renfrew;Renfrew;Renfrew;;Renfrew;;;;;;;;;x
+c_renfrew_adj;Renfrewian;;renfrewer;;;;;;;;;;;x
+c_west_kilbride;West Kilbride;West Kilbride;West Kilbride;;West Kilbride;;;;;;;;;x
+c_west_kilbride_adj;West Kilbridean;;West Kilbrider;;;;;;;;;;;x
+
+c_abernethy;Abernethy;Abernethy;Abernethy;;Abernethy;;;;;;;;;x
+c_abernethy_adj;Abernethian;;abernether;;;;;;;;;;;x
+c_alness;Alness;Alness;Alness;;Alness;;;;;;;;;x
+c_alness_adj;Alnessian;;alnesser;;;;;;;;;;;x
+c_alvie;Alvie;Alvie;Alvie;;Alvie;;;;;;;;;x
+c_alvie_adj;Alviean;;alver;;;;;;;;;;;x
+c_applecross;Applecross;Applecross;Applecross;;Applecross;;;;;;;;;x
+c_applecross_adj;Applecrossian;;applecrosser;;;;;;;;;;;x
+c_arisaig;Arisaig;Arisaig;Arisaig;;Arisaig;;;;;;;;;x
+c_arisaig_adj;Arisaigian;;arisaiger;;;;;;;;;;;x
+c_avoch;Avoch;Avoch;Avoch;;Avoch;;;;;;;;;x
+c_avoch_adj;Avochian;;avocher;;;;;;;;;;;x
+c_boleskine;Boleskine;Boleskine;Boleskine;;Boleskine;;;;;;;;;x
+c_boleskine_adj;Boleskinean;;boleskiner;;;;;;;;;;;x
+c_contin;Contin;Contin;Contin;;Contin;;;;;;;;;x
+c_contin_adj;Continian;;continer;;;;;;;;;;;x
+c_dalarossie;Dalarossie;Dalarossie;Dalarossie;;Dalarossie;;;;;;;;;x
+c_dalarossie_adj;Dalarossiean;;dalarosser;;;;;;;;;;;x
+c_daviot;Daviot;Daviot;Daviot;;Daviot;;;;;;;;;x
+c_daviot_adj;Daviotian;;davioter;;;;;;;;;;;x
+c_dingwall;Dingwall;Dingwall;Dingwall;;Dingwall;;;;;;;;;x
+c_dingwall_adj;Dingwallian;;dingwaller;;;;;;;;;;;x
+c_dores;Dores;Dores;Dores;;Dores;;;;;;;;;x
+c_dores_adj;Doresian;;doreser;;;;;;;;;;;x
+c_duthil;Duthil;Duthil;Duthil;;Duthil;;;;;;;;;x
+c_duthil_adj;Duthilian;;duthiler;;;;;;;;;;;x
+c_edderton;Edderton;Edderton;Edderton;;Edderton;;;;;;;;;x
+c_edderton_adj;Eddertonian;;eddertoner;;;;;;;;;;;x
+c_fearn;Fearn;Fearn;Fearn;;Fearn;;;;;;;;;x
+c_fearn_adj;Fearnian;;fearner;;;;;;;;;;;x
+c_fortrose;Fortrose;Fortrose;Fortrose;;Fortrose;;;;;;;;;x
+c_fortrose_adj;Fortrosean;;fortroser;;;;;;;;;;;x
+c_gairloch;Gairloch;Gairloch;Gairloch;;Gairloch;;;;;;;;;x
+c_gairloch_adj;Gairlochian;;gairlocher;;;;;;;;;;;x
+c_gleneig;Gleneig;Gleneig;Gleneig;;Gleneig;;;;;;;;;x
+c_gleneig_adj;Gleneigian;;gleneiger;;;;;;;;;;;x
+c_glenmoriston;Glenmoriston;Glenmoriston;Glenmoriston;;Glenmoriston;;;;;;;;;x
+c_glenmoriston_adj;Glenmoristonian;;glenmoristoner;;;;;;;;;;;x
+c_glenshiel;Glenshiel;Glenshiel;Glenshiel;;Glenshiel;;;;;;;;;x
+c_glenshiel_adj;Glenshielian;;glenshieler;;;;;;;;;;;x
+c_invergordon;Invergordon;Invergordon;Invergordon;;Invergordon;;;;;;;;;x
+c_invergordon_adj;Invergordonian;;invergordoner;;;;;;;;;;;x
+c_inverness;Inverness;Inverness;Inverness;;Inverness;;;;;;;;;x
+c_inverness_adj;Invernessian;;invernesser;;;;;;;;;;;x
+c_kilmallie;Kilmallie;Kilmallie;Kilmallie;;Kilmallie;;;;;;;;;x
+c_kilmallie_adj;Kilmalliean;;kilmaller;;;;;;;;;;;x
+c_kilmonivaig;Kilmonivaig;Kilmonivaig;Kilmonivaig;;Kilmonivaig;;;;;;;;;x
+c_kilmonivaig_adj;Kilmonivaigian;;kilmonivaiger;;;;;;;;;;;x
+c_kilmorack;Kilmorack;Kilmorack;Kilmorack;;Kilmorack;;;;;;;;;x
+c_kilmorack_adj;Kilmorackian;;kilmoracker;;;;;;;;;;;x
+c_kincardine;Kincardine;Kincardine;Kincardine;;Kincardine;;;;;;;;;x
+c_kincardine_adj;Kincardinean;;kincardiner;;;;;;;;;;;x
+c_kingussie;Kingussie;Kingussie;Kingussie;;Kingussie;;;;;;;;;x
+c_kingussie_adj;Kingussiean;;kingusser;;;;;;;;;;;x
+c_kintail;Kintail;Kintail;Kintail;;Kintail;;;;;;;;;x
+c_kintail_adj;Kintailian;;kintailer;;;;;;;;;;;x
+c_laggan;Laggan;Laggan;Laggan;;Laggan;;;;;;;;;x
+c_laggan_adj;Lagganian;;lagganer;;;;;;;;;;;x
+c_lochaber;Lochaber;Lochaber;Lochaber;;Lochaber;;;;;;;;;x
+c_lochaber_adj;Lochaberian;;lochaberer;;;;;;;;;;;x
+c_lochalsh;Lochalsh;Lochalsh;Lochalsh;;Lochalsh;;;;;;;;;x
+c_lochalsh_adj;Lochalshian;;lochalsher;;;;;;;;;;;x
+c_lochbroom;Lochbroom;Lochbroom;Lochbroom;;Lochbroom;;;;;;;;;x
+c_lochbroom_adj;Lochbroomian;;lochbroomer;;;;;;;;;;;x
+c_lochcarron;Lochcarron;Lochcarron;Lochcarron;;Lochcarron;;;;;;;;;x
+c_lochcarron_adj;Lochcarronian;;lochcarroner;;;;;;;;;;;x
+c_ord;Ord;Ord;Ord;;Ord;;;;;;;;;x
+c_ord_adj;Ordian;;order;;;;;;;;;;;x
+c_tain;Tain;Tain;Tain;;Tain;;;;;;;;;x
+c_tain_adj;Tainian;;tainer;;;;;;;;;;;x
+c_urquhart;Urquhart;Urquhart;Urquhart;;Urquhart;;;;;;;;;x
+c_urquhart_adj;Urquhartian;;urquharter;;;;;;;;;;;x
+c_urray;Urray;Urray;Urray;;Urray;;;;;;;;;x
+c_urray_adj;Urraian;;urraer;;;;;;;;;;;x
+c_alloa;Alloa;Alloa;Alloa;;Alloa;;;;;;;;;x
+c_alloa_adj;Alloan;;aller;;;;;;;;;;;x
+c_clackmannan;Clackmannan;Clackmannan;Clackmannan;;Clackmannan;;;;;;;;;x
+c_clackmannan_adj;Clackmannanian;;clackmannaner;;;;;;;;;;;x
+c_cleish;Cleish;Cleish;Cleish;;Cleish;;;;;;;;;x
+c_cleish_adj;Cleishian;;cleisher;;;;;;;;;;;x
+c_dollar;Dollar;Dollar;Dollar;;Dollar;;;;;;;;;x
+c_dollar_adj;Dollarian;;dollarer;;;;;;;;;;;x
+c_dowally;Dowally;Dowally;Dowally;;Dowally;;;;;;;;;x
+c_dowally_adj;Dowallian;;dowaller;;;;;;;;;;;x
+c_dull;Dull;Dull;Dull;;Dull;;;;;;;;;x
+c_dull_adj;Dullian;;duller;;;;;;;;;;;x
+c_fossoway;Fossoway;Fossoway;Fossoway;;Fossoway;;;;;;;;;x
+c_fossoway_adj;Fossowaian;;fossowaer;;;;;;;;;;;x
+c_highland;Highland;Highland;Highland;;Highland;;;;;;;;;x
+c_highland_adj;Highlandian;;highlander;;;;;;;;;;;x
+c_kenmore;Kenmore;Kenmore;Kenmore;;Kenmore;;;;;;;;;x
+c_kenmore_adj;Kenmorean;;kenmorer;;;;;;;;;;;x
+c_kinloch;Kinloch;Kinloch;Kinloch;;Kinloch;;;;;;;;;x
+c_kinloch_adj;Kinlochian;;kinlocher;;;;;;;;;;;x
+c_kinross;Kinross;Kinross;Kinross;;Kinross;;;;;;;;;x
+c_kinross_adj;Kinrossian;;kinrosser;;;;;;;;;;;x
+c_little_dunkeld;Little Dunkeld;Little Dunkeld;Little Dunkeld;;Little Dunkeld;;;;;;;;;x
+c_little_dunkeld_adj;Little Dunkeldian;;Little Dunkelder;;;;;;;;;;;x
+c_orwell;Orwell;Orwell;Orwell;;Orwell;;;;;;;;;x
+c_orwell_adj;Orwellian;;orweller;;;;;;;;;;;x
+c_portingall;Portingall;Portingall;Portingall;;Portingall;;;;;;;;;x
+c_portingall_adj;Portingallian;;portingaller;;;;;;;;;;;x
+c_portmoak;Portmoak;Portmoak;Portmoak;;Portmoak;;;;;;;;;x
+c_portmoak_adj;Portmoakian;;portmoaker;;;;;;;;;;;x
+c_tillicoultry;Tillicoultry;Tillicoultry;Tillicoultry;;Tillicoultry;;;;;;;;;x
+c_tillicoultry_adj;Tillicoultrian;;tillicoultrer;;;;;;;;;;;x
+c_arrochar;Arrochar;Arrochar;Arrochar;;Arrochar;;;;;;;;;x
+c_arrochar_adj;Arrocharian;;arrocharer;;;;;;;;;;;x
+c_bonhill;Bonhill;Bonhill;Bonhill;;Bonhill;;;;;;;;;x
+c_bonhill_adj;Bonhillian;;bonhiller;;;;;;;;;;;x
+c_cardross;Cardross;Cardross;Cardross;;Cardross;;;;;;;;;x
+c_cardross_adj;Cardrossian;;cardrosser;;;;;;;;;;;x
+c_dunbarton;Dunbarton;Dunbarton;Dunbarton;;Dunbarton;;;;;;;;;x
+c_dunbarton_adj;Dunbartonian;;dunbartoner;;;;;;;;;;;x
+c_kilmaronock;Kilmaronock;Kilmaronock;Kilmaronock;;Kilmaronock;;;;;;;;;x
+c_kilmaronock_adj;Kilmaronockian;;kilmaronocker;;;;;;;;;;;x
+c_luss;Luss;Luss;Luss;;Luss;;;;;;;;;x
+c_luss_adj;Lussian;;lusser;;;;;;;;;;;x
+c_new_kilpatrick;New Kilpatrick;New Kilpatrick;New Kilpatrick;;New Kilpatrick;;;;;;;;;x
+c_new_kilpatrick_adj;New Kilpatrickian;;New Kilpatricker;;;;;;;;;;;x
+c_old_kilpatrick;Old Kilpatrick;Old Kilpatrick;Old Kilpatrick;;Old Kilpatrick;;;;;;;;;x
+c_old_kilpatrick_adj;Old Kilpatrickian;;Old Kilpatricker;;;;;;;;;;;x
+c_rhu;Rhu;Rhu;Rhu;;Rhu;;;;;;;;;x
+c_rhu_adj;Rhian;;rher;;;;;;;;;;;x
+c_rosneath;Rosneath;Rosneath;Rosneath;;Rosneath;;;;;;;;;x
+c_rosneath_adj;Rosneathian;;rosneather;;;;;;;;;;;x
+c_aberlemno;Aberlemno;Aberlemno;Aberlemno;;Aberlemno;;;;;;;;;x
+c_aberlemno_adj;Aberlemnian;;aberlemner;;;;;;;;;;;x
+c_barry;Barry;Barry;Barry;;Barry;;;;;;;;;x
+c_barry_adj;Barrian;;barrer;;;;;;;;;;;x
+c_brechin;Brechin;Brechin;Brechin;;Brechin;;;;;;;;;x
+c_brechin_adj;Brechinian;;brechiner;;;;;;;;;;;x
+c_carnoustie;Carnoustie;Carnoustie;Carnoustie;;Carnoustie;;;;;;;;;x
+c_carnoustie_adj;Carnoustiean;;carnouster;;;;;;;;;;;x
+c_forfar;Forfar;Forfar;Forfar;;Forfar;;;;;;;;;x
+c_forfar_adj;Forfarian;;forfarer;;;;;;;;;;;x
+c_glammis;Glammis;Glammis;Glammis;;Glammis;;;;;;;;;x
+c_glammis_adj;Glammisian;;glammiser;;;;;;;;;;;x
+c_kirriemuir;Kirriemuir;Kirriemuir;Kirriemuir;;Kirriemuir;;;;;;;;;x
+c_kirriemuir_adj;Kirriemuirian;;kirriemuirer;;;;;;;;;;;x
+c_liff;Liff;Liff;Liff;;Liff;;;;;;;;;x
+c_liff_adj;Liffian;;liffer;;;;;;;;;;;x
+c_lochlee;Lochlee;Lochlee;Lochlee;;Lochlee;;;;;;;;;x
+c_lochlee_adj;Lochleean;;lochler;;;;;;;;;;;x
+c_monifieth;Monifieth;Monifieth;Monifieth;;Monifieth;;;;;;;;;x
+c_monifieth_adj;Monifiethian;;monifiether;;;;;;;;;;;x
+c_montrose;Montrose;Montrose;Montrose;;Montrose;;;;;;;;;x
+c_montrose_adj;Montrosean;;montroser;;;;;;;;;;;x
+c_abdie;Abdie;Abdie;Abdie;;Abdie;;;;;;;;;x
+c_abdie_adj;Abdiean;;abder;;;;;;;;;;;x
+c_aberdour;Aberdour;Aberdour;Aberdour;;Aberdour;;;;;;;;;x
+c_aberdour_adj;Aberdourian;;aberdourer;;;;;;;;;;;x
+c_beath;Beath;Beath;Beath;;Beath;;;;;;;;;x
+c_beath_adj;Beathian;;beather;;;;;;;;;;;x
+c_carnock;Carnock;Carnock;Carnock;;Carnock;;;;;;;;;x
+c_carnock_adj;Carnockian;;carnocker;;;;;;;;;;;x
+c_crail;Crail;Crail;Crail;;Crail;;;;;;;;;x
+c_crail_adj;Crailian;;crailer;;;;;;;;;;;x
+c_cupar;Cupar;Cupar;Cupar;;Cupar;;;;;;;;;x
+c_cupar_adj;Cuparian;;cuparer;;;;;;;;;;;x
+c_elie;Elie;Elie;Elie;;Elie;;;;;;;;;x
+c_elie_adj;Eliean;;eler;;;;;;;;;;;x
+c_falkland;Falkland;Falkland;Falkland;;Falkland;;;;;;;;;x
+c_falkland_adj;Falklandian;;falklander;;;;;;;;;;;x
+c_forgan;Forgan;Forgan;Forgan;;Forgan;;;;;;;;;x
+c_forgan_adj;Forganian;;forganer;;;;;;;;;;;x
+c_inchkeith;Inchkeith;Inchkeith;Inchkeith;;Inchkeith;;;;;;;;;x
+c_inchkeith_adj;Inchkeithian;;inchkeither;;;;;;;;;;;x
+c_isle_of_may;Isle of May;Isle of May;Isle of May;;Isle of May;;;;;;;;;x
+c_isle_of_may_adj;Isle of Maian;;Isle of Maer;;;;;;;;;;;x
+c_kettle;Kettle;Kettle;Kettle;;Kettle;;;;;;;;;x
+c_kettle_adj;Kettlean;;kettler;;;;;;;;;;;x
+c_kinghorn;Kinghorn;Kinghorn;Kinghorn;;Kinghorn;;;;;;;;;x
+c_kinghorn_adj;Kinghornian;;kinghorner;;;;;;;;;;;x
+c_kinglassie;Kinglassie;Kinglassie;Kinglassie;;Kinglassie;;;;;;;;;x
+c_kinglassie_adj;Kinglassiean;;kinglasser;;;;;;;;;;;x
+c_markinch;Markinch;Markinch;Markinch;;Markinch;;;;;;;;;x
+c_markinch_adj;Markinchian;;markincher;;;;;;;;;;;x
+c_monimail;Monimail;Monimail;Monimail;;Monimail;;;;;;;;;x
+c_monimail_adj;Monimailian;;monimailer;;;;;;;;;;;x
+c_scoonie;Scoonie;Scoonie;Scoonie;;Scoonie;;;;;;;;;x
+c_scoonie_adj;Scooniean;;scooner;;;;;;;;;;;x
+c_st_andrews;St Andrews;St Andrews;St Andrews;;St Andrews;;;;;;;;;x
+c_st_andrews_adj;St Andrewsian;;St Andrewser;;;;;;;;;;;x
+c_airth;Airth;Airth;Airth;;Airth;;;;;;;;;x
+c_airth_adj;Airthian;;airther;;;;;;;;;;;x
+c_alva;Alva;Alva;Alva;;Alva;;;;;;;;;x
+c_alva_adj;Alvan;;alver;;;;;;;;;;;x
+c_baldernock;Baldernock;Baldernock;Baldernock;;Baldernock;;;;;;;;;x
+c_baldernock_adj;Baldernockian;;baldernocker;;;;;;;;;;;x
+c_balfron;Balfron;Balfron;Balfron;;Balfron;;;;;;;;;x
+c_balfron_adj;Balfronian;;balfroner;;;;;;;;;;;x
+c_bothkennar;Bothkennar;Bothkennar;Bothkennar;;Bothkennar;;;;;;;;;x
+c_bothkennar_adj;Bothkennarian;;bothkennarer;;;;;;;;;;;x
+c_buchanan;Buchanan;Buchanan;Buchanan;;Buchanan;;;;;;;;;x
+c_buchanan_adj;Buchananian;;buchananer;;;;;;;;;;;x
+c_campsie;Campsie;Campsie;Campsie;;Campsie;;;;;;;;;x
+c_campsie_adj;Campsiean;;campser;;;;;;;;;;;x
+c_cumbermauld;Cumbermauld;Cumbermauld;Cumbermauld;;Cumbermauld;;;;;;;;;x
+c_cumbermauld_adj;Cumbermauldian;;cumbermaulder;;;;;;;;;;;x
+c_denny;Denny;Denny;Denny;;Denny;;;;;;;;;x
+c_denny_adj;Dennian;;denner;;;;;;;;;;;x
+c_drymen;Drymen;Drymen;Drymen;;Drymen;;;;;;;;;x
+c_drymen_adj;Drymenian;;drymener;;;;;;;;;;;x
+c_dunipace;Dunipace;Dunipace;Dunipace;;Dunipace;;;;;;;;;x
+c_dunipace_adj;Dunipacean;;dunipacer;;;;;;;;;;;x
+c_falkirk;Falkirk;Falkirk;Falkirk;;Falkirk;;;;;;;;;x
+c_falkirk_adj;Falkirkian;;falkirker;;;;;;;;;;;x
+c_fintry;Fintry;Fintry;Fintry;;Fintry;;;;;;;;;x
+c_fintry_adj;Fintrian;;fintrer;;;;;;;;;;;x
+c_gargunnock;Gargunnock;Gargunnock;Gargunnock;;Gargunnock;;;;;;;;;x
+c_gargunnock_adj;Gargunnockian;;gargunnocker;;;;;;;;;;;x
+c_killearn;Killearn;Killearn;Killearn;;Killearn;;;;;;;;;x
+c_killearn_adj;Killearnian;;killearner;;;;;;;;;;;x
+c_kilsyth;Kilsyth;Kilsyth;Kilsyth;;Kilsyth;;;;;;;;;x
+c_kilsyth_adj;Kilsythian;;kilsyther;;;;;;;;;;;x
+c_kippen;Kippen;Kippen;Kippen;;Kippen;;;;;;;;;x
+c_kippen_adj;Kippenian;;kippener;;;;;;;;;;;x
+c_kirkintilloch;Kirkintilloch;Kirkintilloch;Kirkintilloch;;Kirkintilloch;;;;;;;;;x
+c_kirkintilloch_adj;Kirkintillochian;;kirkintillocher;;;;;;;;;;;x
+c_larbert;Larbert;Larbert;Larbert;;Larbert;;;;;;;;;x
+c_larbert_adj;Larbertian;;larberter;;;;;;;;;;;x
+c_logie;Logie;Logie;Logie;;Logie;;;;;;;;;x
+c_logie_adj;Logiean;;loger;;;;;;;;;;;x
+c_muiravonside;Muiravonside;Muiravonside;Muiravonside;;Muiravonside;;;;;;;;;x
+c_muiravonside_adj;Muiravonsidean;;muiravonsider;;;;;;;;;;;x
+c_polmont;Polmont;Polmont;Polmont;;Polmont;;;;;;;;;x
+c_polmont_adj;Polmontian;;polmonter;;;;;;;;;;;x
+c_slamannan;Slamannan;Slamannan;Slamannan;;Slamannan;;;;;;;;;x
+c_slamannan_adj;Slamannanian;;slamannaner;;;;;;;;;;;x
+c_st_ninians;St Ninians;St Ninians;St Ninians;;St Ninians;;;;;;;;;x
+c_st_ninians_adj;St Niniansian;;St Ninianser;;;;;;;;;;;x
+c_stirling;Stirling;Stirling;Stirling;;Stirling;;;;;;;;;x
+c_stirling_adj;Stirlingian;;stirlinger;;;;;;;;;;;x
+c_strathblane;Strathblane;Strathblane;Strathblane;;Strathblane;;;;;;;;;x
+c_strathblane_adj;Strathblanean;;strathblaner;;;;;;;;;;;x
+
+c_aberchirder;Aberchirder;Aberchirder;Aberchirder;;Aberchirder;;;;;;;;;x
+c_aberchirder_adj;Aberchirderian;;aberchirderer;;;;;;;;;;;x
+c_aberdeen;Aberdeen;Aberdeen;Aberdeen;;Aberdeen;;;;;;;;;x
+c_aberdeen_adj;Aberdeenian;;aberdeener;;;;;;;;;;;x
+c_aberlour;Aberlour;Aberlour;Aberlour;;Aberlour;;;;;;;;;x
+c_aberlour_adj;Aberlourian;;aberlourer;;;;;;;;;;;x
+c_aboyne;Aboyne;Aboyne;Aboyne;;Aboyne;;;;;;;;;x
+c_aboyne_adj;Aboynean;;aboyner;;;;;;;;;;;x
+c_alford;Alford;Alford;Alford;;Alford;;;;;;;;;x
+c_alford_adj;Alfordian;;alforder;;;;;;;;;;;x
+c_alves;Alves;Alves;Alves;;Alves;;;;;;;;;x
+c_alves_adj;Alvesian;;alveser;;;;;;;;;;;x
+c_arbuthnot;Arbuthnot;Arbuthnot;Arbuthnot;;Arbuthnot;;;;;;;;;x
+c_arbuthnot_adj;Arbuthnotian;;arbuthnoter;;;;;;;;;;;x
+c_ardclach;Ardclach;Ardclach;Ardclach;;Ardclach;;;;;;;;;x
+c_ardclach_adj;Ardclachian;;ardclacher;;;;;;;;;;;x
+c_auldearn;Auldearn;Auldearn;Auldearn;;Auldearn;;;;;;;;;x
+c_auldearn_adj;Auldearnian;;auldearner;;;;;;;;;;;x
+c_banchory_ternan;Banchory Ternan;Banchory Ternan;Banchory Ternan;;Banchory Ternan;;;;;;;;;x
+c_banchory_ternan_adj;Banchory Ternanian;;Banchory Ternaner;;;;;;;;;;;x
+c_banff;Banff;Banff;Banff;;Banff;;;;;;;;;x
+c_banff_adj;Banffian;;banffer;;;;;;;;;;;x
+c_bellie;Bellie;Bellie;Bellie;;Bellie;;;;;;;;;x
+c_bellie_adj;Belliean;;beller;;;;;;;;;;;x
+c_benholme;Benholme;Benholme;Benholme;;Benholme;;;;;;;;;x
+c_benholme_adj;Benholmean;;benholmer;;;;;;;;;;;x
+c_bervie;Bervie;Bervie;Bervie;;Bervie;;;;;;;;;x
+c_bervie_adj;Berviean;;berver;;;;;;;;;;;x
+c_birnie;Birnie;Birnie;Birnie;;Birnie;;;;;;;;;x
+c_birnie_adj;Birniean;;birner;;;;;;;;;;;x
+c_birse;Birse;Birse;Birse;;Birse;;;;;;;;;x
+c_birse_adj;Birsean;;birser;;;;;;;;;;;x
+c_boharm;Boharm;Boharm;Boharm;;Boharm;;;;;;;;;x
+c_boharm_adj;Boharmian;;boharmer;;;;;;;;;;;x
+c_botriphnie;Botriphnie;Botriphnie;Botriphnie;;Botriphnie;;;;;;;;;x
+c_botriphnie_adj;Botriphniean;;botriphner;;;;;;;;;;;x
+c_buckie;Buckie;Buckie;Buckie;;Buckie;;;;;;;;;x
+c_buckie_adj;Buckiean;;bucker;;;;;;;;;;;x
+c_cabrach;Cabrach;Cabrach;Cabrach;;Cabrach;;;;;;;;;x
+c_cabrach_adj;Cabrachian;;cabracher;;;;;;;;;;;x
+c_cawdor;Cawdor;Cawdor;Cawdor;;Cawdor;;;;;;;;;x
+c_cawdor_adj;Cawdorian;;cawdorer;;;;;;;;;;;x
+c_cluny;Cluny;Cluny;Cluny;;Cluny;;;;;;;;;x
+c_cluny_adj;Clunian;;cluner;;;;;;;;;;;x
+c_coull;Coull;Coull;Coull;;Coull;;;;;;;;;x
+c_coull_adj;Coullian;;couller;;;;;;;;;;;x
+c_crathie_and_braemar;Crathie and Braemar;Crathie and Braemar;Crathie and Braemar;;Crathie and Braemar;;;;;;;;;x
+c_crathie_and_braemar_adj;Crathiean;;Crathie and Braemarer;;;;;;;;;;;x
+c_croy_and_dalcross;Croy and Dalcross;Croy and Dalcross;Croy and Dalcross;;Croy and Dalcross;;;;;;;;;x
+c_croy_and_dalcross_adj;Croian;;Croy and Dalcrosser;;;;;;;;;;;x
+c_cullen;Cullen;Cullen;Cullen;;Cullen;;;;;;;;;x
+c_cullen_adj;Cullenian;;cullener;;;;;;;;;;;x
+c_dallas;Dallas;Dallas;Dallas;;Dallas;;;;;;;;;x
+c_dallas_adj;Dallasian;;dallaser;;;;;;;;;;;x
+c_deer;Deer;Deer;Deer;;Deer;;;;;;;;;x
+c_deer_adj;Deerian;;deerer;;;;;;;;;;;x
+c_deeside;Deeside;Deeside;Deeside;;Deeside;;;;;;;;;x
+c_deeside_adj;Deesidean;;deesider;;;;;;;;;;;x
+c_drainie;Drainie;Drainie;Drainie;;Drainie;;;;;;;;;x
+c_drainie_adj;Drainiean;;drainer;;;;;;;;;;;x
+c_drumoak;Drumoak;Drumoak;Drumoak;;Drumoak;;;;;;;;;x
+c_drumoak_adj;Drumoakian;;drumoaker;;;;;;;;;;;x
+c_duffus;Duffus;Duffus;Duffus;;Duffus;;;;;;;;;x
+c_duffus_adj;Duffusian;;duffuser;;;;;;;;;;;x
+c_dunnottar;Dunnottar;Dunnottar;Dunnottar;;Dunnottar;;;;;;;;;x
+c_dunnottar_adj;Dunnottarian;;dunnottarer;;;;;;;;;;;x
+c_durris;Durris;Durris;Durris;;Durris;;;;;;;;;x
+c_durris_adj;Durrisian;;durriser;;;;;;;;;;;x
+c_dyke_and_moy;Dyke and Moy;Dyke and Moy;Dyke and Moy;;Dyke and Moy;;;;;;;;;x
+c_dyke_and_moy_adj;Dykean;;Dyke and Moer;;;;;;;;;;;x
+c_edinkillie;Edinkillie;Edinkillie;Edinkillie;;Edinkillie;;;;;;;;;x
+c_edinkillie_adj;Edinkilliean;;edinkiller;;;;;;;;;;;x
+c_elgin;Elgin;Elgin;Elgin;;Elgin;;;;;;;;;x
+c_elgin_adj;Elginian;;elginer;;;;;;;;;;;x
+c_ellon;Ellon;Ellon;Ellon;;Ellon;;;;;;;;;x
+c_ellon_adj;Ellonian;;elloner;;;;;;;;;;;x
+c_fettercairn;Fettercairn;Fettercairn;Fettercairn;;Fettercairn;;;;;;;;;x
+c_fettercairn_adj;Fettercairnian;;fettercairner;;;;;;;;;;;x
+c_fetteresso;Fetteresso;Fetteresso;Fetteresso;;Fetteresso;;;;;;;;;x
+c_fetteresso_adj;Fetteressian;;fetteresser;;;;;;;;;;;x
+c_fordoun;Fordoun;Fordoun;Fordoun;;Fordoun;;;;;;;;;x
+c_fordoun_adj;Fordounian;;fordouner;;;;;;;;;;;x
+c_forres;Forres;Forres;Forres;;Forres;;;;;;;;;x
+c_forres_adj;Forresian;;forreser;;;;;;;;;;;x
+c_gamrie;Gamrie;Gamrie;Gamrie;;Gamrie;;;;;;;;;x
+c_gamrie_adj;Gamriean;;gamrer;;;;;;;;;;;x
+c_garioch;Garioch;Garioch;Garioch;;Garioch;;;;;;;;;x
+c_garioch_adj;Gariochian;;gariocher;;;;;;;;;;;x
+c_garvock;Garvock;Garvock;Garvock;;Garvock;;;;;;;;;x
+c_garvock_adj;Garvockian;;garvocker;;;;;;;;;;;x
+c_glenbervie;Glenbervie;Glenbervie;Glenbervie;;Glenbervie;;;;;;;;;x
+c_glenbervie_adj;Glenberviean;;glenberver;;;;;;;;;;;x
+c_huntly;Huntly;Huntly;Huntly;;Huntly;;;;;;;;;x
+c_huntly_adj;Huntlian;;huntler;;;;;;;;;;;x
+c_inverallan;Inverallan;Inverallan;Inverallan;;Inverallan;;;;;;;;;x
+c_inverallan_adj;Inverallanian;;inverallaner;;;;;;;;;;;x
+c_inveravon;Inveravon;Inveravon;Inveravon;;Inveravon;;;;;;;;;x
+c_inveravon_adj;Inveravonian;;inveravoner;;;;;;;;;;;x
+c_keith;Keith;Keith;Keith;;Keith;;;;;;;;;x
+c_keith_adj;Keithian;;keither;;;;;;;;;;;x
+c_kinloss;Kinloss;Kinloss;Kinloss;;Kinloss;;;;;;;;;x
+c_kinloss_adj;Kinlossian;;kinlosser;;;;;;;;;;;x
+c_kinnef;Kinnef;Kinnef;Kinnef;;Kinnef;;;;;;;;;x
+c_kinnef_adj;Kinnefian;;kinnefer;;;;;;;;;;;x
+c_kirkmichael;Kirkmichael;Kirkmichael;Kirkmichael;;Kirkmichael;;;;;;;;;x
+c_kirkmichael_adj;Kirkmichaelian;;kirkmichaeler;;;;;;;;;;;x
+c_knockando;Knockando;Knockando;Knockando;;Knockando;;;;;;;;;x
+c_knockando_adj;Knockandian;;knockander;;;;;;;;;;;x
+c_laurencekirk;Laurencekirk;Laurencekirk;Laurencekirk;;Laurencekirk;;;;;;;;;x
+c_laurencekirk_adj;Laurencekirkian;;laurencekirker;;;;;;;;;;;x
+c_logie_coldstone;Logie Coldstone;Logie Coldstone;Logie Coldstone;;Logie Coldstone;;;;;;;;;x
+c_logie_coldstone_adj;Logie Coldstonean;;Logie Coldstoner;;;;;;;;;;;x
+c_lumphanan;Lumphanan;Lumphanan;Lumphanan;;Lumphanan;;;;;;;;;x
+c_lumphanan_adj;Lumphananian;;lumphananer;;;;;;;;;;;x
+c_maryculter;Maryculter;Maryculter;Maryculter;;Maryculter;;;;;;;;;x
+c_maryculter_adj;Maryculterian;;maryculterer;;;;;;;;;;;x
+c_marykirk;Marykirk;Marykirk;Marykirk;;Marykirk;;;;;;;;;x
+c_marykirk_adj;Marykirkian;;marykirker;;;;;;;;;;;x
+c_mortlach;Mortlach;Mortlach;Mortlach;;Mortlach;;;;;;;;;x
+c_mortlach_adj;Mortlachian;;mortlacher;;;;;;;;;;;x
+c_nairn;Nairn;Nairn;Nairn;;Nairn;;;;;;;;;x
+c_nairn_adj;Nairnian;;nairner;;;;;;;;;;;x
+c_nigg;Nigg;Nigg;Nigg;;Nigg;;;;;;;;;x
+c_nigg_adj;Niggian;;nigger;;;;;;;;;;;x
+c_rafford;Rafford;Rafford;Rafford;;Rafford;;;;;;;;;x
+c_rafford_adj;Raffordian;;rafforder;;;;;;;;;;;x
+c_rothes;Rothes;Rothes;Rothes;;Rothes;;;;;;;;;x
+c_rothes_adj;Rothesian;;rotheser;;;;;;;;;;;x
+c_skene;Skene;Skene;Skene;;Skene;;;;;;;;;x
+c_skene_adj;Skenean;;skener;;;;;;;;;;;x
+c_speymouth;Speymouth;Speymouth;Speymouth;;Speymouth;;;;;;;;;x
+c_speymouth_adj;Speymouthian;;speymouther;;;;;;;;;;;x
+c_spynie;Spynie;Spynie;Spynie;;Spynie;;;;;;;;;x
+c_spynie_adj;Spyniean;;spyner;;;;;;;;;;;x
+c_st_cyrus;St Cyrus;St Cyrus;St Cyrus;;St Cyrus;;;;;;;;;x
+c_st_cyrus_adj;St Cyrusian;;St Cyruser;;;;;;;;;;;x
+c_strachan;Strachan;Strachan;Strachan;;Strachan;;;;;;;;;x
+c_strachan_adj;Strachanian;;strachaner;;;;;;;;;;;x
+c_strathdon;Strathdon;Strathdon;Strathdon;;Strathdon;;;;;;;;;x
+c_strathdon_adj;Strathdonian;;strathdoner;;;;;;;;;;;x
+c_towie;Towie;Towie;Towie;;Towie;;;;;;;;;x
+c_towie_adj;Towiean;;tower;;;;;;;;;;;x
+c_tullich;Tullich;Tullich;Tullich;;Tullich;;;;;;;;;x
+c_tullich_adj;Tullichian;;tullicher;;;;;;;;;;;x
+c_turriff;Turriff;Turriff;Turriff;;Turriff;;;;;;;;;x
+c_turriff_adj;Turriffian;;turriffer;;;;;;;;;;;x
+
+c_antrim_lower;Antrim Lower;Antrim Lower;Antrim Lower;;Antrim Lower;;;;;;;;;x
+c_antrim_lower_adj;Antrim Lowerian;;Antrim Lowerer;;;;;;;;;;;x
+c_antrim_upper;Antrim Upper;Antrim Upper;Antrim Upper;;Antrim Upper;;;;;;;;;x
+c_antrim_upper_adj;Antrim Upperian;;Antrim Upperer;;;;;;;;;;;x
+c_ardagh;Ardagh;Ardagh;Ardagh;;Ardagh;;;;;;;;;x
+c_ardagh_adj;Ardaghian;;ardagher;;;;;;;;;;;x
+c_ardee;Ardee;Ardee;Ardee;;Ardee;;;;;;;;;x
+c_ardee_adj;Ardeean;;arder;;;;;;;;;;;x
+c_ards;Ards;Ards;Ards;;Ards;;;;;;;;;x
+c_ards_adj;Ardsian;;ardser;;;;;;;;;;;x
+c_arklow;Arklow;Arklow;Arklow;;Arklow;;;;;;;;;x
+c_arklow_adj;Arklowian;;arklower;;;;;;;;;;;x
+c_armagh;Armagh;Armagh;Armagh;;Armagh;;;;;;;;;x
+c_armagh_adj;Armaghian;;armagher;;;;;;;;;;;x
+c_athenry;Athenry;Athenry;Athenry;;Athenry;;;;;;;;;x
+c_athenry_adj;Athenrian;;athenrer;;;;;;;;;;;x
+c_athlone_north;Athlone North;Athlone North;Athlone North;;Athlone North;;;;;;;;;x
+c_athlone_north_adj;Athlone Northian;;Athlone Norther;;;;;;;;;;;x
+c_athlone_south;Athlone South;Athlone South;Athlone South;;Athlone South;;;;;;;;;x
+c_athlone_south_adj;Athlone Southian;;Athlone Souther;;;;;;;;;;;x
+c_ballaghkeen;Ballaghkeen;Ballaghkeen;Ballaghkeen;;Ballaghkeen;;;;;;;;;x
+c_ballaghkeen_adj;Ballaghkeenian;;ballaghkeener;;;;;;;;;;;x
+c_ballinacor_north;Ballinacor North;Ballinacor North;Ballinacor North;;Ballinacor North;;;;;;;;;x
+c_ballinacor_north_adj;Ballinacor Northian;;Ballinacor Norther;;;;;;;;;;;x
+c_ballinacor_south;Ballinacor South;Ballinacor South;Ballinacor South;;Ballinacor South;;;;;;;;;x
+c_ballinacor_south_adj;Ballinacor Southian;;Ballinacor Souther;;;;;;;;;;;x
+c_ballintober_north;Ballintober North;Ballintober North;Ballintober North;;Ballintober North;;;;;;;;;x
+c_ballintober_north_adj;Ballintober Northian;;Ballintober Norther;;;;;;;;;;;x
+c_ballintober_south;Ballintober South;Ballintober South;Ballintober South;;Ballintober South;;;;;;;;;x
+c_ballintober_south_adj;Ballintober Southian;;Ballintober Souther;;;;;;;;;;;x
+c_ballintober_west;Ballintober West;Ballintober West;Ballintober West;;Ballintober West;;;;;;;;;x
+c_ballintober_west_adj;Ballintober Westian;;Ballintober Wester;;;;;;;;;;;x
+c_ballyadams;Ballyadams;Ballyadams;Ballyadams;;Ballyadams;;;;;;;;;x
+c_ballyadams_adj;Ballyadamsian;;ballyadamser;;;;;;;;;;;x
+c_ballyboy;Ballyboy;Ballyboy;Ballyboy;;Ballyboy;;;;;;;;;x
+c_ballyboy_adj;Ballyboian;;ballyboer;;;;;;;;;;;x
+c_ballybritt;Ballybritt;Ballybritt;Ballybritt;;Ballybritt;;;;;;;;;x
+c_ballybritt_adj;Ballybrittian;;ballybritter;;;;;;;;;;;x
+c_ballycowan;Ballycowan;Ballycowan;Ballycowan;;Ballycowan;;;;;;;;;x
+c_ballycowan_adj;Ballycowanian;;ballycowaner;;;;;;;;;;;x
+c_ballymoe;Ballymoe;Ballymoe;Ballymoe;;Ballymoe;;;;;;;;;x
+c_ballymoe_adj;Ballymoean;;ballymer;;;;;;;;;;;x
+c_ballynahinch;Ballynahinch;Ballynahinch;Ballynahinch;;Ballynahinch;;;;;;;;;x
+c_ballynahinch_adj;Ballynahinchian;;ballynahincher;;;;;;;;;;;x
+c_balrothery_east;Balrothery East;Balrothery East;Balrothery East;;Balrothery East;;;;;;;;;x
+c_balrothery_east_adj;Balrothery Eastian;;Balrothery Easter;;;;;;;;;;;x
+c_balrothery_west;Balrothery West;Balrothery West;Balrothery West;;Balrothry West;;;;;;;;;x
+c_balrothery_west_adj;Balrothery Westian;;Balrothery Wester;;;;;;;;;;;x
+c_banagh;Banagh;Banagh;Banagh;;Banagh;;;;;;;;;x
+c_banagh_adj;Banaghian;;banagher;;;;;;;;;;;x
+c_bantry;Bantry;Bantry;Bantry;;Bantry;;;;;;;;;x
+c_bantry_adj;Bantrian;;bantrer;;;;;;;;;;;x
+c_bargy;Bargy;Bargy;Bargy;;Bargy;;;;;;;;;x
+c_bargy_adj;Bargian;;barger;;;;;;;;;;;x
+c_barretts;Barretts;Barretts;Barretts;;Barretts;;;;;;;;;x
+c_barretts_adj;Barrettsian;;barrettser;;;;;;;;;;;x
+c_barrymore;Barrymore;Barrymore;Barrymore;;Barrymore;;;;;;;;;x
+c_barrymore_adj;Barrymorean;;barrymorer;;;;;;;;;;;x
+c_barryroe;Barryroe;Barryroe;Barryroe;;Barryroe;;;;;;;;;x
+c_barryroe_adj;Barryroean;;barryrer;;;;;;;;;;;x
+c_bear;Bear;Bear;Bear;;Bear;;;;;;;;;x
+c_bear_adj;Bearian;;bearer;;;;;;;;;;;x
+c_belfast_lower;Belfast Lower;Belfast Lower;Belfast Lower;;Belfast Lower;;;;;;;;;x
+c_belfast_lower_adj;Belfast Lowerian;;Belfast Lowerer;;;;;;;;;;;x
+c_belfast_upper;Belfast Upper;Belfast Upper;Belfast Upper;;Belfast Upper;;;;;;;;;x
+c_belfast_upper_adj;Belfast Upperian;;Belfast Upperer;;;;;;;;;;;x
+c_boylagh;Boylagh;Boylagh;Boylagh;;Boylagh;;;;;;;;;x
+c_boylagh_adj;Boylaghian;;boylagher;;;;;;;;;;;x
+c_boyle;Boyle;Boyle;Boyle;;Boyle;;;;;;;;;x
+c_boyle_adj;Boylean;;boyler;;;;;;;;;;;x
+c_brawny;Brawny;Brawny;Brawny;;Brawny;;;;;;;;;x
+c_brawny_adj;Brawnian;;brawner;;;;;;;;;;;x
+c_bunratty_lower;Bunratty Lower;Bunratty Lower;Bunratty Lower;;Bunratty Lower;;;;;;;;;x
+c_bunratty_lower_adj;Bunratty Lowerian;;Bunratty Lowerer;;;;;;;;;;;x
+c_bunratty_upper;Bunratty Upper;Bunratty Upper;Bunratty Upper;;Bunratty Upper;;;;;;;;;x
+c_bunratty_upper_adj;Bunratty Upperian;;Bunratty Upperer;;;;;;;;;;;x
+c_burren;Burren;Burren;Burren;;Burren;;;;;;;;;x
+c_burren_adj;Burrenian;;burrener;;;;;;;;;;;x
+c_burrishoole;Burrishoole;Burrishoole;Burrishoole;;Burrishoole;;;;;;;;;x
+c_burrishoole_adj;Burrishoolean;;burrishooler;;;;;;;;;;;x
+c_callan;Callan;Callan;Callan;;Callan;;;;;;;;;x
+c_callan_adj;Callanian;;callaner;;;;;;;;;;;x
+c_carbery_east;Carbery East;Carbery East;Carbery East;;Carbery East;;;;;;;;;x
+c_carbery_east_adj;Carbery Eastian;;Carbery Easter;;;;;;;;;;;x
+c_carbery_north;Carbery North;Carbery North;Carbery North;;Carbery North;;;;;;;;;x
+c_carbery_north_adj;Carbery Northian;;Carbery Norther;;;;;;;;;;;x
+c_carbery_south;Carbery South;Carbery South;Carbery South;;Carbery South;;;;;;;;;x
+c_carbery_south_adj;Carbery Southian;;Carbery Souther;;;;;;;;;;;x
+c_carbery_west;Carbery West;Carbery West;Carbery West;;Carbery West;;;;;;;;;x
+c_carbery_west_adj;Carbery Westian;;Carbery Wester;;;;;;;;;;;x
+c_carbury;Carbury;Carbury;Carbury;;Carbury;;;;;;;;;x
+c_carbury_adj;Carburian;;carburer;;;;;;;;;;;x
+c_carbury_east;Carbury East;Carbury East;Carbury East;;Carbury East;;;;;;;;;x
+c_carbury_east_adj;Carbury Eastian;;Carbury Easter;;;;;;;;;;;x
+c_carlow;Carlow;Carlow;Carlow;;Carlow;;;;;;;;;x
+c_carlow_adj;Carlowian;;carlower;;;;;;;;;;;x
+c_carra;Carra;Carra;Carra;;Carra;;;;;;;;;x
+c_carra_adj;Carran;;carrer;;;;;;;;;;;x
+c_carrickfergus;Carrickfergus;Carrickfergus;Carrickfergus;;Carrickfergus;;;;;;;;;x
+c_carrickfergus_adj;Carrickfergusian;;carrickferguser;;;;;;;;;;;x
+c_carrigallen;Carrigallen;Carrigallen;Carrigallen;;Carrigallen;;;;;;;;;x
+c_carrigallen_adj;Carrigallenian;;carrigallener;;;;;;;;;;;x
+c_cary;Cary;Cary;Cary;;Cary;;;;;;;;;x
+c_cary_adj;Carian;;carer;;;;;;;;;;;x
+c_castleknock;Castleknock;Castleknock;Castleknock;;Castleknock;;;;;;;;;x
+c_castleknock_adj;Castleknockian;;castleknocker;;;;;;;;;;;x
+c_castlerahan;Castlerahan;Castlerahan;Castlerahan;;Castlerahan;;;;;;;;;x
+c_castlerahan_adj;Castlerahanian;;castlerahaner;;;;;;;;;;;x
+c_castlereagh;Castlereagh;Castlereagh;Castlereagh;;Castlereagh;;;;;;;;;x
+c_castlereagh_adj;Castlereaghian;;castlereagher;;;;;;;;;;;x
+c_castlereagh_lower;Castlereagh Lower;Castlereagh Lower;Castlereagh Lower;;Castlereagh Lower;;;;;;;;;x
+c_castlereagh_lower_adj;Castlereagh Lowerian;;Castlereagh Lowerer;;;;;;;;;;;x
+c_castlereagh_upper;Castlereagh Upper;Castlereagh Upper;Castlereagh Upper;;Castlereagh Upper;;;;;;;;;x
+c_castlereagh_upper_adj;Castlereagh Upperian;;Castlereagh Upperer;;;;;;;;;;;x
+c_clan_william;Clan William;Clan William;Clan William;;Clan William;;;;;;;;;x
+c_clan_william_adj;Clan Williamian;;Clan Williamer;;;;;;;;;;;x
+c_clanawley;Clanawley;Clanawley;Clanawley;;Clanawley;;;;;;;;;x
+c_clanawley_adj;Clanawleian;;clanawleer;;;;;;;;;;;x
+c_clandonagh;Clandonagh;Clandonagh;Clandonagh;;Clandonagh;;;;;;;;;x
+c_clandonagh_adj;Clandonaghian;;clandonagher;;;;;;;;;;;x
+c_clane;Clane;Clane;Clane;;Clane;;;;;;;;;x
+c_clane_adj;Clanean;;claner;;;;;;;;;;;x
+c_clankee;Clankee;Clankee;Clankee;;Clankee;;;;;;;;;x
+c_clankee_adj;Clankeean;;clanker;;;;;;;;;;;x
+c_clankelly;Clankelly;Clankelly;Clankelly;;Clankelly;;;;;;;;;x
+c_clankelly_adj;Clankellian;;clankeller;;;;;;;;;;;x
+c_clanmahon;Clanmahon;Clanmahon;Clanmahon;;Clanmahon;;;;;;;;;x
+c_clanmahon_adj;Clanmahonian;;clanmahoner;;;;;;;;;;;x
+c_clanmaurice;Clanmaurice;Clanmaurice;Clanmaurice;;Clanmaurice;;;;;;;;;x
+c_clanmaurice_adj;Clanmauricean;;clanmauricer;;;;;;;;;;;x
+c_clanmorris;Clanmorris;Clanmorris;Clanmorris;;Clanmorris;;;;;;;;;x
+c_clanmorris_adj;Clanmorrisian;;clanmorriser;;;;;;;;;;;x
+c_clanwilliam;Clanwilliam;Clanwilliam;Clanwilliam;;Clanwilliam;;;;;;;;;x
+c_clanwilliam_adj;Clanwilliamian;;clanwilliamer;;;;;;;;;;;x
+c_clare;Clare;Clare;Clare;;Clare;;;;;;;;;x
+c_clare_adj;Clarean;;clarer;;;;;;;;;;;x
+c_clare_island;Clare Island;Clare Island;Clare Island;;Clare Island;;;;;;;;;x
+c_clare_island_adj;Clare Islandian;;Clare Islander;;;;;;;;;;;x
+c_clarmallagh;Clarmallagh;Clarmallagh;Clarmallagh;;Clarmallagh;;;;;;;;;x
+c_clarmallagh_adj;Clarmallaghian;;clarmallagher;;;;;;;;;;;x
+c_clashmore;Clashmore;Clashmore;Clashmore;;Clashmore;;;;;;;;;x
+c_clashmore_adj;Clashmorean;;clashmorer;;;;;;;;;;;x
+c_clogher;Clogher;Clogher;Clogher;;Clogher;;;;;;;;;x
+c_clogher_adj;Clogherian;;clogherer;;;;;;;;;;;x
+c_clonderalaw;Clonderalaw;Clonderalaw;Clonderalaw;;Clonderalaw;;;;;;;;;x
+c_clonderalaw_adj;Clonderalawian;;clonderalawer;;;;;;;;;;;x
+c_clonlisk;Clonlisk;Clonlisk;Clonlisk;;Clonlisk;;;;;;;;;x
+c_clonlisk_adj;Clonliskian;;clonlisker;;;;;;;;;;;x
+c_clonlonan;Clonlonan;Clonlonan;Clonlonan;;Clonlonan;;;;;;;;;x
+c_clonlonan_adj;Clonlonanian;;clonlonaner;;;;;;;;;;;x
+c_clonmacnowen;Clonmacnowen;Clonmacnowen;Clonmacnowen;;Clonmacnowen;;;;;;;;;x
+c_clonmacnowen_adj;Clonmacnowenian;;clonmacnowener;;;;;;;;;;;x
+c_coleraine;Coleraine;Coleraine;Coleraine;;Coleraine;;;;;;;;;x
+c_coleraine_adj;Colerainean;;colerainer;;;;;;;;;;;x
+c_condons_and_clangibbon;Condons and Clangibbon;Condons and Clangibbon;Condons and Clangibbon;;Condons and Clangibbon;;;;;;;;;x
+c_condons_and_clangibbon_adj;Condonsian;;Condons and Clangibboner;;;;;;;;;;;x
+c_connello_lower;Connello Lower;Connello Lower;Connello Lower;;Connello Lower;;;;;;;;;x
+c_connello_lower_adj;Connello Lowerian;;Connello Lowerer;;;;;;;;;;;x
+c_connello_upper;Connello Upper;Connello Upper;Connello Upper;;Connello Upper;;;;;;;;;x
+c_connello_upper_adj;Connello Upperian;;Connello Upperer;;;;;;;;;;;x
+c_coolavin;Coolavin;Coolavin;Coolavin;;Coolavin;;;;;;;;;x
+c_coolavin_adj;Coolavinian;;coolaviner;;;;;;;;;;;x
+c_coole;Coole;Coole;Coole;;Coole;;;;;;;;;x
+c_coole_adj;Coolean;;cooler;;;;;;;;;;;x
+c_coolestown;Coolestown;Coolestown;Coolestown;;Coolestown;;;;;;;;;x
+c_coolestown_adj;Coolestownian;;coolestowner;;;;;;;;;;;x
+c_coolock;Coolock;Coolock;Coolock;;Coolock;;;;;;;;;x
+c_coolock_adj;Coolockian;;coolocker;;;;;;;;;;;x
+c_coonagh;Coonagh;Coonagh;Coonagh;;Coonagh;;;;;;;;;x
+c_coonagh_adj;Coonaghian;;coonagher;;;;;;;;;;;x
+c_corcomroe;Corcomroe;Corcomroe;Corcomroe;;Corcomroe;;;;;;;;;x
+c_corcomroe_adj;Corcomroean;;corcomrer;;;;;;;;;;;x
+c_cork;Cork;Cork;Cork;;Cork;;;;;;;;;x
+c_cork_adj;Corkian;;corker;;;;;;;;;;;x
+c_corkaguiny;Corkaguiny;Corkaguiny;Corkaguiny;;Corkaguiny;;;;;;;;;x
+c_corkaguiny_adj;Corkaguinian;;corkaguiner;;;;;;;;;;;x
+c_corkaree;Corkaree;Corkaree;Corkaree;;Corkaree;;;;;;;;;x
+c_corkaree_adj;Corkareean;;corkarer;;;;;;;;;;;x
+c_corran;Corran;Corran;Corran;;Corran;;;;;;;;;x
+c_corran_adj;Corranian;;corraner;;;;;;;;;;;x
+c_coshlea;Coshlea;Coshlea;Coshlea;;Coshlea;;;;;;;;;x
+c_coshlea_adj;Coshlean;;coshler;;;;;;;;;;;x
+c_coshma;Coshma;Coshma;Coshma;;Coshma;;;;;;;;;x
+c_coshma_adj;Coshman;;coshmer;;;;;;;;;;;x
+c_coshmore;Coshmore;Coshmore;Coshmore;;Coshmore;;;;;;;;;x
+c_coshmore_adj;Coshmorean;;coshmorer;;;;;;;;;;;x
+c_costello;Costello;Costello;Costello;;Costello;;;;;;;;;x
+c_costello_adj;Costellian;;costeller;;;;;;;;;;;x
+c_courceys;Courceys;Courceys;Courceys;;Courceys;;;;;;;;;x
+c_courceys_adj;Courceysian;;courceyser;;;;;;;;;;;x
+c_crannagh;Crannagh;Crannagh;Crannagh;;Crannagh;;;;;;;;;x
+c_crannagh_adj;Crannaghian;;crannagher;;;;;;;;;;;x
+c_cremorne;Cremorne;Cremorne;Cremorne;;Cremorne;;;;;;;;;x
+c_cremorne_adj;Cremornean;;cremorner;;;;;;;;;;;x
+c_cullenagh;Cullenagh;Cullenagh;Cullenagh;;Cullenagh;;;;;;;;;x
+c_cullenagh_adj;Cullenaghian;;cullenagher;;;;;;;;;;;x
+c_dartree;Dartree;Dartree;Dartree;;Dartree;;;;;;;;;x
+c_dartree_adj;Dartreean;;dartrer;;;;;;;;;;;x
+c_deece_lower;Deece Lower;Deece Lower;Deece Lower;;Deece Lower;;;;;;;;;x
+c_deece_lower_adj;Deece Lowerian;;Deece Lowerer;;;;;;;;;;;x
+c_deece_upper;Deece Upper;Deece Upper;Deece Upper;;Deece Upper;;;;;;;;;x
+c_deece_upper_adj;Deece Upperian;;Deece Upperer;;;;;;;;;;;x
+c_delvin;Delvin;Delvin;Delvin;;Delvin;;;;;;;;;x
+c_delvin_adj;Delvinian;;delviner;;;;;;;;;;;x
+c_drogheda;Drogheda;Drogheda;Drogheda;;Drogheda;;;;;;;;;x
+c_drogheda_adj;Droghedan;;drogheder;;;;;;;;;;;x
+c_drumahaire;Drumahaire;Drumahaire;Drumahaire;;Drumahaire;;;;;;;;;x
+c_drumahaire_adj;Drumahairean;;drumahairer;;;;;;;;;;;x
+c_dublin;Dublin;Dublin;Dublin;;Dublin;;;;;;;;;x
+c_dublin_adj;Dublinian;;dubliner;;;;;;;;;;;x
+c_dufferin;Dufferin;Dufferin;Dufferin;;Dufferin;;;;;;;;;x
+c_dufferin_adj;Dufferinian;;dufferiner;;;;;;;;;;;x
+c_duhallow;Duhallow;Duhallow;Duhallow;;Duhallow;;;;;;;;;x
+c_duhallow_adj;Duhallowian;;duhallower;;;;;;;;;;;x
+c_duleek_lower;Duleek Lower;Duleek Lower;Duleek Lower;;Duleek Lower;;;;;;;;;x
+c_duleek_lower_adj;Duleek Lowerian;;Duleek Lowerer;;;;;;;;;;;x
+c_duleek_upper;Duleek Upper;Duleek Upper;Duleek Upper;;Duleek Upper;;;;;;;;;x
+c_duleek_upper_adj;Duleek Upperian;;Duleek Upperer;;;;;;;;;;;x
+c_dunboyne;Dunboyne;Dunboyne;Dunboyne;;Dunboyne;;;;;;;;;x
+c_dunboyne_adj;Dunboynean;;dunboyner;;;;;;;;;;;x
+c_dundalk_lower;Dundalk Lower;Dundalk Lower;Dundalk Lower;;Dundalk Lower;;;;;;;;;x
+c_dundalk_lower_adj;Dundalk Lowerian;;Dundalk Lowerer;;;;;;;;;;;x
+c_dundalk_upper;Dundalk Upper;Dundalk Upper;Dundalk Upper;;Dundalk Upper;;;;;;;;;x
+c_dundalk_upper_adj;Dundalk Upperian;;Dundalk Upperer;;;;;;;;;;;x
+c_dungannon;Dungannon;Dungannon;Dungannon;;Dungannon;;;;;;;;;x
+c_dungannon_adj;Dungannonian;;dungannoner;;;;;;;;;;;x
+c_dunkellin;Dunkellin;Dunkellin;Dunkellin;;Dunkellin;;;;;;;;;x
+c_dunkellin_adj;Dunkellinian;;dunkelliner;;;;;;;;;;;x
+c_dunkerron;Dunkerron;Dunkerron;Dunkerron;;Dunkerron;;;;;;;;;x
+c_dunkerron_adj;Dunkerronian;;dunkerroner;;;;;;;;;;;x
+c_dunluce_lower;Dunluce Lower;Dunluce Lower;Dunluce Lower;;Dunluce Lower;;;;;;;;;x
+c_dunluce_lower_adj;Dunluce Lowerian;;Dunluce Lowerer;;;;;;;;;;;x
+c_dunluce_upper;Dunluce Upper;Dunluce Upper;Dunluce Upper;;Dunluce Upper;;;;;;;;;x
+c_dunluce_upper_adj;Dunluce Upperian;;Dunluce Upperer;;;;;;;;;;;x
+c_dunmore;Dunmore;Dunmore;Dunmore;;Dunmore;;;;;;;;;x
+c_dunmore_adj;Dunmorean;;dunmorer;;;;;;;;;;;x
+c_east_bantry;East Bantry;East Bantry;East Bantry;;East Bantry;;;;;;;;;x
+c_east_bantry_adj;East Bantrian;;East Bantrer;;;;;;;;;;;x
+c_eglish;Eglish;Eglish;Eglish;;Eglish;;;;;;;;;x
+c_eglish_adj;Eglishian;;eglisher;;;;;;;;;;;x
+c_eliogarty;Eliogarty;Eliogarty;Eliogarty;;Eliogarty;;;;;;;;;x
+c_eliogarty_adj;Eliogartian;;eliogarter;;;;;;;;;;;x
+c_erris;Erris;Erris;Erris;;Erris;;;;;;;;;x
+c_erris_adj;Errisian;;erriser;;;;;;;;;;;x
+c_farbill;Farbill;Farbill;Farbill;;Farbill;;;;;;;;;x
+c_farbill_adj;Farbillian;;farbiller;;;;;;;;;;;x
+c_farney;Farney;Farney;Farney;;Farney;;;;;;;;;x
+c_farney_adj;Farneian;;farneer;;;;;;;;;;;x
+c_fartullagh;Fartullagh;Fartullagh;Fartullagh;;Fartullagh;;;;;;;;;x
+c_fartullagh_adj;Fartullaghian;;fartullagher;;;;;;;;;;;x
+c_fassadinin;Fassadinin;Fassadinin;Fassadinin;;Fassadinin;;;;;;;;;x
+c_fassadinin_adj;Fassadininian;;fassadininer;;;;;;;;;;;x
+c_ferrard;Ferrard;Ferrard;Ferrard;;Ferrard;;;;;;;;;x
+c_ferrard_adj;Ferrardian;;ferrarder;;;;;;;;;;;x
+c_fews_lower;Fews Lower;Fews Lower;Fews Lower;;Fews Lower;;;;;;;;;x
+c_fews_lower_adj;Fews Lowerian;;Fews Lowerer;;;;;;;;;;;x
+c_fews_upper;Fews Upper;Fews Upper;Fews Upper;;Fews Upper;;;;;;;;;x
+c_fews_upper_adj;Fews Upperian;;Fews Upperer;;;;;;;;;;;x
+c_fore;Fore;Fore;Fore;;Fore;;;;;;;;;x
+c_fore_adj;Forean;;forer;;;;;;;;;;;x
+c_forth;Forth;Forth;Forth;;Forth;;;;;;;;;x
+c_forth_adj;Forthian;;forther;;;;;;;;;;;x
+c_frenchpark;Frenchpark;Frenchpark;Frenchpark;;Frenchpark;;;;;;;;;x
+c_frenchpark_adj;Frenchparkian;;frenchparker;;;;;;;;;;;x
+c_gallen;Gallen;Gallen;Gallen;;Gallen;;;;;;;;;x
+c_gallen_adj;Gallenian;;gallener;;;;;;;;;;;x
+c_galmoy;Galmoy;Galmoy;Galmoy;;Galmoy;;;;;;;;;x
+c_galmoy_adj;Galmoian;;galmoer;;;;;;;;;;;x
+c_galway;Galway;Galway;Galway;;Galway;;;;;;;;;x
+c_galway_adj;Galwaian;;galwaer;;;;;;;;;;;x
+c_garrycastle;Garrycastle;Garrycastle;Garrycastle;;Garrycastle;;;;;;;;;x
+c_garrycastle_adj;Garrycastlean;;garrycastler;;;;;;;;;;;x
+c_gaultiere;Gaultiere;Gaultiere;Gaultiere;;Gaultiere;;;;;;;;;x
+c_gaultiere_adj;Gaultierean;;gaultierer;;;;;;;;;;;x
+c_geashill;Geashill;Geashill;Geashill;;Geashill;;;;;;;;;x
+c_geashill_adj;Geashillian;;geashiller;;;;;;;;;;;x
+c_glanarought;Glanarought;Glanarought;Glanarought;;Glanarought;;;;;;;;;x
+c_glanarought_adj;Glanaroughtian;;glanaroughter;;;;;;;;;;;x
+c_glenahiry;Glenahiry;Glenahiry;Glenahiry;;Glenahiry;;;;;;;;;x
+c_glenahiry_adj;Glenahirian;;glenahirer;;;;;;;;;;;x
+c_glenarm_lower;Glenarm Lower;Glenarm Lower;Glenarm Lower;;Glenarm Lower;;;;;;;;;x
+c_glenarm_lower_adj;Glenarm Lowerian;;Glenarm Lowerer;;;;;;;;;;;x
+c_glenarm_upper;Glenarm Upper;Glenarm Upper;Glenarm Upper;;Glenarm Upper;;;;;;;;;x
+c_glenarm_upper_adj;Glenarm Upperian;;Glenarm Upperer;;;;;;;;;;;x
+c_glenquin;Glenquin;Glenquin;Glenquin;;Glenquin;;;;;;;;;x
+c_glenquin_adj;Glenquinian;;glenquiner;;;;;;;;;;;x
+c_gorey;Gorey;Gorey;Gorey;;Gorey;;;;;;;;;x
+c_gorey_adj;Goreian;;goreer;;;;;;;;;;;x
+c_gowran;Gowran;Gowran;Gowran;;Gowran;;;;;;;;;x
+c_gowran_adj;Gowranian;;gowraner;;;;;;;;;;;x
+c_granard;Granard;Granard;Granard;;Granard;;;;;;;;;x
+c_granard_adj;Granardian;;granarder;;;;;;;;;;;x
+c_ibane;Ibane;Ibane;Ibane;;Ibane;;;;;;;;;x
+c_ibane_adj;Ibanean;;ibaner;;;;;;;;;;;x
+c_ibrickan;Ibrickan;Ibrickan;Ibrickan;;Ibrickan;;;;;;;;;x
+c_ibrickan_adj;Ibrickanian;;ibrickaner;;;;;;;;;;;x
+c_ida;Ida;Ida;Ida;;Ida;;;;;;;;;x
+c_ida_adj;Idan;;ider;;;;;;;;;;;x
+c_idrone_east;Idrone East;Idrone East;Idrone East;;Idrone East;;;;;;;;;x
+c_idrone_east_adj;Idrone Eastian;;Idrone Easter;;;;;;;;;;;x
+c_idrone_west;Idrone West;Idrone West;Idrone West;;Idrone West;;;;;;;;;x
+c_idrone_west_adj;Idrone Westian;;Idrone Wester;;;;;;;;;;;x
+c_iffa;Iffa;Iffa;Iffa;;Iffa;;;;;;;;;x
+c_iffa_adj;Iffan;;iffer;;;;;;;;;;;x
+c_ikeathy;Ikeathy;Ikeathy;Ikeathy;;Ikeathy;;;;;;;;;x
+c_ikeathy_adj;Ikeathian;;ikeather;;;;;;;;;;;x
+c_ikerrin;Ikerrin;Ikerrin;Ikerrin;;Ikerrin;;;;;;;;;x
+c_ikerrin_adj;Ikerrinian;;ikerriner;;;;;;;;;;;x
+c_imokilly;Imokilly;Imokilly;Imokilly;;Imokilly;;;;;;;;;x
+c_imokilly_adj;Imokillian;;imokiller;;;;;;;;;;;x
+c_inchiquin;Inchiquin;Inchiquin;Inchiquin;;Inchiquin;;;;;;;;;x
+c_inchiquin_adj;Inchiquinian;;inchiquiner;;;;;;;;;;;x
+c_inisbofin;Inisbofin;Inisbofin;Inisbofin;;Inisbofin;;;;;;;;;x
+c_inisbofin_adj;Inisbofinian;;inisbofiner;;;;;;;;;;;x
+c_inisheer;Inisheer;Inisheer;Inisheer;;Inisheer;;;;;;;;;x
+c_inisheer_adj;Inisheerian;;inisheerer;;;;;;;;;;;x
+c_inishmaan;Inishmaan;Inishmaan;Inishmaan;;Inishmaan;;;;;;;;;x
+c_inishmaan_adj;Inishmaanian;;inishmaaner;;;;;;;;;;;x
+c_inishmore;Inishmore;Inishmore;Inishmore;;Inishmore;;;;;;;;;x
+c_inishmore_adj;Inishmorean;;inishmorer;;;;;;;;;;;x
+c_inishowen;Inishowen;Inishowen;Inishowen;;Inishowen;;;;;;;;;x
+c_inishowen_adj;Inishowenian;;inishowener;;;;;;;;;;;x
+c_inisturk;Inisturk;Inisturk;Inisturk;;Inisturk;;;;;;;;;x
+c_inisturk_adj;Inisturkian;;inisturker;;;;;;;;;;;x
+c_iraghticonnor;Iraghticonnor;Iraghticonnor;Iraghticonnor;;Iraghticonnor;;;;;;;;;x
+c_iraghticonnor_adj;Iraghticonnorian;;iraghticonnorer;;;;;;;;;;;x
+c_islands;Islands;Islands;Islands;;Islands;;;;;;;;;x
+c_islands_adj;Islandsian;;islandser;;;;;;;;;;;x
+c_iveagh_lower;Iveagh Lower;Iveagh Lower;Iveagh Lower;;Iveagh Lower;;;;;;;;;x
+c_iveagh_lower_adj;Iveagh Lowerian;;Iveagh Lowerer;;;;;;;;;;;x
+c_iveagh_upper;Iveagh Upper;Iveagh Upper;Iveagh Upper;;Iveagh Upper;;;;;;;;;x
+c_iveagh_upper_adj;Iveagh Upperian;;Iveagh Upperer;;;;;;;;;;;x
+c_iveragh;Iveragh;Iveragh;Iveragh;;Iveragh;;;;;;;;;x
+c_iveragh_adj;Iveraghian;;iveragher;;;;;;;;;;;x
+c_iverk;Iverk;Iverk;Iverk;;Iverk;;;;;;;;;x
+c_iverk_adj;Iverkian;;iverker;;;;;;;;;;;x
+c_keenaght;Keenaght;Keenaght;Keenaght;;Keenaght;;;;;;;;;x
+c_keenaght_adj;Keenaghtian;;keenaghter;;;;;;;;;;;x
+c_kells_lower;Kells Lower;Kells Lower;Kells Lower;;Kells Lower;;;;;;;;;x
+c_kells_lower_adj;Kells Lowerian;;Kells Lowerer;;;;;;;;;;;x
+c_kells_upper;Kells Upper;Kells Upper;Kells Upper;;Kells Upper;;;;;;;;;x
+c_kells_upper_adj;Kells Upperian;;Kells Upperer;;;;;;;;;;;x
+c_kenry;Kenry;Kenry;Kenry;;Kenry;;;;;;;;;x
+c_kenry_adj;Kenrian;;kenrer;;;;;;;;;;;x
+c_kerrycurrihy;Kerrycurrihy;Kerrycurrihy;Kerrycurrihy;;Kerrycurrihy;;;;;;;;;x
+c_kerrycurrihy_adj;Kerrycurrihian;;kerrycurriher;;;;;;;;;;;x
+c_kilconnel;Kilconnel;Kilconnel;Kilconnel;;Kilconnel;;;;;;;;;x
+c_kilconnel_adj;Kilconnelian;;kilconneler;;;;;;;;;;;x
+c_kilconway;Kilconway;Kilconway;Kilconway;;Kilconway;;;;;;;;;x
+c_kilconway_adj;Kilconwaian;;kilconwaer;;;;;;;;;;;x
+c_kilcoursey;Kilcoursey;Kilcoursey;Kilcoursey;;Kilcoursey;;;;;;;;;x
+c_kilcoursey_adj;Kilcourseian;;kilcourseer;;;;;;;;;;;x
+c_kilcullen;Kilcullen;Kilcullen;Kilcullen;;Kilcullen;;;;;;;;;x
+c_kilcullen_adj;Kilcullenian;;kilcullener;;;;;;;;;;;x
+c_kildare;Kildare;Kildare;Kildare;;Kildare;;;;;;;;;x
+c_kildare_adj;Kildarean;;kildarer;;;;;;;;;;;x
+c_kilkea;Kilkea;Kilkea;Kilkea;;Kilkea;;;;;;;;;x
+c_kilkea_adj;Kilkean;;kilker;;;;;;;;;;;x
+c_kilkenny;Kilkenny;Kilkenny;Kilkenny;;Kilkenny;;;;;;;;;x
+c_kilkenny_adj;Kilkennian;;kilkenner;;;;;;;;;;;x
+c_kilkenny_west;Kilkenny West;Kilkenny West;Kilkenny West;;Kilkenny West;;;;;;;;;x
+c_kilkenny_west_adj;Kilkenny Westian;;Kilkenny Wester;;;;;;;;;;;x
+c_killenaule;Killenaule;Killenaule;Killenaule;;Killenaule;;;;;;;;;x
+c_killenaule_adj;Killenaulean;;killenauler;;;;;;;;;;;x
+c_killian;Killian;Killian;Killian;;Killian;;;;;;;;;x
+c_killian_adj;Killianian;;killianer;;;;;;;;;;;x
+c_kilmacrenan;Kilmacrenan;Kilmacrenan;Kilmacrenan;;Kilmacrenan;;;;;;;;;x
+c_kilmacrenan_adj;Kilmacrenanian;;kilmacrenaner;;;;;;;;;;;x
+c_kilmaine;Kilmaine;Kilmaine;Kilmaine;;Kilmaine;;;;;;;;;x
+c_kilmaine_adj;Kilmainean;;kilmainer;;;;;;;;;;;x
+c_kilmallock;Kilmallock;Kilmallock;Kilmallock;;Kilmallock;;;;;;;;;x
+c_kilmallock_adj;Kilmallockian;;kilmallocker;;;;;;;;;;;x
+c_kilnamanagh_lower;Kilnamanagh Lower;Kilnamanagh Lower;Kilnamanagh Lower;;Kilnamanagh Lower;;;;;;;;;x
+c_kilnamanagh_lower_adj;Kilnamanagh Lowerian;;Kilnamanagh Lowerer;;;;;;;;;;;x
+c_kilnamanagh_upper;Kilnamanagh Upper;Kilnamanagh Upper;Kilnamanagh Upper;;Kilnamanagh Upper;;;;;;;;;x
+c_kilnamanagh_upper_adj;Kilnamanagh Upperian;;Kilnamanagh Upperer;;;;;;;;;;;x
+c_kiltartan;Kiltartan;Kiltartan;Kiltartan;;Kiltartan;;;;;;;;;x
+c_kiltartan_adj;Kiltartanian;;kiltartaner;;;;;;;;;;;x
+c_kinalea;Kinalea;Kinalea;Kinalea;;Kinalea;;;;;;;;;x
+c_kinalea_adj;Kinalean;;kinaler;;;;;;;;;;;x
+c_kinalmeaky;Kinalmeaky;Kinalmeaky;Kinalmeaky;;Kinalmeaky;;;;;;;;;x
+c_kinalmeaky_adj;Kinalmeakian;;kinalmeaker;;;;;;;;;;;x
+c_kinelarty;Kinelarty;Kinelarty;Kinelarty;;Kinelarty;;;;;;;;;x
+c_kinelarty_adj;Kinelartian;;kinelarter;;;;;;;;;;;x
+c_kinnafalloon;Kinnafalloon;Kinnafalloon;Kinnafalloon;;Kinnafalloon;;;;;;;;;x
+c_kinnafalloon_adj;Kinnafalloonian;;kinnafallooner;;;;;;;;;;;x
+c_kinsale;Kinsale;Kinsale;Kinsale;;Kinsale;;;;;;;;;x
+c_kinsale_adj;Kinsalean;;kinsaler;;;;;;;;;;;x
+c_knockninny;Knockninny;Knockninny;Knockninny;;Knockninny;;;;;;;;;x
+c_knockninny_adj;Knockninnian;;knockninner;;;;;;;;;;;x
+c_knocktopher;Knocktopher;Knocktopher;Knocktopher;;Knocktopher;;;;;;;;;x
+c_knocktopher_adj;Knocktopherian;;knocktopherer;;;;;;;;;;;x
+c_lambay_island;Lambay Island;Lambay Island;Lambay Island;;Lambay Island;;;;;;;;;x
+c_lambay_island_adj;Lambay Islandian;;Lambay Islander;;;;;;;;;;;x
+c_lecale;Lecale;Lecale;Lecale;;Lecale;;;;;;;;;x
+c_lecale_adj;Lecalean;;lecaler;;;;;;;;;;;x
+c_leitrim;Leitrim;Leitrim;Leitrim;;Leitrim;;;;;;;;;x
+c_leitrim_adj;Leitrimian;;leitrimer;;;;;;;;;;;x
+c_leitrim_south;Leitrim South;Leitrim South;Leitrim South;;Leitrim South;;;;;;;;;x
+c_leitrim_south_adj;Leitrim Southian;;Leitrim Souther;;;;;;;;;;;x
+c_leyny;Leyny;Leyny;Leyny;;Leyny;;;;;;;;;x
+c_leyny_adj;Leynian;;leyner;;;;;;;;;;;x
+c_limerick;Limerick;Limerick;Limerick;;Limerick;;;;;;;;;x
+c_limerick_adj;Limerickian;;limericker;;;;;;;;;;;x
+c_long_ford;Long Ford;Long Ford;Long Ford;;Long Ford;;;;;;;;;x
+c_long_ford_adj;Long Fordian;;Long Forder;;;;;;;;;;;x
+c_longford;Longford;Longford;Longford;;Longford;;;;;;;;;x
+c_longford_adj;Longfordian;;longforder;;;;;;;;;;;x
+c_loughinsholin;Loughinsholin;Loughinsholin;Loughinsholin;;Loughinsholin;;;;;;;;;x
+c_loughinsholin_adj;Loughinsholinian;;loughinsholiner;;;;;;;;;;;x
+c_loughrea;Loughrea;Loughrea;Loughrea;;Loughrea;;;;;;;;;x
+c_loughrea_adj;Loughrean;;loughrer;;;;;;;;;;;x
+c_loughtee_lower;Loughtee Lower;Loughtee Lower;Loughtee Lower;;Loughtee Lower;;;;;;;;;x
+c_loughtee_lower_adj;Loughtee Lowerian;;Loughtee Lowerer;;;;;;;;;;;x
+c_loughtee_upper;Loughtee Upper;Loughtee Upper;Loughtee Upper;;Loughtee Upper;;;;;;;;;x
+c_loughtee_upper_adj;Loughtee Upperian;;Loughtee Upperer;;;;;;;;;;;x
+c_louth;Louth;Louth;Louth;;Louth;;;;;;;;;x
+c_louth_adj;Louthian;;louther;;;;;;;;;;;x
+c_lower_fore;Lower Fore;Lower Fore;Lower Fore;;Lower Fore;;;;;;;;;x
+c_lower_fore_adj;Lower Forean;;Lower Forer;;;;;;;;;;;x
+c_lune;Lune;Lune;Lune;;Lune;;;;;;;;;x
+c_lune_adj;Lunean;;luner;;;;;;;;;;;x
+c_lurg;Lurg;Lurg;Lurg;;Lurg;;;;;;;;;x
+c_lurg_adj;Lurgian;;lurger;;;;;;;;;;;x
+c_magheraboy;Magheraboy;Magheraboy;Magheraboy;;Magheraboy;;;;;;;;;x
+c_magheraboy_adj;Magheraboian;;magheraboer;;;;;;;;;;;x
+c_magherastephana;Magherastephana;Magherastephana;Magherastephana;;Magherastephana;;;;;;;;;x
+c_magherastephana_adj;Magherastephanan;;magherastephaner;;;;;;;;;;;x
+c_magunihy;Magunihy;Magunihy;Magunihy;;Magunihy;;;;;;;;;x
+c_magunihy_adj;Magunihian;;maguniher;;;;;;;;;;;x
+c_maryborough_east;Maryborough East;Maryborough East;Maryborough East;;Maryborough East;;;;;;;;;x
+c_maryborough_east_adj;Maryborough Eastian;;Maryborough Easter;;;;;;;;;;;x
+c_maryborough_west;Maryborough West;Maryborough West;Maryborough West;;Maryborough West;;;;;;;;;x
+c_maryborough_west_adj;Maryborough Westian;;Maryborough Wester;;;;;;;;;;;x
+c_massereene_lower;Massereene Lower;Massereene Lower;Massereene Lower;;Massereene Lower;;;;;;;;;x
+c_massereene_lower_adj;Massereene Lowerian;;Massereene Lowerer;;;;;;;;;;;x
+c_massereene_upper;Massereene Upper;Massereene Upper;Massereene Upper;;Massereene Upper;;;;;;;;;x
+c_massereene_upper_adj;Massereene Upperian;;Massereene Upperer;;;;;;;;;;;x
+c_middlethird;Middlethird;Middlethird;Middlethird;;Middlethird;;;;;;;;;x
+c_middlethird_adj;Middlethirdian;;middlethirder;;;;;;;;;;;x
+c_mohill;Mohill;Mohill;Mohill;;Mohill;;;;;;;;;x
+c_mohill_adj;Mohillian;;mohiller;;;;;;;;;;;x
+c_monaghan;Monaghan;Monaghan;Monaghan;;Monaghan;;;;;;;;;x
+c_monaghan_adj;Monaghanian;;monaghaner;;;;;;;;;;;x
+c_morgallion;Morgallion;Morgallion;Morgallion;;Morgallion;;;;;;;;;x
+c_morgallion_adj;Morgallionian;;morgallioner;;;;;;;;;;;x
+c_mourne;Mourne;Mourne;Mourne;;Mourne;;;;;;;;;x
+c_mourne_adj;Mournean;;mourner;;;;;;;;;;;x
+c_moyashel;Moyashel;Moyashel;Moyashel;;Moyashel;;;;;;;;;x
+c_moyashel_adj;Moyashelian;;moyasheler;;;;;;;;;;;x
+c_moyarta;Moyarta;Moyarta;Moyarta;;Moyarta;;;;;;;;;x
+c_moyarta_adj;Moyartan;;moyarter;;;;;;;;;;;x
+c_moycarn;Moycarn;Moycarn;Moycarn;;Moycarn;;;;;;;;;x
+c_moycarn_adj;Moycarnian;;moycarner;;;;;;;;;;;x
+c_moycashel;Moycashel;Moycashel;Moycashel;;Moycashel;;;;;;;;;x
+c_moycashel_adj;Moycashelian;;moycasheler;;;;;;;;;;;x
+c_moycullen;Moycullen;Moycullen;Moycullen;;Moycullen;;;;;;;;;x
+c_moycullen_adj;Moycullenian;;moycullener;;;;;;;;;;;x
+c_moydow;Moydow;Moydow;Moydow;;Moydow;;;;;;;;;x
+c_moydow_adj;Moydowian;;moydower;;;;;;;;;;;x
+c_moyfenrath_lower;Moyfenrath Lower;Moyfenrath Lower;Moyfenrath Lower;;Moyfenrath Lower;;;;;;;;;x
+c_moyfenrath_lower_adj;Moyfenrath Lowerian;;Moyfenrath Lowerer;;;;;;;;;;;x
+c_moyfenrath_upper;Moyfenrath Upper;Moyfenrath Upper;Moyfenrath Upper;;Moyfenrath Upper;;;;;;;;;x
+c_moyfenrath_upper_adj;Moyfenrath Upperian;;Moyfenrath Upperer;;;;;;;;;;;x
+c_moygoish;Moygoish;Moygoish;Moygoish;;Moygoish;;;;;;;;;x
+c_moygoish_adj;Moygoishian;;moygoisher;;;;;;;;;;;x
+c_murrisk;Murrisk;Murrisk;Murrisk;;Murrisk;;;;;;;;;x
+c_murrisk_adj;Murriskian;;murrisker;;;;;;;;;;;x
+c_muskerry_east;Muskerry East;Muskerry East;Muskerry East;;Muskerry East;;;;;;;;;x
+c_muskerry_east_adj;Muskerry Eastian;;Muskerry Easter;;;;;;;;;;;x
+c_muskerry_west;Muskerry West;Muskerry West;Muskerry West;;Muskerry West;;;;;;;;;x
+c_muskerry_west_adj;Muskerry Westian;;Muskerry Wester;;;;;;;;;;;x
+c_naas_north;Naas North;Naas North;Naas North;;Naas North;;;;;;;;;x
+c_naas_north_adj;Naas Northian;;Naas Norther;;;;;;;;;;;x
+c_naas_south;Naas South;Naas South;Naas South;;Naas South;;;;;;;;;x
+c_naas_south_adj;Naas Southian;;Naas Souther;;;;;;;;;;;x
+c_narragh_east;Narragh East;Narragh East;Narragh East;;Narragh East;;;;;;;;;x
+c_narragh_east_adj;Narragh Eastian;;Narragh Easter;;;;;;;;;;;x
+c_narragh_west;Narragh West;Narragh West;Narragh West;;Narragh West;;;;;;;;;x
+c_narragh_west_adj;Narragh Westian;;Narragh Wester;;;;;;;;;;;x
+c_navan_lower;Navan Lower;Navan Lower;Navan Lower;;Navan Lower;;;;;;;;;x
+c_navan_lower_adj;Navan Lowerian;;Navan Lowerer;;;;;;;;;;;x
+c_navan_upper;Navan Upper;Navan Upper;Navan Upper;;Navan Upper;;;;;;;;;x
+c_navan_upper_adj;Navan Upperian;;Navan Upperer;;;;;;;;;;;x
+c_nethercross;Nethercross;Nethercross;Nethercross;;Nethercross;;;;;;;;;x
+c_nethercross_adj;Nethercrossian;;nethercrosser;;;;;;;;;;;x
+c_new_castle;New Castle;New Castle;New Castle;;New Castle;;;;;;;;;x
+c_new_castle_adj;New Castlean;;New Castler;;;;;;;;;;;x
+c_newcastle_east;Newcastle East;Newcastle East;Newcastle East;;Newcastle East;;;;;;;;;x
+c_newcastle_east_adj;Newcastle Eastian;;Newcastle Easter;;;;;;;;;;;x
+c_newry;Newry;Newry;Newry;;Newry;;;;;;;;;x
+c_newry_adj;Newrian;;newrer;;;;;;;;;;;x
+c_north_west_liberty;North West Liberty;North West Liberty;North West Liberty;;North West Liberty;;;;;;;;;x
+c_north_west_liberty_adj;North West Libertian;;North West Liberter;;;;;;;;;;;x
+c_offa;Offa;Offa;Offa;;Offa;;;;;;;;;x
+c_offa_adj;Offan;;offer;;;;;;;;;;;x
+c_offlay_east;Offlay East;Offlay East;Offlay East;;Offlay East;;;;;;;;;x
+c_offlay_east_adj;Offlay Eastian;;Offlay Easter;;;;;;;;;;;x
+c_offlay_west;Offlay West;Offlay West;Offlay West;;Offlay West;;;;;;;;;x
+c_offlay_west_adj;Offlay Westian;;Offlay Wester;;;;;;;;;;;x
+c_omagh_east;Omagh East;Omagh East;Omagh East;;Omagh East;;;;;;;;;x
+c_omagh_east_adj;Omagh Eastian;;Omagh Easter;;;;;;;;;;;x
+c_omagh_west;Omagh West;Omagh West;Omagh West;;Omagh West;;;;;;;;;x
+c_omagh_west_adj;Omagh Westian;;Omagh Wester;;;;;;;;;;;x
+c_oneilland_east;Oneilland East;Oneilland East;Oneilland East;;Oneilland East;;;;;;;;;x
+c_oneilland_east_adj;Oneilland Eastian;;Oneilland Easter;;;;;;;;;;;x
+c_oneilland_west;Oneilland West;Oneilland West;Oneilland West;;Oneilland West;;;;;;;;;x
+c_oneilland_west_adj;Oneilland Westian;;Oneilland Wester;;;;;;;;;;;x
+c_orior_lower;Orior Lower;Orior Lower;Orior Lower;;Orior Lower;;;;;;;;;x
+c_orior_lower_adj;Orior Lowerian;;Orior Lowerer;;;;;;;;;;;x
+c_orior_upper;Orior Upper;Orior Upper;Orior Upper;;Orior Upper;;;;;;;;;x
+c_orior_upper_adj;Orior Upperian;;Orior Upperer;;;;;;;;;;;x
+c_ormond_lower;Ormond Lower;Ormond Lower;Ormond Lower;;Ormond Lower;;;;;;;;;x
+c_ormond_lower_adj;Ormond Lowerian;;Ormond Lowerer;;;;;;;;;;;x
+c_ormond_upper;Ormond Upper;Ormond Upper;Ormond Upper;;Ormond Upper;;;;;;;;;x
+c_ormond_upper_adj;Ormond Upperian;;Ormond Upperer;;;;;;;;;;;x
+c_orry_and_kilmore;Orry and Kilmore;Orry and Kilmore;Orry and Kilmore;;Orry and Kilmore;;;;;;;;;x
+c_orry_and_kilmore_adj;Orrian;;Orry and Kilmorer;;;;;;;;;;;x
+c_owney_and_arra;Owney and Arra;Owney and Arra;Owney and Arra;;Owney and Arra;;;;;;;;;x
+c_owney_and_arra_adj;Owneian;;Owney and Arrer;;;;;;;;;;;x
+c_owneybeg;Owneybeg;Owneybeg;Owneybeg;;Owneybeg;;;;;;;;;x
+c_owneybeg_adj;Owneybegian;;owneybeger;;;;;;;;;;;x
+c_philipstown_lower;Philipstown Lower;Philipstown Lower;Philipstown Lower;;Philipstown Lower;;;;;;;;;x
+c_philipstown_lower_adj;Philipstown Lowerian;;Philipstown Lowerer;;;;;;;;;;;x
+c_philipstown_upper;Philipstown Upper;Philipstown Upper;Philipstown Upper;;Philipstown Upper;;;;;;;;;x
+c_philipstown_upper_adj;Philipstown Upperian;;Philipstown Upperer;;;;;;;;;;;x
+c_portnahinch;Portnahinch;Portnahinch;Portnahinch;;Portnahinch;;;;;;;;;x
+c_portnahinch_adj;Portnahinchian;;portnahincher;;;;;;;;;;;x
+c_pubblebrien;Pubblebrien;Pubblebrien;Pubblebrien;;Pubblebrien;;;;;;;;;x
+c_pubblebrien_adj;Pubblebrienian;;pubblebriener;;;;;;;;;;;x
+c_raphoe_north;Raphoe North;Raphoe North;Raphoe North;;Raphoe North;;;;;;;;;x
+c_raphoe_north_adj;Raphoe Northian;;Raphoe Norther;;;;;;;;;;;x
+c_raphoe_south;Raphoe South;Raphoe South;Raphoe South;;Raphoe South;;;;;;;;;x
+c_raphoe_south_adj;Raphoe Southian;;Raphoe Souther;;;;;;;;;;;x
+c_rathcline;Rathcline;Rathcline;Rathcline;;Rathcline;;;;;;;;;x
+c_rathcline_adj;Rathclinean;;rathcliner;;;;;;;;;;;x
+c_rathconrath;Rathconrath;Rathconrath;Rathconrath;;Rathconrath;;;;;;;;;x
+c_rathconrath_adj;Rathconrathian;;rathconrather;;;;;;;;;;;x
+c_rathdown;Rathdown;Rathdown;Rathdown;;Rathdown;;;;;;;;;x
+c_rathdown_adj;Rathdownian;;rathdowner;;;;;;;;;;;x
+c_rathdown_upper;Rathdown Upper;Rathdown Upper;Rathdown Upper;;Rathdown Upper;;;;;;;;;x
+c_rathdown_upper_adj;Rathdown Upperian;;Rathdown Upperer;;;;;;;;;;;x
+c_rathlin_island;Rathlin Island;Rathlin Island;Rathlin Island;;Rathlin Island;;;;;;;;;x
+c_rathlin_island_adj;Rathlin Islandian;;Rathlin Islander;;;;;;;;;;;x
+c_rathvilly;Rathvilly;Rathvilly;Rathvilly;;Rathvilly;;;;;;;;;x
+c_rathvilly_adj;Rathvillian;;rathviller;;;;;;;;;;;x
+c_ratoath;Ratoath;Ratoath;Ratoath;;Ratoath;;;;;;;;;x
+c_ratoath_adj;Ratoathian;;ratoather;;;;;;;;;;;x
+c_rosclogher;Rosclogher;Rosclogher;Rosclogher;;Rosclogher;;;;;;;;;x
+c_rosclogher_adj;Rosclogherian;;rosclogherer;;;;;;;;;;;x
+c_roscommon;Roscommon;Roscommon;Roscommon;;Roscommon;;;;;;;;;x
+c_roscommon_adj;Roscommonian;;roscommoner;;;;;;;;;;;x
+c_ross;Ross;Ross;Ross;;Ross;;;;;;;;;x
+c_ross_adj;Rossian;;rosser;;;;;;;;;;;x
+c_salt_north;Salt North;Salt North;Salt North;;Salt North;;;;;;;;;x
+c_salt_north_adj;Salt Northian;;Salt Norther;;;;;;;;;;;x
+c_salt_south;Salt South;Salt South;Salt South;;Salt South;;;;;;;;;x
+c_salt_south_adj;Salt Southian;;Salt Souther;;;;;;;;;;;x
+c_scarawalsh;Scarawalsh;Scarawalsh;Scarawalsh;;Scarawalsh;;;;;;;;;x
+c_scarawalsh_adj;Scarawalshian;;scarawalsher;;;;;;;;;;;x
+c_shanid;Shanid;Shanid;Shanid;;Shanid;;;;;;;;;x
+c_shanid_adj;Shanidian;;shanider;;;;;;;;;;;x
+c_shelburne;Shelburne;Shelburne;Shelburne;;Shelburne;;;;;;;;;x
+c_shelburne_adj;Shelburnean;;shelburner;;;;;;;;;;;x
+c_shelmaliere_east;Shelmaliere East;Shelmaliere East;Shelmaliere East;;Shelmaliere East;;;;;;;;;x
+c_shelmaliere_east_adj;Shelmaliere Eastian;;Shelmaliere Easter;;;;;;;;;;;x
+c_shelmaliere_west;Shelmaliere West;Shelmaliere West;Shelmaliere West;;Shelmaliere West;;;;;;;;;x
+c_shelmaliere_west_adj;Shelmaliere Westian;;Shelmaliere Wester;;;;;;;;;;;x
+c_shillelagh;Shillelagh;Shillelagh;Shillelagh;;Shillelagh;;;;;;;;;x
+c_shillelagh_adj;Shillelaghian;;shillelagher;;;;;;;;;;;x
+c_shillelogher;Shillelogher;Shillelogher;Shillelogher;;Shillelogher;;;;;;;;;x
+c_shillelogher_adj;Shillelogherian;;shillelogherer;;;;;;;;;;;x
+c_shrule;Shrule;Shrule;Shrule;;Shrule;;;;;;;;;x
+c_shrule_adj;Shrulean;;shruler;;;;;;;;;;;x
+c_skreen;Skreen;Skreen;Skreen;;Skreen;;;;;;;;;x
+c_skreen_adj;Skreenian;;skreener;;;;;;;;;;;x
+c_slane_lower;Slane Lower;Slane Lower;Slane Lower;;Slane Lower;;;;;;;;;x
+c_slane_lower_adj;Slane Lowerian;;Slane Lowerer;;;;;;;;;;;x
+c_slane_upper;Slane Upper;Slane Upper;Slane Upper;;Slane Upper;;;;;;;;;x
+c_slane_upper_adj;Slane Upperian;;Slane Upperer;;;;;;;;;;;x
+c_slieveardagh;Slieveardagh;Slieveardagh;Slieveardagh;;Slieveardagh;;;;;;;;;x
+c_slieveardagh_adj;Slieveardaghian;;slieveardagher;;;;;;;;;;;x
+c_slievemargy;Slievemargy;Slievemargy;Slievemargy;;Slievemargy;;;;;;;;;x
+c_slievemargy_adj;Slievemargian;;slievemarger;;;;;;;;;;;x
+c_smallcounty;Smallcounty;Smallcounty;Smallcounty;;Smallcounty;;;;;;;;;x
+c_smallcounty_adj;Smallcountian;;smallcounter;;;;;;;;;;;x
+c_st_mullins_lower;St Mullins Lower;St Mullins Lower;St Mullins Lower;;St Mullins Lower;;;;;;;;;x
+c_st_mullins_lower_adj;St Mullins Lowerian;;St Mullins Lowerer;;;;;;;;;;;x
+c_st_mullins_upper;St Mullins Upper;St Mullins Upper;St Mullins Upper;;St Mullins Upper;;;;;;;;;x
+c_st_mullins_upper_adj;St Mullins Upperian;;St Mullins Upperer;;;;;;;;;;;x
+c_strabane_lower;Strabane Lower;Strabane Lower;Strabane Lower;;Strabane Lower;;;;;;;;;x
+c_strabane_lower_adj;Strabane Lowerian;;Strabane Lowerer;;;;;;;;;;;x
+c_strabane_upper;Strabane Upper;Strabane Upper;Strabane Upper;;Strabane Upper;;;;;;;;;x
+c_strabane_upper_adj;Strabane Upperian;;Strabane Upperer;;;;;;;;;;;x
+c_stradbally;Stradbally;Stradbally;Stradbally;;Stradbally;;;;;;;;;x
+c_stradbally_adj;Stradballian;;stradballer;;;;;;;;;;;x
+c_talbotstown_lower;Talbotstown Lower;Talbotstown Lower;Talbotstown Lower;;Talbotstown Lower;;;;;;;;;x
+c_talbotstown_lower_adj;Talbotstown Lowerian;;Talbotstown Lowerer;;;;;;;;;;;x
+c_talbotstown_upper;Talbotstown Upper;Talbotstown Upper;Talbotstown Upper;;Talbotstown Upper;;;;;;;;;x
+c_talbotstown_upper_adj;Talbotstown Upperian;;Talbotstown Upperer;;;;;;;;;;;x
+c_tiaquin;Tiaquin;Tiaquin;Tiaquin;;Tiaquin;;;;;;;;;x
+c_tiaquin_adj;Tiaquinian;;tiaquiner;;;;;;;;;;;x
+c_tinnahinch;Tinnahinch;Tinnahinch;Tinnahinch;;Tinnahinch;;;;;;;;;x
+c_tinnahinch_adj;Tinnahinchian;;tinnahincher;;;;;;;;;;;x
+c_tiranny;Tiranny;Tiranny;Tiranny;;Tiranny;;;;;;;;;x
+c_tiranny_adj;Tirannian;;tiranner;;;;;;;;;;;x
+c_tirawley;Tirawley;Tirawley;Tirawley;;Tirawley;;;;;;;;;x
+c_tirawley_adj;Tirawleian;;tirawleer;;;;;;;;;;;x
+c_tireragh;Tireragh;Tireragh;Tireragh;;Tireragh;;;;;;;;;x
+c_tireragh_adj;Tireraghian;;tireragher;;;;;;;;;;;x
+c_tirerril;Tirerril;Tirerril;Tirerril;;Tirerril;;;;;;;;;x
+c_tirerril_adj;Tirerrilian;;tirerriler;;;;;;;;;;;x
+c_tirhugh;Tirhugh;Tirhugh;Tirhugh;;Tirhugh;;;;;;;;;x
+c_tirhugh_adj;Tirhughian;;tirhugher;;;;;;;;;;;x
+c_tirkeeran;Tirkeeran;Tirkeeran;Tirkeeran;;Tirkeeran;;;;;;;;;x
+c_tirkeeran_adj;Tirkeeranian;;tirkeeraner;;;;;;;;;;;x
+c_tirkennedy;Tirkennedy;Tirkennedy;Tirkennedy;;Tirkennedy;;;;;;;;;x
+c_tirkennedy_adj;Tirkennedian;;tirkenneder;;;;;;;;;;;x
+c_toome_lower;Toome Lower;Toome Lower;Toome Lower;;Toome Lower;;;;;;;;;x
+c_toome_lower_adj;Toome Lowerian;;Toome Lowerer;;;;;;;;;;;x
+c_toome_upper;Toome Upper;Toome Upper;Toome Upper;;Toome Upper;;;;;;;;;x
+c_toome_upper_adj;Toome Upperian;;Toome Upperer;;;;;;;;;;;x
+c_trough;Trough;Trough;Trough;;Trough;;;;;;;;;x
+c_trough_adj;Troughian;;trougher;;;;;;;;;;;x
+c_trughancmy;Trughancmy;Trughancmy;Trughancmy;;Trughancmy;;;;;;;;;x
+c_trughancmy_adj;Trughancmian;;trughancmer;;;;;;;;;;;x
+c_tulla_lower;Tulla Lower;Tulla Lower;Tulla Lower;;Tulla Lower;;;;;;;;;x
+c_tulla_lower_adj;Tulla Lowerian;;Tulla Lowerer;;;;;;;;;;;x
+c_tulla_upper;Tulla Upper;Tulla Upper;Tulla Upper;;Tulla Upper;;;;;;;;;x
+c_tulla_upper_adj;Tulla Upperian;;Tulla Upperer;;;;;;;;;;;x
+c_tullygarvey;Tullygarvey;Tullygarvey;Tullygarvey;;Tullygarvey;;;;;;;;;x
+c_tullygarvey_adj;Tullygarveian;;tullygarveer;;;;;;;;;;;x
+c_tullyhaw;Tullyhaw;Tullyhaw;Tullyhaw;;Tullyhaw;;;;;;;;;x
+c_tullyhaw_adj;Tullyhawian;;tullyhawer;;;;;;;;;;;x
+c_tullyhunco;Tullyhunco;Tullyhunco;Tullyhunco;;Tullyhunco;;;;;;;;;x
+c_tullyhunco_adj;Tullyhuncian;;tullyhuncer;;;;;;;;;;;x
+c_upper_woods;Upper Woods;Upper Woods;Upper Woods;;Upper Woods;;;;;;;;;x
+c_upper_woods_adj;Upper Woodsian;;Upper Woodser;;;;;;;;;;;x
+c_uppercross;Uppercross;Uppercross;Uppercross;;Uppercross;;;;;;;;;x
+c_uppercross_adj;Uppercrossian;;uppercrosser;;;;;;;;;;;x
+c_upperthird;Upperthird;Upperthird;Upperthird;;Upperthird;;;;;;;;;x
+c_upperthird_adj;Upperthirdian;;upperthirder;;;;;;;;;;;x
+c_warrenstown;Warrenstown;Warrenstown;Warrenstown;;Warrenstown;;;;;;;;;x
+c_warrenstown_adj;Warrenstownian;;warrenstowner;;;;;;;;;;;x
+c_waterford;Waterford;Waterford;Waterford;;Waterford;;;;;;;;;x
+c_waterford_adj;Waterfordian;;waterforder;;;;;;;;;;;x
+c_west_kells;West Kells;West Kells;West Kells;;West Kells;;;;;;;;;x
+c_west_kells_adj;West Kellsian;;West Kellser;;;;;;;;;;;x

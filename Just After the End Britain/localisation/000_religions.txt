@@ -1,0 +1,4 @@
+high_church;Anglican;;;;;;;;;;;;;x
+high_church_DESC;Anglicanism describes itself as being a "via media", or middle way, between Protestantism and the Catholic Church. Following the Event, the highest authority in Anglicanism is the Archbishop of Canterbury.;;;;;;;;;;;;;x
+catholic;Catholic;;;;;;;;;;;;;x
+catholic_DESC;Before the Event, the Roman Catholic Church was unified throughout the British Isles, characterized by common discipline and a common leader—the Pope, successor to St. Peter and head of the entire Christian world. However, during the madness of the Event, communication with the See of Rome was severed, and Catholic communities in the British Isles were forced into isolation, left to deal with their own doctrinal and disciplinary problems.;;;;;;;;;;;;;x

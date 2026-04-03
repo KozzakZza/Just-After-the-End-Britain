@@ -1,0 +1,154 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+k_iarmuman;Iarmhumhain;;;;;;;;;x
+k_iarmuman_adj;Iarmhumhain;;;;;;;;;x
+e_pictland;Pictland;;;;;;;;;x
+e_pictland_adj;Pictland;;;;;;;;;x
+k_ailech;Ailech;;;;;;;;;;;x
+k_ailech_adj;Ailech;;;;;;;;;;;x
+k_nechmacht;Nechmacht;;;;;;;;;x
+k_nechmacht_adj;Nechmacht;;;;;;;;;x
+k_outer_mercia;Ofer Miercna;;;;;;;;;x
+k_outer_mercia_adj;Ofer Miercnan;;;;;;;;;x
+k_north_mercia;Norﬁ Miercna;;;;;;;;;x
+k_north_mercia_adj;Norﬁ Miercnan;;;;;;;;;x
+k_south_mercia;Suﬁ Miercna;;;;;;;;;x
+k_south_mercia_adj;Suﬁ Miercnan;;;;;;;;;x
+k_mide;Mide;;;;;;;;;x
+k_mide_adj;Mide;;;;;;;;;x
+k_ce;Ce;;;;;;;;;x
+k_ce_adj;Ce;;;;;;;;;x
+k_circinn;Circinn;;;;;;;;;x
+k_circinn_adj;Circinn;;;;;;;;;x
+k_fotla;Fotla;;;;;;;;;x
+k_fotla_adj;Fotla;;;;;;;;;x
+k_wreocansaete;WreocansÊte;;;;;;;;;x
+k_wreocansaete_adj;WreocansÊtan;;;;;;;;;x
+k_gaini;Gaini;;;;;;;;;x
+k_gaini_adj;Gainan;;;;;;;;;x
+k_bedford;Bedford;Bedford;Bedford;;Bedford;;;;;;;;;x
+k_bedford_adj;Bedfordshire;;Bedfordshire;;;;;;;;;;;x
+k_calais;Calais;Calais;Calais;;Calais;;;;;;;;;x
+k_calais_adj;Calais;;Calais;;;;;;;;;;;x
+k_clwyd;Clwyd;Clwyd;Clwyd;;Clwyd;;;;;;;;;x
+k_clwyd_adj;Clwydian;;Clwydian;;;;;;;;;;;x
+k_cornwall;Cornwall;Cornwall;Cornwall;;Cornwall;;;;;;;;;x
+k_cornwall_adj;Cornish;;Cornish;;;;;;;;;;;x
+k_cumbria;Cumbria;Cumbria;Cumbria;;Cumbria;;;;;;;;;x
+k_cumbria_adj;Cumbrian;;cumbrian;;;;;;;;;;;x
+k_deheubarth;Deheubarth;Deheubarth;Deheubarth;;Deheubarth;;;;;;;;;x
+k_deheubarth_adj;Deheubarthian;;Deheubarthian;;;;;;;;;;;x
+k_osraige;Osraige;;;;;;;;;;;x
+k_osraige_adj;Osraige;;;;;;;;;;;x
+k_fortriu;Fortriu;;;;;;;;;;;x
+k_fortriu_adj;Fortriu;;;;;;;;;;;x
+k_glywysing;Glywysing;;;;;;;;;;;x
+k_glywysing_adj;Glywysing;;;;;;;;;;;x
+k_ui_neill;UÌ NÈill;;;;;;;;;;;x
+k_ui_neill_adj;UÌ NÈill;;;;;;;;;;;x
+k_east_anglia;East Anglia;East Anglia;East Anglia;;East Anglia;;;;;;;;;x
+k_east_anglia_adj;East Anglian;;East Angler;;;;;;;;;;;x
+k_norfolk;Norfolk;Norfolk;Norfolk;;Norfolk;;;;;;;;;x
+k_norfolk_adj;Norfolk;;Norfolk;;;;;;;;;;;x
+k_essex;Essex;Essex;Essex;;Essex;;;;;;;;;x
+k_essex_adj;Essexian;;essexian;;;;;;;;;;;x
+k_glamorgan;Morgannwg;Morgannwg;Morgannwg;;Morgannwg;;;;;;;;;x
+k_glamorgan_adj;Morgannwg;;Morgannwg;;;;;;;;;;;x
+k_gloucester;Gloucester;Gloucester;Gloucester;;Gloucester;;;;;;;;;x
+k_gloucester_adj;Gloucestershire;;Gloucestershire;;;;;;;;;;;x
+k_gwent;Gwent;Gwent;Gwent;;Gwent;;;;;;;;;x
+k_gwent_adj;Gwentian;;Gwentian;;;;;;;;;;;x
+k_gwynedd;Gwynedd;Gwynedd;Gwynedd;;Gwynedd;;;;;;;;;x
+k_gwynedd_adj;Gwynedd;;Gwynedd;;;;;;;;;;;x
+k_hereford;Hereford;Hereford;Hereford;;Hereford;;;;;;;;;x
+k_hereford_adj;Herefordshire;;Herefordshire;;;;;;;;;;;x
+k_kent;Kent;Kent;Kent;;Kent;;;;;;;;;x
+k_kent_adj;Kentish;;Kentish;;;;;;;;;;;x
+k_lancaster;Lancaster;Lancaster;Lancaster;;Lancaster;;;;;;;;;x
+k_lancaster_adj;Lancastrian;;Lancastrian;;;;;;;;;;;x
+k_leicester;Leicester;Leicester;Leicester;;Leicester;;;;;;;;;x
+k_leicester_adj;Leicestershire;;Leicestershire;;;;;;;;;;;x
+k_lincoln;Lincoln;Lincoln;Lincoln;;Lincoln;;;;;;;;;x
+k_lincoln_adj;Lincolnshire;;Lincolnshire;;;;;;;;;;;x
+k_northumbria;Northumbria;Northumbria;Northumbria;;Northumbria;;;;;;;;;x
+k_northumbria_adj;Northumbrian;;Northumbrian;;;;;;;;;;;x
+k_powys;Powys;Powys;Powys;;Powys;;;;;;;;;x
+k_powys_adj;Powys;;Powys;;;;;;;;;;;x
+k_warwick;Warwick;Warwick;Warwick;;Warwick;;;;;;;;;x
+k_warwick_adj;Warwickshire;;Warwickshire;;;;;;;;;;;x
+k_wessex;Wessex;Wessex;Wessex;;Wessex;;;;;;;;;x
+k_wessex_adj;Wessex;;Wessex;;;;;;;;;;;x
+k_york;York;York;York;;York;;;;;;;;;x
+k_york_adj;Yorkist;;Yorkist;;;;;;;;;;;x
+k_deira;Deira;;;;;;;;;x
+k_deira_adj;Deiran;;;;;;;;;x
+k_bernicia;Bernicia;;;;;;;;;x
+k_bernicia_adj;Bernician;;;;;;;;;x
+#SCOTLAND
+k_albany;Albany;Albany;Albany;;Albany;;;;;;;;;x
+k_albany_adj;Albany;;Albany;;;;;;;;;;;x
+k_orkney;Orkney;Orkney;Orkney;;Orkney;;;;;;;;;x
+k_orkney_adj;Orkneyish;;Orkneyish;;;;;;;;;;;x
+k_caithness;Caithness;Caithness;Caithness;;Caithness;;;;;;;;;x
+k_caithness_adj;Caithnessian;;caithnesser;;;;;;;;;;;x
+k_skye;Skye;Skye;Skye;;Skye;;;;;;;;;x
+k_skye_adj;Skyean;;sker;;;;;;;;;;;x
+k_soreyar;Soreyar;Soreyar;Soreyar;;Soreyar;;;;;;;;;x
+k_soreyar_adj;Soreyarian;;soreyarer;;;;;;;;;;;x
+k_man;Man;Man;Man;;Man;;;;;;;;;x
+k_man_adj;Manx;;Manx;;;;;;;;;;;x
+k_galloway;Galloway;Galloway;Galloway;;Galloway;;;;;;;;;x
+k_galloway_adj;Galloway;;Galloway;;;;;;;;;;;x
+k_dumfries;Dumfries;Dumfries;Dumfries;;Dumfries;;;;;;;;;x
+k_dumfries_adj;Dumfriesian;;dumfrieser;;;;;;;;;;;x
+k_march;March;March;March;;March;;;;;;;;;x
+k_march_adj;Marchian;;marcher;;;;;;;;;;;x
+k_lothian;Lothian;Lothian;Lothian;;Lothian;;;;;;;;;x
+k_lothian_adj;Lothian;;Lothian;;;;;;;;;;;x
+k_strathclyde;Strathclyde;Strathclyde;Strathclyde;;Strathclyde;;;;;;;;;x
+k_strathclyde_adj;Strathclydean;;strathclyder;;;;;;;;;;;x
+k_inverness;Inverness;Inverness;Inverness;;Inverness;;;;;;;;;x
+k_inverness_adj;Invernessian;;invernesser;;;;;;;;;;;x
+k_moray;Moray;Moray;Moray;;Moray;;;;;;;;;x
+k_moray_adj;Moray;;Moray;;;;;;;;;;;x
+#IRELAND
+k_breifne;Breifne;Breifne;Breifne;;Breifne;;;;;;;;;x
+k_breifne_adj;Breifnean;;breifner;;;;;;;;;;;x
+k_connacht;Connacht;Connacht;Connacht;;Connacht;;;;;;;;;x
+k_connacht_adj;Connacht;;Connacht;;;;;;;;;;;x
+k_desmond;Desmond;Desmond;Desmond;;Desmond;;;;;;;;;x
+k_desmond_adj;Desmondian;;desmonder;;;;;;;;;;;x
+k_in_fochla;In Fochla;In Fochla;In Fochla;;In Fochla;;;;;;;;;x
+k_in_fochla_adj;In Fochlan;;In Fochlan;;;;;;;;;;;x
+k_leinster;Leinster;Leinster;Leinster;;Leinster;;;;;;;;;x
+k_leinster_adj;Leinster;;Leinster;;;;;;;;;;;x
+k_meath;Meath;Meath;Meath;;Meath;;;;;;;;;x
+k_meath_adj;Meathian;;meather;;;;;;;;;;;x
+k_ossory;Ossory;Ossory;Ossory;;Ossory;;;;;;;;;x
+k_ossory_adj;Ossorian;;ossorer;;;;;;;;;;;x
+k_thomond;Thomond;Thomond;Thomond;;Thomond;;;;;;;;;x
+k_thomond_adj;Thomondian;;thomonder;;;;;;;;;;;x
+k_ulster;Ulster;Ulster;Ulster;;Ulster;;;;;;;;;x
+k_ulster_adj;Ulsterian;;ulsterer;;;;;;;;;;;x
+
+k_welsh_marches;Welsh Marches;;;;;;;;;x
+k_welsh_marches_adj;Marcher;;;;;;;;;x
+####DANISH####
+k_five_boroughs;Five Boroughs;Five Boroughs;Five Boroughs;;Five Boroughs;;;;;;;;;x
+k_five_boroughs_adj;Five Boroughs;Five Boroughs;Five Boroughs;;Five Boroughs;;;;;;;;;x
+k_jorvik;Jorvik;Jorvik;Jorvik;;Jorvik;;;;;;;;;x
+k_jorvik_adj;Jorvik;Jorvik;Jorvik;;Jorvik;;;;;;;;;x
+k_danish_east_anglia;Danish East Anglia;Danish East Anglia;Danish East Anglia;;Danish East Anglia;;;;;;;;;x
+k_danish_east_anglia_adj;Danish East Anglia;Danish East Anglia;Danish East Anglia;;Danish East Anglia;;;;;;;;;x
+k_danish_burghs;Danish Burghs;Danish Burghs;Danish Burghs;;Danish Burghs;;;;;;;;;x
+k_danish_burghs_adj;Danish Burghs;Danish Burghs;Danish Burghs;;Danish Burghs;;;;;;;;;x
+
+
+
+k_norse_pagan_reformed;Norse Pagan Reformed;;;;;;;;;;;x
+k_norse_pagan_reformed_adjNorse Pagan Reformed;;;;;;;;;;;x
+k_jewish;Jewish;;;;;;;;;;;x
+k_jewish_adj;Jewish;;;;;;;;;;;x
+k_sunni;Sunni;;;;;;;;;;;x
+k_sunni_adj;Sunni;;;;;;;;;;;x
+k_shiite;Shiite;;;;;;;;;;;x
+k_shiite_adj;Shiite;;;;;;;;;;;x
